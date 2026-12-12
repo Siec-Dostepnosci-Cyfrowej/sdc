@@ -8,6 +8,11 @@ updates:
     allow:
       - dependency-type: "direct"
     open-pull-requests-limit: 10
+    ignore:
+      # @barrierenlos/docusaurus-prerender-mermaid wymaga peer ^11.x.
+      # Odblokować po wydaniu wersji wtyczki wspierającej mermaid-cli 12.
+      - dependency-name: "@mermaid-js/mermaid-cli"
+        update-types: ["version-update:semver-major"]
     groups:
       docusaurus:
         patterns:
@@ -33,4 +38,3 @@ updates:
     schedule:
       interval: "daily"
     open-pull-requests-limit: 10
- 
