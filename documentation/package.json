@@ -21,15 +21,10 @@
     "validate:glossary": "node scripts/validate-glossary.mjs"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "@barrierenlos/docusaurus-prerender-mermaid": "^1.0.4",
-=======
     "@barrierenlos/docusaurus-prerender-mermaid": "1.1.0",
->>>>>>> 0a9a2d88ca8c6cb50103d9a744f80d9f33b1a7ed
     "@docusaurus/core": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
     "@mdx-js/react": "3.1.1",
-    "@mermaid-js/mermaid-cli": "^12.2.0",
     "docusaurus-plugin-glossary": "3.4.0",
     "dotenv": "18.0.10",
     "prism-react-renderer": "2.4.1",
@@ -40,6 +35,7 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@mermaid-js/mermaid-cli": "^11.15.0",
     "@types/imagemin": "9.0.1",
     "@types/imagemin-mozjpeg": "8.0.4",
     "imagemin": "9.0.1",
