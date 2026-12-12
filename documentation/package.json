@@ -35,7 +35,7 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@mermaid-js/mermaid-cli": "^11.15.0",
+    "@mermaid-js/mermaid-cli": "^11.17.1",
     "@types/imagemin": "9.0.1",
     "@types/imagemin-mozjpeg": "8.0.4",
     "imagemin": "9.0.1",
