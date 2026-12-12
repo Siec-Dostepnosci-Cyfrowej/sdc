@@ -21,10 +21,11 @@
     "validate:glossary": "node scripts/validate-glossary.mjs"
   },
   "dependencies": {
-    "@barrierenlos/docusaurus-prerender-mermaid": "1.0.4",
+    "@barrierenlos/docusaurus-prerender-mermaid": "^1.0.4",
     "@docusaurus/core": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
     "@mdx-js/react": "3.1.1",
+    "@mermaid-js/mermaid-cli": "^12.2.0",
     "docusaurus-plugin-glossary": "3.4.0",
     "dotenv": "18.0.10",
     "prism-react-renderer": "2.4.1",
