@@ -21,12 +21,12 @@
     "validate:glossary": "node scripts/validate-glossary.mjs"
   },
   "dependencies": {
-    "@barrierenlos/docusaurus-prerender-mermaid": "1.0.4",
+    "@barrierenlos/docusaurus-prerender-mermaid": "1.1.0",
     "@docusaurus/core": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
     "@mdx-js/react": "3.1.1",
     "docusaurus-plugin-glossary": "3.4.0",
-    "dotenv": "18.0.9",
+    "dotenv": "18.0.10",
     "prism-react-renderer": "2.4.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -35,14 +35,15 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@mermaid-js/mermaid-cli": "^11.17.1",
     "@types/imagemin": "9.0.1",
     "@types/imagemin-mozjpeg": "8.0.4",
     "imagemin": "9.0.1",
     "imagemin-cli": "8.0.0",
     "imagemin-mozjpeg": "10.0.0",
     "imagemin-pngquant": "10.0.0",
-    "markdownlint": "0.42.1",
-    "markdownlint-cli": "0.50.0",
+    "markdownlint": "0.42.2",
+    "markdownlint-cli": "0.50.1",
     "svgo": "4.1.0",
     "typescript": "7.0.2"
   },
