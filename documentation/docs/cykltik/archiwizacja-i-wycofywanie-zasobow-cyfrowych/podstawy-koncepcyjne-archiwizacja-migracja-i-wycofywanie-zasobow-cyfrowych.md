@@ -19,8 +19,8 @@ Podstawą opracowania są:
 
 - trzy wersje zalecenia z 29 kwietnia, 23 maja i 1 października 2026 r., opis autora projektu oraz dwadzieścia materiałów pomocniczych;
 - treść zalecenia 24 w dokumencie końcowym SDC po uzgodnieniach z 12 listopada 2026 r. (sekcja 2.3.7);
-- [rekonstrukcja podstaw koncepcyjnych i przyjęte uzgodnienia K01–K12](https://chatgpt.com/library?file_id=libfile_5e483dda5ae48191bf3d961b9baa93aa&account_id=personal);
-- [weryfikacja podstaw koncepcyjnych i przyjęte uzgodnienia W01–W09](https://chatgpt.com/library?file_id=libfile_743401381498819182b0c99d9283a3a7&account_id=personal), obejmująca wiedzę o zarządzaniu, modele zapewniania dostępności, podstawy normatywne i prawne oraz zróżnicowane przypadki zastosowania.
+- rekonstrukcja podstaw koncepcyjnych i przyjęte uzgodnienia K01–K12;
+- weryfikacja podstaw koncepcyjnych, obejmująca wiedzę o zarządzaniu, modele zapewniania dostępności, podstawy normatywne i prawne oraz zróżnicowane przypadki zastosowania oraz przyjęte uzgodnienia W01–W09.
 
 Rekonstrukcja wyjaśniła niejednorodną numerację wersji i załączników. Przekazana opinia dotyczyła innego projektu zalecenia, dlatego nie była podstawą szczegółowej oceny projektu archiwizacji i migracji.
 
