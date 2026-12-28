@@ -3,12 +3,11 @@ id: dokumentowanie-wiedzy-o-stanie-dostepnosci-i-zgodnosci
 title: Dokumentowanie wiedzy o stanie dostępności i zgodności
 description: Zasady dokumentowania, aktualizowania, utrzymywania i wykorzystywania wiedzy o stanie dostępności i zgodności rozwiązań cyfrowych oraz zakresie jego rozpoznania.
 sidebar_label: Dokumentowanie wiedzy
-sidebar_position: 4
-keywords: [dostępność cyfrowa, stan dostępności, stan zgodności, wiedza o stanie, dokumentowanie dostępności, aktualność wiedzy, zakres rozpoznania, rejestr dostępności]
-tags: [dostępność cyfrowa, stan dostępności, stan zgodności, wiedza o stanie, dokumentowanie dostępności, zakres rozpoznania]
+sidebar_position: 7
+tags: [obserwacja, ocena dostępności, ocena zgodności, ocena wpływu, wiedza o stanie, dokumentowanie dostępności, zakres rozpoznania, podejmowanie decyzji]
 opracowanie: Stefan Wajda
 data_zgloszenia: 12 lipca 2026 r.
-ostatnia_aktualizacja: 1 października 2026 r.
+ostatnia_aktualizacja: 21 grudnia 2026 r.
 wersja_robocza: true
 ---
 
@@ -16,15 +15,17 @@ wersja_robocza: true
 
 Dokument określa zasady dokumentowania, aktualizowania, utrzymywania i wykorzystywania wiedzy o stanie dostępności i zgodności rozwiązania cyfrowego oraz zakresie jego rozpoznania.
 
-Dokumentowanie wiedzy służy zapewnieniu, aby organizacja mogła ustalić, co aktualnie wiadomo o stanie rozwiązania, czego dotyczą posiadane informacje, na jakiej podstawie dokonano ustaleń oraz gdzie występują luki w wiedzy.
+Dzięki dokumentacji osoba przejmująca sprawę może ustalić, co aktualnie wiadomo o stanie rozwiązania, czego dotyczą posiadane informacje, na jakiej podstawie dokonano ustaleń oraz gdzie występują luki w wiedzy.
 
-Dokument nie narzuca jednego sposobu ani narzędzia dokumentowania. Wiedza może być utrzymywana w rejestrze, dokumentacji rozwiązania, systemie informatycznym, bazie danych, arkuszu lub w kilku powiązanych zasobach informacji.
+Organizacja może wykorzystać dotychczasowe narzędzia i powiązać zapisy prowadzone w różnych miejscach.
+
+W prostej sprawie wystarczy zapis w dokumentacji wykonywanego zadania (§ 4). Gdy informacje są rozproszone, pomocny jest przykład w § 11. Sprawdzanie i odzyskiwanie wiedzy po przerwie opisano w § 15.
 
 ---
 
 ## 2. Rola dokumentowanej wiedzy o stanie
 
-Wiedza o stanie dostępności i zgodności rozwiązania powstaje i jest aktualizowana przez cały okres jego użytkowania.
+Wiedza o stanie dostępności i zgodności rozwiązania powstaje i jest aktualizowana w całym cyklu życia rozwiązania.
 
 Może pochodzić między innymi z:
 
@@ -61,7 +62,7 @@ Wiedza o stanie pozwala ustalić odpowiednio:
 - kiedy stan został stwierdzony;
 - z jakiego źródła pochodzi informacja;
 - na jakiej podstawie dokonano ustalenia;
-- jakie oceny zgodności lub wpływu wynikają z posiadanych informacji;
+- jakie oceny dostępności, zgodności lub wpływu na użytkowników wynikają z posiadanych informacji;
 - czy informacja pozostaje aktualna i może stanowić podstawę opisu obecnego stanu;
 - jakie późniejsze informacje potwierdziły, uzupełniły, zmieniły lub podważyły wcześniejsze ustalenia.
 
@@ -81,8 +82,6 @@ Dokumentowana wiedza umożliwia ustalenie, które obszary zostały rozpoznane w 
 
 Rozróżnienie wiedzy o stanie od zakresu jego rozpoznania zapobiega utożsamianiu braku stwierdzonych problemów z potwierdzeniem dostępności lub zgodności rozwiązania.
 
-Szczegółowe zasady analizowania zakresu rozpoznania określa załącznik **Analiza zakresu rozpoznania stanu dostępności i zgodności**.
-
 ---
 
 ## 4. Zakres dokumentowanych informacji
@@ -93,10 +92,12 @@ Dokumentacja umożliwia odpowiednio ustalenie:
 
 - rozwiązania, którego dotyczy informacja;
 - części, obiektu, funkcji, procesu, cechy lub innego zakresu, którego dotyczy;
-- stwierdzonego stanu;
+- wersji, konfiguracji i istotnych warunków korzystania z rozwiązania;
+- stwierdzonego stanu i granic wniosku;
+- oceny dostępności, jeżeli została dokonana;
 - źródła informacji;
 - podstawy dokonanego ustalenia;
-- czasu uzyskania informacji lub dokonania ustalenia;
+- daty lub okresu sprawdzenia oraz daty późniejszego potwierdzenia, jeśli je przeprowadzono;
 - oceny zgodności, jeżeli została dokonana;
 - oceny wpływu na użytkowników, jeżeli została dokonana;
 - zakresu oceny lub innego źródła informacji, jeżeli ma znaczenie dla interpretacji ustalenia;
@@ -105,7 +106,15 @@ Dokumentacja umożliwia odpowiednio ustalenie:
 - powiązania z wcześniejszymi lub późniejszymi ustaleniami, jeżeli jest potrzebne;
 - materiałów stanowiących podstawę ustalenia, jeżeli są zachowywane.
 
-Nie każda informacja wymaga udokumentowania wszystkich wymienionych elementów. Zakres dokumentacji powinien umożliwiać prawidłowe zrozumienie, ocenę wiarygodności i wykorzystanie informacji zgodnie z jej przeznaczeniem.
+Nie każda informacja wymaga udokumentowania wszystkich wymienionych elementów. Zakres dokumentacji ma umożliwiać prawidłowe zrozumienie, ocenę wiarygodności i wykorzystanie informacji zgodnie z jej przeznaczeniem.
+
+Jeżeli wpis powstał później niż wynik, osoba dokumentująca podaje datę sprawdzenia niezależnie od daty wpisu. Gdy odtwarza zapis po utracie informacji, oznacza również datę odtworzenia. Jeśli nie zna daty badania, wskazuje tę lukę.
+
+**Przykład krótkiego zapisu.** Historia zadania redakcyjnego wskazuje stronę naboru, wersję, osobę i dzień sprawdzenia. Pracownica uzupełniła zadanie o wynik.
+
+> Po zmianie nazw odsyłaczy w wykazie odsyłaczy czytnika ekranu można odróżnić formularz wniosku od instrukcji. Sprawdziłam, że każdy odsyłacz otwiera właściwy plik. Dostępności treści plików nie oceniałam.
+
+Taki zapis pozwala wrócić do oceny odsyłaczy. Do oceny dokumentów potrzebne są inne podstawy.
 
 ---
 
@@ -113,7 +122,7 @@ Nie każda informacja wymaga udokumentowania wszystkich wymienionych elementów.
 
 Udokumentowana informacja pozwala jednoznacznie ustalić, czego dotyczy.
 
-Przedmiotem informacji może być w szczególności:
+Przedmiotem informacji może być:
 
 - całe rozwiązanie;
 - obszar funkcjonalny;
@@ -131,7 +140,7 @@ Przedmiotem informacji może być w szczególności:
 
 Nie jest konieczne tworzenie odrębnego wpisu dla każdego pojedynczego obiektu, jeżeli informacja dotyczy wspólnego stanu grupy obiektów, komponentu, szablonu, mechanizmu lub sposobu tworzenia treści.
 
-Sposób identyfikacji powinien jednak umożliwiać ustalenie rzeczywistego zakresu, którego dotyczy informacja, i zapobiegać nieuzasadnionemu uogólnianiu ustaleń.
+Przy wspólnym wpisie organizacja wskazuje, które obiekty obejmuje ustalenie, gdzie stwierdzono wyjątki i w jakich przypadkach zasięg pozostaje nieznany.
 
 ---
 
@@ -153,29 +162,35 @@ Dokumentowana wiedza pozwala ustalić, skąd pochodzi informacja i na jakiej pod
 
 Podstawę ustalenia mogą stanowić odpowiednio wyniki testów, raporty, protokoły, zrzuty ekranu, nagrania, fragmenty kodu, wyniki narzędzi automatycznych, dokumentacja, zgłoszenia lub inne materiały.
 
-Materiały te nie muszą być przechowywane w tym samym miejscu co dokumentowana wiedza. Sposób dokumentowania powinien umożliwiać ich odnalezienie, jeżeli są potrzebne do odtworzenia podstawy istotnego ustalenia.
+Materiały mogą znajdować się w różnych miejscach. Organizacja zachowuje możliwość odnalezienia tych, które są potrzebne do odtworzenia podstaw istotnych ustaleń.
 
 Zakres zachowywanych materiałów dostosowuje się do znaczenia informacji i przewidywanego sposobu jej wykorzystania.
 
+Organizacja wskazuje miejsce, w którym można odnaleźć właściwy fragment materiału, np. nazwę i wersję protokołu oraz numer próby. Gdy kilka raportów przytacza ten sam wynik, zachowuje odniesienie do wspólnego źródła.
+
 ---
 
-## 7. Dokumentowanie ocen zgodności i wpływu
+## 7. Dokumentowanie ocen dostępności, zgodności i wpływu na użytkowników
 
-Stwierdzony stan rozwiązania odróżnia się od jego oceny.
+Zapis pozwala odróżnić obserwację od ocen, które na niej oparto.
+
+**Ocena dostępności** wskazuje, co użytkownik mógł wykonać, w jakich warunkach, czy samodzielnie i z jakim rezultatem. Jeśli nie mógł rozpocząć lub ukończyć zadania, zapis określa, na czym polegała trudność i na którym etapie wystąpiła. Gdy pracownik pomógł użytkownikowi, dokumentacja pozwala ustalić zarówno rezultat pomocy, jak i zakres trudności w samodzielnym wykonaniu zadania.
 
 Jeżeli dokonano oceny zgodności, dokumentacja pozwala ustalić odpowiednio:
 
-- mające zastosowanie wymaganie;
+- rozpatrywane wymaganie, jego źródło i wersję;
 - zakres, którego dotyczy ocena;
-- wynik oceny;
+- wynik oceny z rozróżnieniem spełnienia, niespełnienia, braku zastosowania i braku podstaw do rozstrzygnięcia;
 - podstawę oceny;
 - datę lub okres, którego dotyczy ustalenie.
 
 Jeżeli oceniono wpływ stwierdzonego stanu na użytkowników, dokumentacja pozwala ustalić wynik oceny i stan, którego ona dotyczy.
 
-Ocena zgodności lub wpływu może być bezpośrednio częścią opisu ustalenia albo być z nim powiązana. Nie wymaga tworzenia odrębnego rekordu, jeżeli zastosowany sposób dokumentowania pozwala zachować potrzebne informacje i ich znaczenie.
+Opis wpływu odróżnia konsekwencje zaobserwowane od przewidywanych.
 
-Szczegółowe zasady przetwarzania wyników oraz dokonywania ocen określa załącznik **Przetwarzanie wyników obserwowania i oceniania stanu dostępności i zgodności**.
+Każda z ocen może być bezpośrednio częścią opisu ustalenia albo być z nim powiązana. Nie wymaga tworzenia odrębnego rekordu, jeżeli zastosowany sposób dokumentowania pozwala zachować potrzebne informacje i ich znaczenie.
+
+Szczegółowe zasady przetwarzania wyników oraz dokonywania ocen określa załącznik [Przetwarzanie wyników obserwowania i oceniania stanu dostępności i zgodności](przetwarzanie-wynikow-obserwowania-i-oceniania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
@@ -185,21 +200,19 @@ W przypadku informacji uzyskanych podczas oceny dokumentuje się jej zakres w st
 
 Dokumentacja oceny określa odpowiednio:
 
-- rodzaj oceny — planową albo doraźną;
+- rodzaj oceny – planową albo doraźną;
 - cel;
 - czas przeprowadzenia oceny;
 - oceniającego;
-- zakres wymagań;
-- zakres funkcjonalny;
-- zakres strukturalny;
-- zakres użytkowy;
-- zakres środowisk użytkowania;
+- zakres w pięciu wymiarach opisanych w § 3.2;
 - zastosowane scenariusze testów i inne metody;
-- profil — w przypadku oceny planowej.
+- profil, jeżeli go zastosowano.
 
-Informacje o zakresie oceny pozwalają ustalić, w jakim zakresie jej wyniki mogą potwierdzić, uzupełnić lub zaktualizować wiedzę o stanie rozwiązania.
+Organizacja odróżnia zakres planowany od faktycznie wykonanego. Wystarczy wskazać odstępstwa od zachowanego planu i ich znaczenie dla wykorzystania wyników. Jeżeli w planie przewidziano wysłanie wniosku, a próba zakończyła się blokadą przy dodawaniu pliku, zapis potwierdza wystąpienie bariery. Działanie późniejszych etapów w tej próbie pozostaje niesprawdzone.
 
-Nie jest konieczne powtarzanie tych samych informacji przy każdym ustaleniu, jeżeli można jednoznacznie powiązać je z dokumentacją oceny, z której pochodzą.
+Przy każdym wyniku można odwołać się do numeru próby, który łączy wymaganie, zadanie, badany obiekt, sytuację użytkownika i środowisko. Wspólne warunki wystarczy opisać raz i wskazać odstępstwa.
+
+**Przykład.** W próbie 31 osoba korzystająca z czytnika ekranu na telefonie wypełniła formularz. W próbie 32 osoba korzystająca z klawiatury na komputerze podpisała dokument. Przy każdej próbie zapisano oceniane wymagania i wyniki. Zestawienie samych nazw obu funkcji i urządzeń mogłoby sugerować, że obie funkcje sprawdzono na każdym urządzeniu.
 
 ---
 
@@ -222,13 +235,19 @@ Aktualności informacji nie ustala się wyłącznie na podstawie jej wieku. Uwzg
 
 Informacja może pozostać aktualna przez długi czas, jeżeli nie wystąpiły okoliczności podważające jej aktualność. Informacja uzyskana niedawno może natomiast wymagać weryfikacji, jeżeli jej zakres, podstawa lub wiarygodność są niewystarczające.
 
+**Przykład częściowej aktualizacji.** W formularzach A i B wymieniono okno dodawania pliku. W obu wcześniej potwierdzono blokadę powrotu do formularza klawiaturą. W formularzu C powrót działał poprawnie. Po sprawdzeniu nowego okna w A osoba prowadząca dokumentację aktualizuje zapisy.
+
+- **A – ustalenie zastąpione.** W nowej wersji potwierdzono powrót klawiaturą. Wynik dotyczący blokady pozostaje w historii poprzedniej wersji.
+- **B – stan wymaga sprawdzenia.** Nowego okna w B jeszcze nie sprawdzono. Brakuje podstaw do przeniesienia wyniku z A. Dawna blokada jest udokumentowana dla poprzedniej wersji.
+- **C – ustalenie nadal aktualne.** Zachowano wcześniejszy wynik i datę próby. Potwierdzono, że wersja okna i warunki istotne dla tego wyniku pozostały bez zmian.
+
 ---
 
 ## 10. Zachowanie wcześniejszej wiedzy
 
-Aktualizowanie wiedzy nie powinno powodować utraty informacji potrzebnych do zrozumienia podstaw obecnych ustaleń, przebiegu istotnych zmian lub rezultatów podjętych działań.
+Przy aktualizacji organizacja zachowuje informacje potrzebne do zrozumienia podstaw obecnych ustaleń, przebiegu istotnych zmian i rezultatów działań.
 
-Jeżeli stwierdzono zmianę stanu, dokumentacja powinna umożliwiać odpowiednio ustalenie:
+W razie zmiany stanu dokumentacja pozwala ustalić między innymi
 
 - jaki stan stwierdzono wcześniej;
 - na jakiej podstawie;
@@ -246,36 +265,43 @@ Zakres zachowywanej historii dostosowuje się do potrzeb związanych z:
 - wyjaśnianiem rozbieżności;
 - odtwarzaniem istotnych wcześniejszych ustaleń.
 
-Korygowanie błędnych informacji powinno umożliwiać ustalenie charakteru istotnej korekty, jeżeli jest to potrzebne dla wiarygodności dokumentowanej wiedzy.
+Przed planowaną zmianą organizacja zachowuje podstawę porównania, dopóki dostępna jest wcześniejsza wersja. Obejmuje ona zadanie, warunki początkowe, sposób wykonania, wynik i odniesienie do dowodu. Po zmianie osoba oceniająca wskazuje, co udało się porównać, a co zbadano po raz pierwszy.
+
+Przy korekcie błędnego wniosku organizacja zachowuje powód sprostowania, poprawione ustalenie i informację o decyzjach podjętych na podstawie wcześniejszej oceny. Zapis wskazuje, komu przekazano korektę i czy po ponownym rozpatrzeniu decyzję utrzymano, zmieniono lub odroczono. Pozwala to odróżnić zmianę wiedzy od zmiany samego rozwiązania.
 
 ---
 
-## 11. Powiązanie informacji
+## 11. Powiązanie ustaleń, decyzji i rezultatów
 
-Wartość dokumentowanej wiedzy zależy nie tylko od zakresu zgromadzonych informacji, lecz także od możliwości ustalenia potrzebnych relacji między nimi.
+Jeżeli podstawy decyzji znajdują się w różnych miejscach, organizacja wskazuje, od którego zapisu zacząć i jak odszukać pozostałe. Wystarczą np. numer sprawy, odsyłacz do właściwej wersji dokumentu i identyfikator zadania. Przy otwartych kwestiach wiadomo, kto i kiedy albo po jakim zdarzeniu wróci do sprawy.
 
-Sposób dokumentowania powinien umożliwiać odpowiednio ustalenie:
+**Przykład formularza stypendialnego.** Osoba przejmująca sprawę rozpoczyna od zadania dotyczącego obsługi załączników. Znajduje w nim powiązania z następującymi zapisami.
 
-- czego dotyczy informacja;
-- skąd pochodzi;
-- na jakiej podstawie dokonano ustalenia;
-- jakiego zakresu dotyczy;
-- jakie oceny zostały dokonane;
-- czy informacja pozostaje aktualna;
-- jakie późniejsze informacje ją potwierdziły, uzupełniły lub zmieniły;
-- z jakimi problemami lub działaniami jest związana, jeżeli ma to znaczenie dla jej wykorzystania.
+| Miejsce | Co można ustalić |
+|---|---|
+| Protokół odbioru, próby 17 i 24 | W wersji 3.1 uczestnik wysłał wniosek klawiaturą. W wersji 3.2 po wybraniu pliku nie mógł wrócić do formularza. Zapisy prób określają środowisko i sposób sprawdzenia. |
+| Specyfikacja odbioru, wydanie 2, i wynik próby 24 | Wymaganie powrotu do formularza i wysłania wniosku klawiaturą po dodaniu pliku nie zostało spełnione w sprawdzonym przebiegu. |
+| Zasady naboru i dokumentacja wdrożenia | Wariant wymagający załącznika, termin naboru oraz potwierdzenie, że używana konfiguracja odpowiada próbie 24. |
+| Zgłoszenie i zapis udzielonej pomocy | W tym przykładzie osoba zgłaszająca z pomocą pracownika uzyskała potwierdzenie przyjęcia wniosku przed 16.00. |
+| Zadanie utrzymaniowe | Osoba odpowiedzialna za usługę zleciła przywrócenie samodzielnej obsługi. Dostawca zgłosił wdrożenie poprawki. Opiekun formularza ma uzyskać wynik próby pełnej wysyłki z odbiorem potwierdzenia pięć dni roboczych przed decyzją o uruchomieniu kolejnego naboru. W tym przykładzie zespół przewidział tyle czasu na ewentualną reakcję. |
 
-Nie każda informacja musi być powiązana ze wszystkimi pozostałymi rodzajami informacji.
+**Wniosek przed ponownym sprawdzeniem.** Pomoc w indywidualnej sprawie przyniosła zamierzony rezultat. Po zgłoszeniu poprawki przez dostawcę brakuje jeszcze potwierdzenia samodzielnej wysyłki klawiaturą. Jeżeli wynik nie wpłynie w uzgodnionym terminie, opiekun poinformuje o tym osobę decydującą o uruchomieniu naboru.
 
-Powiązania zachowuje się w zakresie potrzebnym do prawidłowej interpretacji i wykorzystania wiedzy.
+**Aktualizacja po otrzymaniu wyniku.** Przykładowy wpis w tym samym zadaniu:
+
+> 8 grudnia 2026 r., próba 25, formularz stypendialny w wersji 3.2.1, konfiguracja używana przez urząd, wariant z obowiązkowym załącznikiem. W warunkach obsługi klawiaturą opisanych w próbie 24 udało się teraz zamknąć okno i wrócić do formularza. Nie można było jednak zatwierdzić pliku. Samodzielna wysyłka pozostaje zablokowana. Wynik przekazano osobie decydującej o uruchomieniu naboru i wykonawcy. Opiekun uzgodnił z wykonawcą ponowne sprawdzenie na 10 grudnia i tego dnia przekaże wynik przed decyzją o naborze.
+
+Opiekun powiązał wpis z zapisem próby 25. Zachował wynik próby 24 dla wersji 3.2 oraz informację o skutecznej pomocy indywidualnej. Poprzednia próba zakończyła się przed zatwierdzeniem pliku, więc nie wiadomo, od kiedy występuje trudność z zatwierdzaniem.
+
+Sposób wykorzystania wyników w decyzjach opisuje załącznik [Synteza stanu dostępności i zgodności oraz rozpoznawanie potrzeb działania](synteza-stanu-dostepnosci-i-zgodnosci-oraz-rozpoznawanie-potrzeb-dzialania.md).
 
 ---
 
 ## 12. Dokumentowanie zakresu rozpoznania
 
-Dokumentowana wiedza powinna umożliwiać analizowanie zakresu rozpoznania stanu bez konieczności ponownego wykonywania ocen wyłącznie w celu ustalenia, co zostało wcześniej zbadane.
+Organizacja wykorzystuje zachowane powiązania między wynikami i warunkami prób (§ 8), żeby ustalić, co już sprawdzono, bez powtarzania badań. W przykładzie prób 31 i 32 nadal brakuje informacji o przejściu od wypełnienia formularza do podpisania dokumentu w jednym środowisku.
 
-Organizacja powinna móc ustalić odpowiednio:
+Na podstawie zapisów organizacja ustala między innymi
 
 - jakie wymagania zostały ocenione i w jakim zakresie;
 - jakie funkcje i procesy zostały rozpoznane;
@@ -287,7 +313,7 @@ Organizacja powinna móc ustalić odpowiednio:
 
 Nie wymaga to prowadzenia odrębnego zestawienia zakresu rozpoznania, jeżeli informacje te można ustalić na podstawie dokumentowanej wiedzy.
 
-Szczegółowe zasady określa załącznik **Analiza zakresu rozpoznania stanu dostępności i zgodności**.
+Szczegółowe zasady określa załącznik [Analizowanie i rozwijanie zakresu rozpoznania stanu dostępności i zgodności](analiza-zakresu-rozpoznania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
@@ -295,7 +321,7 @@ Szczegółowe zasady określa załącznik **Analiza zakresu rozpoznania stanu do
 
 Udokumentowana wiedza o stanie i zakresie jego rozpoznania służy przede wszystkim bieżącemu zapewnianiu dostępności rozwiązania.
 
-Może być wykorzystywana w szczególności do:
+Może być wykorzystywana do:
 
 - ustalania obecnego stanu dostępności i zgodności;
 - rozpoznawania problemów dostępności;
@@ -329,7 +355,7 @@ Nie jest wymagane utworzenie jednego centralnego rejestru ani przenoszenie do ni
 
 Jeżeli organizacja prowadzi **rejestr stanu dostępności i zgodności**, jest on narzędziem służącym do uporządkowanego dokumentowania i wykorzystywania całości albo określonej części wiedzy o stanie rozwiązania i zakresie jego rozpoznania.
 
-Niezależnie od zastosowanego rozwiązania sposób dokumentowania powinien zapewniać odpowiednio:
+Przy wyborze narzędzi organizacja uwzględnia
 
 - jednoznaczność informacji;
 - możliwość ustalenia ich przedmiotu, źródła i podstawy;
@@ -345,7 +371,7 @@ Niezależnie od zastosowanego rozwiązania sposób dokumentowania powinien zapew
 
 Organizacja określa odpowiedzialność za dokumentowanie, aktualizowanie i utrzymywanie wiedzy o stanie dostępności i zgodności.
 
-Sposób organizacji dokumentowania powinien zapewniać:
+Organizacja zapewnia
 
 - aktualizowanie wiedzy po uzyskaniu istotnych nowych informacji;
 - odpowiednią jakość i jednoznaczność dokumentowanych informacji;
@@ -355,3 +381,39 @@ Sposób organizacji dokumentowania powinien zapewniać:
 - dostęp do informacji dla osób i podmiotów, które potrzebują ich do wykonywania swoich zadań.
 
 Zakres uprawnień do tworzenia, uzupełniania, korygowania i wykorzystywania informacji dostosowuje się do sposobu organizacji pracy i stosowanych narzędzi.
+
+### 15.1. Sprawdzenie możliwości przejęcia pracy
+
+Przed zmianą wykonawcy, narzędzia lub osoby odpowiedzialnej organizacja sprawdza, czy po zmianie zachowa dostęp do potrzebnych zapisów. Jeśli odsyłacze prowadzą do systemu, do którego dostęp wygaśnie, przenosi potrzebne materiały wraz z identyfikatorami i powiązaniami. Sprawdza, czy można je odczytać poza dotychczasowym systemem.
+
+Przy zmianie systemu lub wykonawcy osoba przekazująca sprawę sprawdza jeszcze przed wygaśnięciem dostępu, czy można odczytać wybrany wynik, otworzyć załączniki i prześledzić powiązania z decyzją. Po przekazaniu osoba przejmująca sprawę powtarza próbę na własnym koncie w docelowym systemie. Przy prostym zastępstwie w tym samym narzędziu wystarczy jedna próba osoby przejmującej zadanie.
+
+Na przykładzie rzeczywistej sprawy osoba przejmująca pracę sprawdza, czy może
+
+1. odnaleźć aktualny wniosek i ustalić, jakiej wersji oraz warunków dotyczy;
+2. otworzyć wskazany dowód i odtworzyć podstawę istotnej decyzji;
+3. ustalić, co wykonano, jaki uzyskano rezultat i czego jeszcze nie wiadomo;
+4. wykorzystać zapisy do kolejnego rozstrzygnięcia, np. wskazać, które wyniki zachowują ważność i co jeszcze trzeba zbadać;
+5. przekazać wniosek właściwej osobie lub samodzielnie podjąć kolejny krok i odnotować go w miejscu prowadzenia sprawy.
+
+W małym podmiocie podobną próbę może wykonać ta sama osoba, gdy wraca do sprawy po przerwie. Jeśli któregokolwiek kroku nie da się wykonać, organizacja ustala, czego brakuje, uzupełnia zapis lub przywraca dostęp i ponawia ten krok.
+
+### 15.2. Odtwarzanie utraconej wiedzy
+
+1. **Ustalenie kolejności.** Osoba odpowiedzialna za rozwiązanie wskazuje decyzje i trwające działania, których podstaw nie można odtworzyć. Zaczyna od tych, przy których zwłoka lub pomyłka może najbardziej zaszkodzić użytkownikom. Pilną pomoc organizuje równolegle z odtwarzaniem wiedzy.
+2. **Odszukanie podstaw.** Osoba prowadząca dokumentację odróżnia utratę dostępu od utraty treści. Sprawdza zachowane wersje, kopie, protokoły odbioru, historię zadań i materiały u wykonawcy. Ustala, które zapisy zawierają wynik, a które jedynie odsyłają do utraconego źródła.
+3. **Oznaczenie granic.** Osoba oceniająca określa, co można potwierdzić z zachowanych materiałów, w jakich warunkach i na jaki dzień. Wskazuje brakujące podstawy i decyzje wymagające ponownego rozpatrzenia. Data odtworzenia zapisu pozostaje odrębna od daty badania.
+4. **Uzupełnienie braków.** Jeżeli do decyzji potrzebne są dalsze dane, organizacja ustala, kto je uzyska i kiedy. Nowe badanie może potwierdzić stan obecny. Samo jego wykonanie nie odtwarza stanu wcześniejszej wersji.
+5. **Sprawdzenie przydatności.** Osoba kontynuująca pracę powtarza próbę z § 15.1. Jeżeli części wiedzy nie udało się odzyskać, zapis wskazuje, których wniosków nie można już uzasadnić i co z tego wynika dla dalszej pracy.
+
+**Gdy zachował się wniosek, ale brakuje dowodu.** W dokumentacji odbioru widnieje zapis „potwierdzono obsługę klawiaturą”, lecz odsyłacz do wyniku prowadzi do niedostępnego już systemu wykonawcy. Zapis pozwala ustalić, na jakim wniosku oparto decyzję. Utrata dowodu sama w sobie nie świadczy o błędzie wcześniejszej oceny ani o wystąpieniu bariery.
+
+Osoba oceniająca wskazuje, której podstawy brakuje i co można potwierdzić z innych źródeł. Osoba uprawniona ustala, czy pozostałe dowody wystarczają do utrzymania decyzji i kontynuowania rozpoczętych działań. W dokumentacji pozostają wynik tego rozpatrzenia, jego uzasadnienie oraz, w razie potrzeby, osoba odpowiedzialna i termin ponownego sprawdzenia.
+
+**Przykład utraty raportu.** W innym wariancie sprawy z § 11, jeszcze przed próbą 25, po zmianie wykonawcy utracono dostęp do raportu z badania formularzy. W dokumentacji odbioru zachowały się szczegółowe zapisy prób 17 i 24. Pozwalają odtworzyć wynik porównania wersji 3.1 i 3.2 dla badanego zadania. W odniesieniu do pozostałych formularzy protokół zawiera jedynie odesłanie do raportu. Nie da się na tej podstawie ustalić, które z nich sprawdzono i z jakim skutkiem.
+
+Przed kolejnym naborem opiekun w pierwszej kolejności odszukuje wynik sprawdzenia po poprawce. Jeśli wynik jest niedostępny, uzgadnia próbę w używanej wersji. W dokumentacji zachowuje odzyskane ustalenia historyczne, osobno wynik bieżącej próby oraz informację o nieodtworzonym zakresie dawnego badania. Osobie decydującej o uruchomieniu naboru przekazuje wniosek z tymi ograniczeniami.
+
+Jeżeli organizacja utraciła również możliwość przeprowadzenia potrzebnego sprawdzenia, korzysta z zasad przywracania działania opisanych w załączniku [Procedura obserwowania i oceniania stanu dostępności i zgodności](procedura-obserwowania-i-oceniania-stanu-dostepnosci-i-zgodnosci.md).
+
+---

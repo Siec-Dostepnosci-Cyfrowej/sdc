@@ -3,20 +3,21 @@ id: profile-i-zakres-ocen-stanu-dostepnosci-i-zgodnosci
 title: Profile i zakres ocen stanu dostępności i zgodności
 description: Zasady rozróżniania ocen planowych i doraźnych, określania zakresu ocen oraz stosowania profilu wstępnego, rozszerzonego i pogłębionego podczas oceniania stanu dostępności i zgodności rozwiązań cyfrowych.
 sidebar_label: Profile i zakres ocen
-sidebar_position: 1
-keywords: [dostępność cyfrowa, ocena dostępności, ocena zgodności, oceny planowe, oceny doraźne, profile oceny, profil wstępny, profil rozszerzony, profil pogłębiony, zakres oceny, scenariusze testów]
-tags: [dostępność cyfrowa, ocena dostępności, ocena zgodności, oceny planowe, oceny doraźne, profile oceny, zakres oceny, scenariusze testów]
+sidebar_position: 4
+tags: [oceny planowe, oceny doraźne, profile oceny, profil wstępny, profil rozszerzony, profil pogłębiony, zakres rozpoznania]
 opracowanie: Stefan Wajda
 data_zgloszenia: 12 lipca 2026 r.
-ostatnia_aktualizacja: 30 września 2026 r.
+ostatnia_aktualizacja: 21 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 ## 1. Cel dokumentu
 
-Dokument określa zasady rozróżniania ocen planowych i doraźnych, określania celu i zakresu ocen oraz stosowania profilu wstępnego, rozszerzonego i pogłębionego podczas ocen planowych.
+Dokument pomaga osobom zlecającym, planującym i prowadzącym ocenę ustalić, **co sprawdzić, w jakich warunkach i w jakim zakresie, żeby uzyskać odpowiedź potrzebną do podjęcia decyzji**.
 
-Wyjaśnia również różnicę między profilem oceny planowej a najniższym profilem stosowania scenariusza testu.
+Przed rozpoczęciem pracy organizacja określa pytanie, odbiorcę odpowiedzi i termin, w którym odpowiedź będzie jeszcze przydatna. Sprawdza, co już wiadomo i czego brakuje (§ 12). Dobiera rodzaj oceny i rozpatruje jej zakres w pięciu wymiarach (§§ 2–3).
+
+Przy ocenie planowej może skorzystać z profili opisanych w §§ 4–8. Zasady dobierania scenariuszy testów wyjaśniają §§ 9–11. Po ocenie organizacja wskazuje, co rzeczywiście sprawdzono i jak odstępstwa od planu wpływają na możliwość udzielenia odpowiedzi (§ 13).
 
 ---
 
@@ -29,13 +30,13 @@ Ze względu na sposób określania celu i zakresu wyróżnia się:
 1. **oceny planowe**;
 2. **oceny doraźne**.
 
-Profile wstępny, rozszerzony i pogłębiony stosuje się do ocen planowych. Zakres oceny doraźnej wynika z konkretnego zdarzenia lub potrzeby informacyjnej.
+Profile wstępny, rozszerzony i pogłębiony pomagają planować oceny służące systematycznemu rozpoznawaniu stanu. Zakres oceny doraźnej wynika z konkretnego zdarzenia lub potrzeby informacyjnej.
 
 ### 2.1. Oceny planowe
 
 Oceny planowe służą systematycznemu rozpoznawaniu i aktualizowaniu wiedzy o stanie dostępności i zgodności rozwiązania.
 
-Mogą służyć w szczególności:
+Mogą służyć:
 
 - uzyskaniu pierwszego uporządkowanego obrazu stanu;
 - uzupełnianiu rozpoznania stanu w obszarach dotychczas nieocenionych albo rozpoznanych w niewystarczającym zakresie;
@@ -44,13 +45,13 @@ Mogą służyć w szczególności:
 - pogłębianiu rozpoznania wybranych zagadnień;
 - ocenianiu wymagań dodatkowych.
 
-Cel i zakres oceny planowej określa się z uwzględnieniem aktualnej i udokumentowanej wiedzy o stanie rozwiązania oraz zakresie jego rozpoznania.
+Jeśli organizacja nie dysponuje wcześniejszymi ocenami, punktem wyjścia są przeznaczenie rozwiązania, zadania użytkowników i mające zastosowanie wymagania. W pozostałych przypadkach uwzględnia także dotychczasowe ustalenia i ich ograniczenia.
 
 ### 2.2. Oceny doraźne
 
 Oceny doraźne są wykonywane w odpowiedzi na zdarzenie, zmianę, rozpoznany problem lub inną potrzebę uzyskania, potwierdzenia, uzupełnienia albo aktualizacji informacji o stanie rozwiązania.
 
-Przyczyną oceny doraźnej może być w szczególności:
+Przyczyną oceny doraźnej może być:
 
 - zmiana mogąca wpływać na dostępność cyfrową;
 - zgłoszenie lub skarga użytkownika;
@@ -62,35 +63,23 @@ Przyczyną oceny doraźnej może być w szczególności:
 
 Zakres oceny doraźnej wynika z jej celu oraz charakteru zdarzenia lub potrzeby. Może obejmować jeden lub kilka testów, określony obiekt, grupę obiektów, funkcję, proces użytkownika, obszar funkcjonalny albo szerszy zakres rozwiązania.
 
-Do ocen doraźnych nie stosuje się profili ocen planowych. Stosowane metody i zakres oceny dobiera się odpowiednio do informacji, które organizacja potrzebuje uzyskać.
+Do ocen doraźnych nie stosuje się profili ocen planowych. O rodzaju oceny decyduje jej cel. Sprawdzenie zaplanowane na dzień odbioru może być doraźne, jeśli odpowiada na konkretne pytanie o odbieraną zmianę. Wynik takiego sprawdzenia organizacja uwzględnia przy planowaniu dalszych ocen.
+
+Jeżeli w toku oceny planowej wpłynie pilne zgłoszenie, organizacja może od razu sprawdzić opisany przypadek. Ustala, które wyniki wykorzysta również w ocenie planowej i co z jej zakresu pozostało do wykonania. Przekazanie informacji potrzebnej do pilnej pomocy może nastąpić jeszcze podczas badania.
 
 ---
 
 ## 3. Określanie zakresu oceny
 
-Zakres oceny określa, czego organizacja zamierza się dowiedzieć o stanie dostępności i zgodności rozwiązania oraz czego będą dotyczyć uzyskane wyniki i wnioski.
+**Zakres planowany** wskazuje, co organizacja zamierza sprawdzić. **Zakres wykonany** obejmuje to, co rzeczywiście sprawdzono. Dla obu zakresów organizacja rozpatruje łącznie pięć wymiarów opisanych poniżej. Szczegółowość opisu dostosowuje do celu oceny.
 
-Zakresu oceny nie wyznacza wyłącznie liczba wykonanych testów ani liczba ocenionych obiektów.
-
-Zakres oceny rozpatruje się w pięciu wzajemnie uzupełniających się wymiarach:
-
-1. **zakresie wymagań**;
-2. **zakresie funkcjonalnym**;
-3. **zakresie strukturalnym**;
-4. **zakresie użytkowym**;
-5. **zakresie środowisk użytkowania**.
-
-Wymiary te rozpatruje się łącznie. Szeroki zakres ocenionych wymagań nie oznacza szerokiego rozpoznania stanu, jeżeli ocena dotyczyła niewielkiej lub niereprezentatywnej części rozwiązania. Podobnie szeroka próba obiektów nie oznacza szerokiego rozpoznania, jeżeli oceniono jedynie niewielką część mających zastosowanie wymagań.
-
-Ocena może mieć różny zakres w poszczególnych wymiarach odpowiednio do jej celu i potrzeb informacyjnych organizacji.
-
-**Zakres oceny powinien być wystarczający do osiągnięcia celu oceny i uzyskania wiedzy, którą organizacja zamierza wykorzystać.**
+Sprawdzenie wielu wymagań na jednej stronie może pozostawić bez odpowiedzi pytanie o możliwość ukończenia zadania. Z kolei sprawdzenie jednego wymagania na wielu stronach dostarcza wiedzy tylko o badanej właściwości. Liczba testów i obiektów sama nie przesądza o przydatności oceny.
 
 ### 3.1. Zakres wymagań
 
-Zakres wymagań określa, jakie wymagania dostępności i zgodności podlegają ocenie.
+Zakres wymagań określa, które wymagania dostępności mają zastosowanie i które z nich organizacja sprawdzi w tej ocenie. Organizacja wskazuje źródło i wersję wymagań. Pominięcie wymagania w konkretnej ocenie nie przesądza o braku jego zastosowania.
 
-Może obejmować w szczególności:
+Może obejmować:
 
 - wszystkie albo wybrane mające zastosowanie obowiązkowe wymagania dostępności;
 - wymagania dotychczas nieobjęte oceną;
@@ -104,7 +93,7 @@ Wyniku oceny określonego wymagania nie uogólnia się poza zakres rozwiązania,
 
 Zakres funkcjonalny określa, jakie funkcje, obszary funkcjonalne, zadania i procesy użytkownika podlegają ocenie.
 
-Może obejmować w szczególności:
+Może obejmować:
 
 - obszary funkcjonalne rozwiązania;
 - funkcje dostępne użytkownikom;
@@ -120,11 +109,11 @@ Ocena pojedynczych stron, ekranów lub innych obiektów nie zastępuje oceny pro
 
 Zakres strukturalny określa, jakie części i obiekty rozwiązania są bezpośrednio objęte oceną.
 
-Może obejmować w szczególności:
+Może obejmować:
 
 - strony;
 - ekrany i widoki;
-- komponenty i szablony;
+- komponenty i szablony wraz z istotnymi stanami, np. po wystąpieniu błędu, otwarciu okna lub zmianie danych;
 - dokumenty;
 - treści;
 - formularze;
@@ -137,48 +126,64 @@ Ocena wielu podobnych obiektów wykorzystujących te same rozwiązania może dos
 
 ### 3.4. Zakres użytkowy
 
-Zakres użytkowy określa, w jakim stopniu ocena obejmuje funkcje, procesy i części rozwiązania istotne z punktu widzenia jego rzeczywistego użytkowania.
+Zakres użytkowy określa, czyje potrzeby i jakie sytuacje korzystania z rozwiązania obejmie ocena. Organizacja uwzględnia znaczenie zadania, częstotliwość jego wykonywania, potrzebę samodzielności i konsekwencje niepowodzenia. Bierze pod uwagę także osoby, które nie zdołały rozpocząć zadania, przerwały je lub ukończyły wyłącznie dzięki pomocy.
 
-Przy określaniu zakresu użytkowego uwzględnia się odpowiednio:
+Dane o zakończonych sprawach mogą pomijać osoby zatrzymane przed otwarciem formularza. Organizacja zestawia statystyki z doświadczeniami użytkowników, zgłoszeniami i informacjami od osób udzielających wsparcia. Pomocne są pytania:
 
-- częstotliwość korzystania z poszczególnych funkcji i części rozwiązania;
-- znaczenie funkcji, procesów i usług dla użytkowników;
-- znaczenie możliwości wykonania określonych zadań i załatwienia spraw;
-- informacje o sposobie rzeczywistego wykorzystywania rozwiązania;
-- zgłoszenia, potrzeby i doświadczenia użytkowników;
-- szczególne znaczenie określonych części rozwiązania wynikające z jego przeznaczenia.
+- Na którym etapie osoby proszą o pomoc lub rezygnują?
+- Które czynności wykonuje za nie pracownik? Co uniemożliwia samodzielne działanie?
+- Czy ktoś musiał skorzystać z innego sposobu załatwienia sprawy? Z jakiego powodu?
+- Co się stanie, jeżeli użytkownik nie zdąży wykonać zadania w terminie?
 
-Zakres użytkowy pozwala uwzględnić znaczenie ocenianych funkcji, procesów i części rozwiązania, którego nie pokazuje sam zakres funkcjonalny ani strukturalny. Ocena wielu rzadko wykorzystywanych obiektów może dostarczać mniej wiedzy o dostępności rzeczywistego użytkowania rozwiązania niż ocena kluczowych funkcji i procesów.
-
+**Przykład zmiany zakresu po rozmowie z użytkownikiem.** W statystykach urzędu nie ma ani jednego odwołania wniesionego przez formularz. Urząd zamierzał sprawdzić pola i wysyłkę. Osoba korzystająca z klawiatury wyjaśniła, że nie mogła wybrać sposobu logowania, więc do formularza nie dotarła. Urząd włącza do oceny odnalezienie usługi, logowanie i przejście do formularza. Zachowuje w planie dalsze etapy aż do uzyskania potwierdzenia. Utrata możliwości wniesienia odwołania w terminie uzasadnia sprawdzenie całej drogi, choć zadanie jest wykonywane rzadko. Rozmowa wskazuje przypadek do sprawdzenia. Nie wyjaśnia sama przez się braku wszystkich odwołań.
 
 ### 3.5. Zakres środowisk użytkowania
 
 Zakres środowisk użytkowania określa, w jakich warunkach technicznych i konfiguracjach oceniana jest dostępność rozwiązania.
 
-Może obejmować w szczególności:
+Może obejmować:
 
 - systemy operacyjne;
 - przeglądarki internetowe;
 - urządzenia mobilne i komputery;
 - różne wielkości ekranów i układy responsywne;
-- technologie wspomagające;
+- sposoby obsługi, np. klawiaturą, dotykiem lub głosem;
+- technologie wspomagające i ich współpracę z używanym oprogramowaniem;
 - konfiguracje i inne środowiska mające znaczenie dla korzystania z rozwiązania.
 
 Dobór środowisk uwzględnia charakter rozwiązania, sposób jego udostępniania i użytkowania oraz środowiska istotne dla jego użytkowników.
 
 Wyników uzyskanych w jednym środowisku nie uogólnia się automatycznie na środowiska, których ocena nie obejmowała.
 
+### 3.6. Dobór przypadków przy ograniczonych zasobach
+
+Organizacja wybiera przypadki, które mogą zmienić odpowiedź na postawione pytanie. Uwzględnia skutki przeoczenia bariery, różnice między wariantami zadania, zmiany od poprzedniego sprawdzenia i przydatność dostępnych wyników. Przy podobnych obiektach sprawdza, czy wspólny mechanizm działa w takich samych warunkach. Osobno uwzględnia przypadki, w których lokalna konfiguracja lub treść może zmienić wynik.
+
+Jeżeli czasu lub kompetencji wystarcza tylko na część prac, organizacja ustala, na które pytanie potrafi odpowiedzieć teraz. Wskazuje pominięcia, ich przyczyny i znaczenie dla decyzji. Gdy pominięty etap rozstrzyga o powodzeniu zadania, organizacja poszukuje dodatkowego wsparcia lub przekazuje osobie podejmującej decyzję informację o braku podstaw do potwierdzenia całego przebiegu.
+
+### 3.7. Dwa przykłady zastosowania pięciu wymiarów
+
+Pierwsze pytanie dotyczy działania przycisku po poprawce. Drugie dotyczy możliwości samodzielnego wniesienia odwołania. Oba przykłady dotyczą tej samej usługi.
+
+| Wymiar | Czy można uruchomić przycisk wyboru logowania klawiaturą? | Czy można samodzielnie wnieść odwołanie klawiaturą? |
+|---|---|---|
+| Wymagania | Wymaganie specyfikacji usługi dotyczące dostępu do przycisku i jego aktywacji klawiaturą. | Wymagania dotyczące obsługi kolejnych etapów klawiaturą, kolejności i widoczności fokusu, identyfikacji błędów oraz dostępności potwierdzenia. |
+| Funkcjonalny | Przejście do przycisku i uruchomienie wyboru sposobu logowania. | Odnalezienie usługi, logowanie, wypełnienie formularza, korekta błędu, dołączenie pliku, podpisanie, wysłanie i uzyskanie potwierdzenia. |
+| Strukturalny | Przycisk przed aktywacją i po uzyskaniu fokusu oraz otwierane okno wyboru. | Strona usługi, okna logowania i podpisu, formularz w stanach poprawnym i błędnym, komponent załączników oraz ekran potwierdzenia. |
+| Użytkowy | Osoba, która nie może skorzystać z myszy, próbuje rozpocząć logowanie po poprawce. | Osoba wnosząca odwołanie po raz pierwszy, samodzielnie, w terminie, także gdy musi poprawić dane. |
+| Środowiska użytkowania | Komputer, przeglądarka i obsługa klawiaturą w konfiguracji ze zgłoszenia. | Cała droga w konfiguracji ze zgłoszenia oraz w drugiej konfiguracji z czytnikiem ekranu, wskazanej przez osoby udzielające wsparcia. |
+
+W pierwszej próbie wystarczy sprawdzić dojście do przycisku, jego aktywację i pojawienie się wyboru. Poprawny wynik nie potwierdzi skutecznego zalogowania. W drugiej ocenie organizacja uwzględnia również przejścia między rozwiązaniami różnych dostawców.
+
+**Wariant przy ograniczonym czasie.** Przed decyzją o udostępnieniu zmienionej usługi zespół może wykonać tylko jeden z dwóch zaplanowanych przebiegów. Zaczyna od konfiguracji wskazanej w zgłoszeniu, ponieważ użytkownikowi upływa termin wniesienia odwołania. Wynik pozwoli ustalić, na jakim etapie potrzebna jest pomoc lub czy można ukończyć zadanie w tych warunkach.
+
+Osoba oceniająca informuje osobę podejmującą decyzję, że nie sprawdzono drugiej konfiguracji. Jeśli decyzja wymaga potwierdzenia samodzielnej obsługi w obu konfiguracjach, dostępny wynik nie wystarcza. Zespół ustala, kto i kiedy sprawdzi pełny przebieg z czytnikiem ekranu. Samo użycie czytnika podczas tej próby pozwoli ocenić tylko te właściwości współpracy rozwiązania z czytnikiem, które objęto sprawdzeniem.
+
 ---
 
 ## 4. Funkcja profili ocen planowych
 
-Profile pomagają określać funkcję i planować zakres ocen planowych odpowiednio do aktualnej wiedzy organizacji i potrzeb dalszego rozpoznania stanu.
-
-Stosuje się trzy profile:
-
-1. **profil wstępny**;
-2. **profil rozszerzony**;
-3. **profil pogłębiony**.
+Organizacja może skorzystać z jednego z trzech profili, zależnie od celu oceny i dotychczasowej wiedzy o rozwiązaniu.
 
 | Profil | Podstawowa funkcja |
 | --- | --- |
@@ -190,7 +195,7 @@ Profile nie oznaczają trzech wielkości tego samego audytu ani trzech poziomów
 
 Profil określa funkcję oceny planowej i sposób ustalania jej zakresu. Nie przesądza o zastosowaniu jednej określonej metody.
 
-W ocenie mogą być wykorzystywane odpowiednio między innymi:
+W zależności od pytania organizacja może wykorzystać różne metody i materiały, między innymi
 
 - scenariusze testów;
 - analizy automatyczne;
@@ -204,24 +209,22 @@ W ocenie mogą być wykorzystywane odpowiednio między innymi:
 
 ## 5. Dobór profilu oceny planowej
 
-Profil oceny planowej dobiera się odpowiednio do jej celu oraz aktualnej wiedzy o stanie rozwiązania i zakresie jego rozpoznania.
+Organizacja ustala, jakiej wiedzy brakuje do decyzji. Poniższe przykłady pokazują różne cele ocen tej samej usługi.
 
-Uwzględnia się w szczególności:
+| Sytuacja | Wybór i uzasadnienie |
+|---|---|
+| Urząd rozpoczyna systematyczne ocenianie. Nie zna jeszcze głównych barier w usłudze. | **Ocena planowa, profil wstępny.** Rozpoznanie głównych zadań, typów treści i istotnych sposobów korzystania. |
+| Istnieją wiarygodne wyniki dla głównego formularza. Pominięto odwołania i obsługę po błędzie. | **Ocena planowa, profil rozszerzony.** Uzupełnienie wiedzy o pominięte przebiegi i warunki. |
+| Urząd planuje szczegółowo zbadać, jak różne czytniki ekranu obsługują przejście między formularzem i usługą podpisu. | **Ocena planowa, profil pogłębiony.** Potrzebne są specjalistyczne sprawdzenia i interpretacja różnic między środowiskami. |
+| Użytkownik zgłosił, że nie może wybrać sposobu logowania. | **Ocena doraźna, bez profilu.** Odtworzenie zgłoszonego przebiegu i sprawdzenie, czy po zmianie użytkownik może kontynuować zadanie. |
 
-- zakres i aktualność posiadanej wiedzy;
-- luki w zakresie rozpoznania stanu;
-- potrzebę uzyskania pierwszego uporządkowanego obrazu stanu;
-- potrzebę uzupełnienia, rozszerzenia, aktualizacji lub weryfikacji wiedzy;
-- potrzebę oceny wymagań lub zagadnień wymagających pogłębionego rozpoznania;
-- charakter i złożoność rozwiązania;
-- znaczenie funkcji i procesów dla użytkowników;
-- informacje o problemach i zmianach rozwiązania.
+**Profile nie tworzą obowiązkowej kolejności.** Jeśli wyniki odbiorów i dotychczasowych badań dają już uporządkowany obraz stanu, organizacja może od razu zaplanować rozszerzenie lub pogłębienie rozpoznania. Może też badać szczegółowo jedno zagadnienie równolegle z pierwszym rozpoznaniem pozostałych części rozwiązania.
 
-Profile nie tworzą obowiązkowej sekwencji kolejnych ocen.
+Jeżeli ocena służy kilku celom, organizacja może dobrać profil według celu głównego. Gdy cele są równorzędne, opisuje pytania i zakres dla każdego z nich, wskazując wspólne próby. Może wtedy zaplanować ocenę bez przypisywania jej profilu.
 
-Organizacja nie musi rozpoczynać systematycznego oceniania od odrębnej oceny w profilu wstępnym, jeżeli posiada już aktualną, wiarygodną i odpowiednio udokumentowaną wiedzę zapewniającą pierwsze uporządkowane rozpoznanie stanu.
+**Przykład.** Urząd po raz pierwszy obejmuje oceną formularz odwołania. Głównym celem jest uzupełnienie wiedzy o usłudze, więc wybiera profil rozszerzony. Jeśli głównym pytaniem jest przyczyna różnic w obsłudze podpisu przez kilka czytników ekranu, wybiera profil pogłębiony. Gdy obie odpowiedzi są równie ważne, może w jednym planie wskazać wspólne próby podpisania dokumentu oraz dodatkowe sprawdzenia potrzebne do wyjaśnienia różnic.
 
-W takim przypadku analizuje zakres posiadanej wiedzy i planuje dalsze oceny odpowiednio do rozpoznanych luk i potrzeb jej aktualizacji.
+Wielkość podmiotu, dostępny budżet ani liczba testów nie przesądzają o wyborze profilu. Także przy jednym celu wystarczy określić pytanie, przypadki i metody, jeżeli oznaczenie profilu nie ułatwi planowania.
 
 ---
 
@@ -231,7 +234,7 @@ W takim przypadku analizuje zakres posiadanej wiedzy i planuje dalsze oceny odpo
 
 Profil wstępny służy uzyskaniu pierwszego uporządkowanego obrazu stanu dostępności i zgodności rozwiązania, gdy organizacja nie posiada jeszcze wystarczającej i udokumentowanej wiedzy.
 
-Ocena w profilu wstępnym służy w szczególności:
+Ocena w profilu wstępnym służy:
 
 - rozpoznaniu podstawowych i często występujących problemów dostępności;
 - objęciu oceną głównych funkcji i procesów użytkownika;
@@ -244,14 +247,13 @@ Profil wstępny nie służy potwierdzeniu pełnej zgodności rozwiązania ani ni
 
 ### 6.2. Zakres wymagań
 
-Ocena w profilu wstępnym obejmuje zestaw wymagań i scenariuszy pozwalających rozpoznać podstawowe problemy dostępności istotne dla danego rodzaju rozwiązania.
+Ocena w profilu wstępnym obejmuje wybrane wymagania. Organizacja dobiera scenariusze lub inne metody pozwalające rozpoznać podstawowe problemy dostępności istotne dla danego rodzaju rozwiązania.
 
 Zakres dobiera się tak, aby dostarczał informacji o najważniejszych aspektach postrzegania, rozumienia i obsługi rozwiązania oraz jego współpracy z odpowiednimi technologiami wspomagającymi.
 
 Uwzględnia się również problemy, które mogą być wiarygodnie wykrywane za pomocą analiz automatycznych.
 
-Scenariusze przeznaczone do pierwszego uporządkowanego rozpoznania stanu mają najniższy profil stosowania „wstępny”.
-
+Przy pierwszym rozpoznaniu organizacja może rozpocząć dobór testów od scenariuszy oznaczonych jako „wstępny”. Jeżeli istotnego zadania nie da się rzetelnie ocenić za ich pomocą, uwzględnia również inne scenariusze lub metody (§ 10).
 
 ### 6.3. Pozostałe wymiary zakresu
 
@@ -282,10 +284,10 @@ Profil rozszerzony służy planowemu uzupełnianiu, rozszerzaniu i aktualizowani
 
 Ocena w profilu rozszerzonym wykorzystuje posiadaną wiedzę o stanie i zakresie jego rozpoznania. Nie polega na każdorazowym tworzeniu od początku nowego obrazu stanu.
 
-Może służyć w szczególności:
+Może służyć:
 
 - objęciu oceną kolejnych obowiązkowych wymagań dostępności;
-- objęciu oceną wymagań dodatkowych, których ocena nie wymaga specjalistycznej wiedzy, dodatkowych metod ani większej szczegółowości oceny; 
+- objęciu oceną wymagań dodatkowych, których ocena nie wymaga specjalistycznej wiedzy, dodatkowych metod ani większej szczegółowości oceny;
 - rozszerzeniu zakresu funkcjonalnego;
 - rozszerzeniu zakresu strukturalnego i zwiększeniu reprezentatywności próby;
 - rozszerzeniu zakresu rozpoznania o funkcje, procesy i części rozwiązania istotne z punktu widzenia jego rzeczywistego użytkowania;
@@ -293,24 +295,9 @@ Może służyć w szczególności:
 - uzupełnieniu wiedzy w obszarach rozpoznanych częściowo;
 - aktualizacji lub weryfikacji wcześniejszych ustaleń.
 
-Ocena w profilu rozszerzonym powinna odpowiadać na rozpoznaną potrzebę informacyjną i prowadzić do uzupełnienia, rozszerzenia albo aktualizacji wiedzy potrzebnej organizacji.
-
 ### 7.2. Planowanie zakresu
 
-Przed określeniem zakresu oceny w profilu rozszerzonym organizacja analizuje posiadaną wiedzę w pięciu wymiarach zakresu rozpoznania.
-
-Ustala w szczególności:
-
-- jakie wymagania zostały ocenione i w jakim zakresie;
-- jakie funkcje i procesy użytkownika zostały rozpoznane;
-- jakie części i obiekty rozwiązania zostały objęte ocenami;
-- w jakim stopniu oceny objęły funkcje, procesy i części rozwiązania istotne z punktu widzenia jego rzeczywistego użytkowania;
-- jakie środowiska użytkowania objęto ocenami;
-- które informacje pozostają aktualne i wiarygodne;
-- które informacje wymagają aktualizacji lub weryfikacji;
-- gdzie występują istotne luki w wiedzy.
-
-Na tej podstawie ustala cel i zakres oceny tak, aby dostarczała informacji potrzebnych do uzupełnienia, rozszerzenia albo aktualizacji wiedzy.
+Organizacja wskazuje konkretną lukę lub ustalenie wymagające aktualizacji. Dla wybranego obszaru zestawia to, co już sprawdzono w pięciu wymiarach, z tym, czego potrzebuje do decyzji. Dobiera przypadki uzupełniające brakujące informacje. Wcześniejsze próby powtarza w zakresie uzasadnionym zmianą, potrzebą porównania lub wątpliwością co do wyników.
 
 ### 7.3. Rozszerzanie zakresu wymagań
 
@@ -329,7 +316,7 @@ Wartości oceny nie określa liczba dodatkowych scenariuszy. Istotne jest, jakie
 
 ### 7.4. Rozszerzanie pozostałych wymiarów zakresu
 
-Ocena w profilu rozszerzonym może rozszerzać zakres funkcjonalny, strukturalny, użytkowy lub zakres środowisk użytkowania, obejmując w szczególności funkcje, procesy, obiekty i środowiska, które:
+Ocena w profilu rozszerzonym może rozszerzać zakres funkcjonalny, strukturalny, użytkowy lub zakres środowisk użytkowania, obejmując funkcje, procesy, obiekty i środowiska, które:
 
 - nie były wcześniej oceniane;
 - zostały rozpoznane tylko częściowo;
@@ -340,19 +327,15 @@ Ocena w profilu rozszerzonym może rozszerzać zakres funkcjonalny, strukturalny
 
 Zakres kolejnej oceny ustala się na podstawie potrzeb dalszego rozpoznania stanu. Nie jest wymagane mechaniczne zwiększanie liczby ocenianych obiektów, jeżeli nie prowadziłoby to do uzyskania potrzebnej wiedzy.
 
-### 7.5. Rozpoznanie obowiązkowych wymagań
+### 7.5. Uwzględnienie obowiązkowych wymagań w konkretnej ocenie
 
-Kolejne oceny organizacja planuje w sposób umożliwiający uzyskanie wiedzy wystarczającej do podejmowania decyzji dotyczących dostępności rozwiązania, w tym odpowiednio wiedzy o:
+Planując ocenę, organizacja ustala, które z mających zastosowanie obowiązkowych wymagań nie mają jeszcze wystarczającej podstawy oceny w wybranym obszarze. Wskazuje, które obejmie bieżącym sprawdzeniem i jakie pytania pozostaną otwarte.
 
-- zgodności ze wszystkimi mającymi zastosowanie obowiązkowymi wymaganiami;
-- stanie głównych i istotnych funkcji i procesów użytkownika;
-- stanie odpowiednio zróżnicowanych i reprezentatywnych części rozwiązania;
-- stanie funkcji, procesów i części rozwiązania istotnych z punktu widzenia jego rzeczywistego użytkowania;
-- działaniu rozwiązania w istotnych środowiskach użytkowania.
+**Przykład.** W formularzu odwołania oceniono już nazwy pól i obsługę klawiaturą przy poprawnym wprowadzaniu danych. Brakuje ustaleń o identyfikacji błędów. Organizacja włącza do oceny pominięcie pola obowiązkowego i podanie danych w niewłaściwym formacie. Sprawdza, czy użytkownik może rozpoznać błędy, poprawić dane i kontynuować zadanie. Jeśli formularz zawiera odmienny mechanizm sygnalizowania błędów załącznika, wynik dotyczący pól tekstowych nie obejmuje tego mechanizmu.
 
-Wiedza ta może powstać w wyniku jednej szerokiej oceny albo być budowana i aktualizowana w wyniku wielu ocen oraz informacji pochodzących z innych źródeł.
+Przy wyborze wymagań do pojedynczej oceny organizacja uwzględnia cel określony w rekomendacji 3.10 zalecenia 21. Kolejne oceny i informacje z innych źródeł mają umożliwić uzyskanie i utrzymywanie wiedzy o zgodności ze wszystkimi mającymi zastosowanie obowiązkowymi wymaganiami dostępności. W planie bieżącej oceny organizacja wskazuje, którą część tego celu zamierza zrealizować.
 
-Uzyskanie szerokiego rozpoznania stanu nie kończy obserwowania i oceniania. Wiedza wymaga aktualizowania odpowiednio do zmian rozwiązania i nowych informacji.
+W ustaleniu, jaką część docelowego zakresu wiedzy uzupełni dana ocena i kiedy potrzebne są kolejne ustalenia, pomaga załącznik [Analizowanie i rozwijanie zakresu rozpoznania stanu dostępności i zgodności](analiza-zakresu-rozpoznania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
@@ -362,7 +345,7 @@ Uzyskanie szerokiego rozpoznania stanu nie kończy obserwowania i oceniania. Wie
 
 Profil pogłębiony służy rozpoznawaniu wymagań i zagadnień wymagających specjalistycznej wiedzy, dodatkowych metod albo większej szczegółowości oceny.
 
-Może dotyczyć w szczególności:
+Może dotyczyć:
 
 - wymagań wykraczających poza obowiązkowy poziom zgodności;
 - złożonych funkcji, komponentów, interakcji i procesów użytkownika;
@@ -375,7 +358,7 @@ Profil pogłębiony nie jest równoznaczny z pełnym audytem całego rozwiązani
 
 ### 8.2. Zakres wymagań
 
-Ocena w profilu pogłębionym może obejmować w szczególności:
+Ocena w profilu pogłębionym może obejmować:
 
 - kryteria sukcesu WCAG na poziomie AAA;
 - wymagania dodatkowe przyjęte przez organizację;
@@ -408,28 +391,15 @@ Organizacja nie musi najpierw zakończyć oceniania wszystkich obowiązkowych wy
 
 Oceny w profilu pogłębionym mogą być prowadzone równolegle z ocenami służącymi rozszerzaniu wiedzy o zgodności z obowiązkowymi wymaganiami.
 
+Przy wyborze między profilem rozszerzonym a pogłębionym organizacja bierze pod uwagę rodzaj potrzebnego rozpoznania. Dodatkowe wymaganie można sprawdzić w profilu rozszerzonym, jeśli wystarczą zwykłe metody. Także wymaganie obowiązkowe może wymagać pogłębionej oceny.
+
 ---
 
 ## 9. Najniższy profil stosowania scenariusza testu
 
-Każdy scenariusz testu w Bibliotece testów dostępności ma przypisany jeden najniższy profil stosowania:
+W Bibliotece testów dostępności cyfrowej każdemu scenariuszowi przypisuje się jeden **najniższy profil stosowania** – wstępny, rozszerzony albo pogłębiony. Oznaczenie wskazuje, od jakiego profilu scenariusz jest zwykle brany pod uwagę przy doborze testów. Ułatwia wyszukiwanie i nie wyznacza obowiązkowego zestawu prób.
 
-- wstępny;
-- rozszerzony;
-- pogłębiony.
-
-Najniższy profil stosowania określa najwcześniejszy profil oceny planowej, w którym scenariusz jest standardowo uwzględniany przy ustalaniu zakresu oceny.
-
-Przy przypisywaniu scenariusza do profilu uwzględnia się w szczególności:
-
-- jego znaczenie dla pierwszego uporządkowanego rozpoznania stanu;
-- rodzaj ocenianego wymagania;
-- to, czy dotyczy wymagania obowiązkowego, czy dodatkowego;
-- złożoność badanego zagadnienia;
-- trudność prawidłowego wykonania testu;
-- zakres wiedzy potrzebnej do interpretacji wyniku;
-- kompetencje potrzebne do przeprowadzenia oceny;
-- potrzebę zastosowania specjalistycznych metod lub narzędzi.
+Zasady przypisywania oznaczeń opisuje opracowanie Biblioteki „Profilowanie scenariuszy testów dostępności cyfrowej”.
 
 Najniższy profil stosowania nie określa:
 
@@ -444,23 +414,13 @@ Scenariusz o najniższym profilu stosowania „wstępny” może ujawnić proble
 
 ## 10. Profil oceny a najniższy profil stosowania scenariusza
 
-Profil oceny planowej i najniższy profil stosowania scenariusza testu są pojęciami powiązanymi, ale nie są tożsame.
+**Profil oceny** wynika z celu całego badania planowego. **Najniższy profil stosowania** jest właściwością pojedynczego scenariusza.
 
-**Profil oceny** określa funkcję i zasady planowania zakresu całej oceny planowej.
+W każdym profilu oceny, także wstępnym, można zastosować scenariusz o dowolnym oznaczeniu, jeżeli odpowiada badanemu przypadkowi i jest potrzebny do udzielenia odpowiedzi. Organizacja sprawdza, czy osoby wykonujące test mają kompetencje, narzędzia i warunki potrzebne do jego przeprowadzenia oraz interpretacji wyniku. Jeśli ich brakuje, organizacja pozyskuje wsparcie, dobiera inną wiarygodną metodę albo wskazuje, czego nie udało się sprawdzić.
 
-**Najniższy profil stosowania scenariusza** określa najwcześniejszy profil oceny planowej, w którym dany scenariusz jest standardowo uwzględniany.
+Wykorzystanie specjalistycznego scenariusza podczas pierwszego rozpoznania nie zmienia samo przez się profilu całej oceny.
 
-W ocenie w profilu wstępnym stosuje się przede wszystkim scenariusze o najniższym profilu stosowania „wstępny”.
-
-W ocenie w profilu rozszerzonym można stosować:
-
-- scenariusze o najniższym profilu „wstępny”, jeżeli potrzebna jest ponowna ocena, aktualizacja wiedzy albo zastosowanie ich do innych obiektów;
-- scenariusze o najniższym profilu „rozszerzony”;
-- scenariusze o najniższym profilu „pogłębiony”, jeżeli są potrzebne do osiągnięcia celu oceny.
-
-W ocenie w profilu pogłębionym można stosować scenariusze należące do wszystkich profili.
-
-Profil całej oceny wynika z jej celu i funkcji, a nie z najwyższego profilu zastosowanego scenariusza.
+**Przykład.** W ocenie rozszerzonej organizacja obejmuje nowy formularz znanym scenariuszem o najniższym profilu „wstępny”. Do sprawdzenia złożonej interakcji w tym samym formularzu wykorzystuje też scenariusz o najniższym profilu „pogłębiony”. Celem całej oceny pozostaje uzupełnienie wiedzy o nowym formularzu.
 
 ---
 
@@ -484,49 +444,63 @@ Ocena doraźna może wykorzystywać:
 
 Zastosowanie scenariusza o najniższym profilu stosowania „pogłębiony” podczas oceny doraźnej nie oznacza przeprowadzenia oceny w profilu pogłębionym.
 
+Przed użyciem scenariusza organizacja sprawdza, czy obejmuje właściwy obiekt, stan, sposób obsługi i oczekiwany rezultat. Jeżeli scenariusz sprawdza tylko przejście do przycisku, a zgłoszenie dotyczy jego uruchomienia, organizacja uzupełnia próbę o aktywację i sprawdzenie jej skutku. Gdy dostępne scenariusze nie odpowiadają na pytanie, dobiera inną metodę.
+
 ---
 
 ## 12. Wykorzystywanie posiadanej wiedzy
 
-Przy określaniu profilu i zakresu oceny planowej organizacja wykorzystuje aktualną i wiarygodną wiedzę o stanie rozwiązania oraz zakresie jego rozpoznania, niezależnie od źródła tej wiedzy.
+Przed zleceniem lub wykonaniem oceny organizacja odszukuje wcześniejsze wyniki odnoszące się do pytania. Sprawdza ich pochodzenie, podstawę, faktyczny zakres, wersję rozwiązania i warunki korzystania. Uwzględnia zmiany wprowadzone od czasu badania, także w lokalnej konfiguracji i treściach. Im poważniejsze skutki błędnego wniosku, tym ważniejsze jest potwierdzenie tych ustaleń, na których opiera się decyzja.
 
-Kolejna ocena nie powinna bez potrzeby powtarzać wcześniej wykonanych badań. Jej zakres ustala się z uwzględnieniem:
+**Przykład.** Przed kolejnym terminem wnoszenia odwołań urząd ustala, czy osoba korzystająca z klawiatury może przejść od logowania do uzyskania potwierdzenia.
 
-- tego, co już wiadomo o stanie rozwiązania;
-- podstaw i zakresu posiadanej wiedzy;
-- informacji wymagających aktualizacji lub weryfikacji;
-- rozpoznanych luk w wiedzy;
-- zmian mogących wpływać na aktualność wcześniejszych ustaleń.
+| Dostępna informacja | Przydatność przy ustalaniu zakresu |
+|---|---|
+| Marcowy raport dokumentuje wypełnienie formularza i wysłanie odwołania. Próby zaczynały się po zalogowaniu. | Można wykorzystać ustalenia dotyczące niezmienionych pól i ich obsługi w sprawdzonych warunkach. Raport nie obejmuje logowania. |
+| Czerwcowy protokół odbioru nowego modułu logowania zawiera wynik próby wykonanej myszą w środowisku dostawcy. | Pozwala ustalić wersję badanego modułu. Nie potwierdza obsługi klawiaturą w konfiguracji urzędu. |
+| We wrześniu użytkownik zgłosił, że nie może klawiaturą wybrać sposobu logowania. | Zgłoszenie wskazuje etap, wariant i sposób obsługi wymagające sprawdzenia. Nie określa zasięgu bariery. |
 
-Informacje uzyskane podczas wcześniejszych ocen, odbiorów, rozwiązywania problemów, weryfikacji działań, od użytkowników, wykonawców i dostawców oraz z innych wiarygodnych źródeł mogą stanowić podstawę planowania kolejnej oceny.
+Urząd sprawdza aktualną konfigurację i zaczyna od zgłoszonego przypadku. Włącza do próby przekazanie użytkownika do formularza, wysyłkę i uzyskanie potwierdzenia. Może przejść cały proces bez powtarzania szczegółowej oceny każdego niezmienionego pola. Jeżeli termin sprawy jest bliski, równolegle organizuje pomoc.
 
-Szczegółowe zasady identyfikowania luk w wiedzy i ustalania potrzeb dalszego oceniania określa załącznik **Analiza zakresu rozpoznania stanu dostępności i zgodności**.
+Gdy dotychczasowe wyniki wystarczają do udzielenia odpowiedzi, organizacja może je wykorzystać bez ponawiania badania. W razie wątpliwości co do zależności lub rozbieżności między źródłami korzysta z zasad opisanych w załączniku [Przetwarzanie wyników obserwowania i oceniania stanu dostępności i zgodności](przetwarzanie-wynikow-obserwowania-i-oceniania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
 ## 13. Dokumentowanie zakresu oceny
 
-Zakres przeprowadzonej oceny dokumentuje się w sposób umożliwiający prawidłową interpretację uzyskanych wyników i wniosków oraz ustalenie, czego dotyczą.
+### 13.1. Przed oceną
 
-Dokumentacja określa odpowiednio:
+Osoba planująca ocenę wskazuje pytanie, cel, rodzaj oceny, termin, osobę lub podmiot wykonujący ocenę oraz profil, jeśli go wybrano. Określa przewidywany zakres w pięciu wymiarach, metody i istotne ograniczenia. Wyjaśnia, dlaczego wybrano te przypadki i co świadomie pominięto.
 
-- rodzaj oceny (planowa albo doraźna)
-- cel oceny;
-- oceniający;
-- zakres wymagań;
-- zakres funkcjonalny;
-- zakres strukturalny;
-- zakres użytkowy;
-- zakres środowisk użytkowania;
-- zastosowane scenariusze testów i inne metody;
-- czas przeprowadzenia oceny.
-- profil – w przypadku oceny planowej.
+### 13.2. Po ocenie
 
+Osoba przeprowadzająca ocenę wskazuje, kto, kiedy, w jakiej wersji i konfiguracji rozwiązania wykonał poszczególne sprawdzenia. Wiąże wyniki z rzeczywistymi warunkami prób i zastosowanymi metodami. Odnotowuje przypadki pominięte, przerwane lub dodane, przyczyny zmian i ich wpływ na zakres możliwych wniosków.
 
-W przypadku oceny planowej dokumentuje się również zastosowany profil.
+Jeżeli plan jest dostępny i jednoznaczny, wystarczy potwierdzić jego wykonanie i opisać odstępstwa. W prostej sprawie wystarczy wpis w zadaniu lub zgłoszeniu. Profil oceny planowej i najniższy profil stosowania scenariusza nie są właściwościami pojedynczej obserwacji ani wyniku oceny zgodności.
 
-Profil jest właściwością oceny planowej, a najniższy profil stosowania — właściwością scenariusza testu. Nie są one właściwościami pojedynczej obserwacji ani wyniku oceny zgodności.
+### 13.3. Przykład przerwanej próby
 
-Informacje o zakresie oceny stanowią podstawę do ustalenia, w jakim zakresie jej wyniki mogą aktualizować wiedzę o stanie rozwiązania oraz zakres jego rozpoznania.
+W tym wariancie oceny z § 3.7 zespół podjął obie zaplanowane próby wniesienia odwołania.
 
-Szczegółowe zasady utrzymywania i aktualizowania wiedzy określa załącznik **Dokumentowanie wiedzy o stanie dostępności i zgodności**.
+| Przebieg | Zakres wykonany i ograniczenia |
+|---|---|
+| Konfiguracja ze zgłoszenia, obsługa klawiaturą | Uczestnik dotarł do przycisku wyboru sposobu logowania. Po użyciu klawiszy Enter i Spacja okno wyboru nie otworzyło się. Uczestnik nie przeszedł do formularza. Nie sprawdzono innej drogi logowania. |
+| Druga konfiguracja, obsługa klawiaturą z czytnikiem ekranu | Uczestnik wykonał zaplanowany przebieg od odnalezienia usługi po uzyskanie potwierdzenia, w tym korektę błędu i dołączenie pliku. Wynik dotyczy tej konfiguracji i badanego wariantu odwołania. |
+
+**Wynik pierwszej próby** uzasadnia zgłoszenie trudności z uruchomieniem przycisku. Aby potwierdzić barierę w jego obsłudze, osoba oceniająca sprawdza w tych samych warunkach, czy przycisk był aktywny, spełniono warunki jego użycia i można go uruchomić przewidzianym sposobem obsługi klawiaturą.
+
+**Wniosek o całym zadaniu** wymaga jeszcze ustalenia, czy istnieje inna droga logowania dostępna z klawiatury. Jeśli potwierdzona bariera występuje na jedynej drodze i uniemożliwia przejście dalej, można stwierdzić, że użytkownik nie może samodzielnie wnieść odwołania w tych warunkach. Jeśli istnieje inna droga, organizacja sprawdza, czy prowadzi ona do ukończenia zadania.
+
+W pierwszej konfiguracji etapy po logowaniu pozostają niesprawdzone. Wynik drugiej próby nie wypełnia tej luki. Zgłoszenie trudności i udzielenie potrzebnej pomocy nie muszą czekać na zakończenie badania.
+
+### 13.4. Zmiana wersji w czasie oceny
+
+Zespół sprawdził logowanie w wersji 3.1. Przed sprawdzeniem wysyłki dostawca wdrożył wersję 3.2 ze zmienionym modułem logowania. Zespół przypisuje każdej próbie właściwą wersję i zaznacza przerwę w przebiegu. Zestawienie tych wyników nie potwierdza przejścia całej drogi w wersji 3.2.
+
+Po sprawdzeniu zakresu zmiany zespół zachowuje przydatne wyniki dotyczące niezmienionych elementów formularza. W wersji 3.2 ponownie sprawdza logowanie, przekazanie danych do formularza i zależne od logowania etapy. Jeżeli pytanie dotyczy samodzielnego wniesienia odwołania, przechodzi w tej wersji całą drogę do uzyskania potwierdzenia. Może przy tym wykorzystać wcześniejsze szczegółowe oceny niezmienionych pól bez powtarzania każdego testu.
+
+Do interpretacji wyników i aktualizacji wiedzy organizacja wykorzystuje zakres wykonany. Zachowuje powiązanie z planem, aby uwzględnić pominięcia w dalszej pracy. Sposób zachowania tych informacji opisuje załącznik [Dokumentowanie wiedzy o stanie dostępności i zgodności](dokumentowanie-wiedzy-o-stanie-dostepnosci-i-zgodnosci.md).
+
+Sposób wykorzystania wyników tej oceny do rozpoznania, co już wiadomo o całym rozwiązaniu i czego jeszcze trzeba się dowiedzieć, opisuje załącznik [Analizowanie i rozwijanie zakresu rozpoznania stanu dostępności i zgodności](analiza-zakresu-rozpoznania-stanu-dostepnosci-i-zgodnosci.md).
+
+---
