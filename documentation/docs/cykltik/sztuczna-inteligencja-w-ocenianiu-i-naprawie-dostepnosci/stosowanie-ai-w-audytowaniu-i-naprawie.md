@@ -2,6 +2,7 @@
 id: wykorzystywanie-sztucznej-inteligencji-w-ocenianiu-i-rozwiazywaniu-problemow-dostepnosci-cyfrowej
 title: Wykorzystywanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
 sidebar_label: Wykorzystywanie AI
+sidebar_position: 2
 description: Zalecenie dotyczące kontrolowanego wykorzystywania sztucznej inteligencji w ocenianiu dostępności cyfrowej i rozwiązywaniu problemów dostępności oraz zapewniania wiarygodności wyników i odpowiedzialności za rezultaty prac.
 keywords: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, AI, ocenianie dostępności, rozwiązywanie problemów, weryfikacja wyników]
 tags: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów]
