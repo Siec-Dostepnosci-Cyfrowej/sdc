@@ -177,8 +177,8 @@ Inwentaryzacja jest proponowanym sposobem organizacji pracy wspierającym wykona
 
 ## 6. Źródła i opracowania
 
-1. University of Iowa, *Digital Accessibility Portfolio Inventory Guidelines*.
-2. University of Michigan, *Inventory IT for Accessibility*.
+1. University of Iowa, [Digital Accessibility Portfolio Inventory Guidelines](https://accessibility.uiowa.edu/digital-accessibility-portfolio-inventory-guidelines).
+2. University of Michigan, [Inventory IT for Accessibility](https://accessibility.umich.edu/how-to/manage/inventory-it).
 3. W3C, [Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/).
 4. W3C WAI, [Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/).
 5. ETSI, [EN 301 549 V3.2.1 (2021-03), Accessibility requirements for ICT products and services](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf), rozdział 4 i załącznik B.
