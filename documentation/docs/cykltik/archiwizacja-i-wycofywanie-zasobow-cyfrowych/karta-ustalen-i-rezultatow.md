@@ -219,10 +219,10 @@ Nie wymaga to odrębnego badania zgodności całej witryny ani utrzymywania udos
 
 ## 6. Powiązane materiały
 
-- [Sposób postępowania podczas migracji, archiwizacji i wycofywania zasobów](postepowanie-podczas-migracji-archiwizacji-i-wycofywania.md).
+- [Sposób postępowania podczas migracji, archiwizacji i wycofywania zasobów](./postepowanie-podczas-migracji-archiwizacji-i-wycofywania.md).
 - [Zachowanie dostępności cyfrowej podczas migracji](./zachowanie-dostepnosci-podczas-migracji.md).
 - [Dalszy dostęp podczas archiwizacji i wycofywania zasobów ](./dalszy-dostep-podczas-archiwizacji-i-wycofywania.md).
-- [Modułowa lista kontrolna](./-modulowa-lista-kontrolna-migracji-archiwizacji-i-wycofywania.md).
+- [Modułowa lista kontrolna](./modulowa-lista-kontrolna-migracji-archiwizacji-i-wycofywania.md).
 
 ---
 
