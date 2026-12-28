@@ -1,0 +1,8 @@
+{
+  "label": "Sztuczna inteligencja w naprawie i ocenie dostępności cyfrowej",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "Sztuczna inteligencja może zwiększać możliwości organizacji w ocenianiu dostępności cyfrowej i rozwiązywaniu rozpoznanych problemów, ale jej wykorzystanie wiąże się z ryzykiem dokonywania nieprawidłowych ustaleń i wykonywania nieskutecznych działań. Zalecenie określa zasady celowego i kontrolowanego wykorzystywania AI w tych pracach, w tym zapewniania odpowiednich kompetencji, sprawdzania wyników oraz weryfikowania rezultatów. Stosowanie tych zasad umożliwia organizacji korzystanie z możliwości AI przy zachowaniu wiarygodnej wiedzy o stanie dostępności, skuteczności napraw i kontroli nad rezultatami prac."
+  }
+}
