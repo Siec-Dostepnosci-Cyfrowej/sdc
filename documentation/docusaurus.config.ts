@@ -59,7 +59,6 @@ const config: Config = {
     //  PLUGINS
     // =====================================
 
-
 plugins: [
 
     // Podmienia GlossaryPage z pluginu na naszą wersję
@@ -82,7 +81,7 @@ plugins: [
     ],
 
     // Obsługuje załączniki HTML jako zasoby statyczne
-    './src/plugins/html-assets.js',
+    './src/plugins/attachment-assets.js',
 
     // Plugin nadal potrzebny — generuje stronę /slownik
     // i komponent GlossaryTerm
@@ -94,6 +93,7 @@ plugins: [
         },
     ],
 ],
+
     // =====================================
     //  PRESETS
     // =====================================
