@@ -21,7 +21,7 @@ Szkoła może korzystać z gminnego specjalisty i samodzielnie sprawdzać publik
 
 Zespół opracowujący zalecenie wykorzystuje macierz do sprawdzenia, czy projekt wspiera rozpoczęcie, wdrożenie, utrzymanie i doskonalenie praktyk. Organizacja może wykorzystać te same opisy do rozmowy o własnej pracy. Stosowanie macierzy jest dobrowolne.
 
-Punktem odniesienia jest [podstawa koncepcyjna zalecenia](./podstawy-koncepcyjne-samodzielnego-sprawdzania-dostepnosci-cyfrowej.md). Oznaczenia 3.1–3.16 odnoszą się do proponowanych praktyk realizacji zalecenia 26 w wersji 0.3. Wskazują miejsca do sprawdzenia. Każdą praktykę ocenia się oddzielnie.
+Punktem odniesienia jest załącznik [Podstawy koncepcyjne…](./podstawy-koncepcyjne-samodzielnego-sprawdzania-dostepnosci-cyfrowej.md). Oznaczenia 3.1–3.16 odnoszą się do proponowanych praktyk realizacji zalecenia 26. Wskazują miejsca do sprawdzenia. Każdą praktykę ocenia się oddzielnie.
 
 ---
 
@@ -153,7 +153,7 @@ Odniesienie do projektu – 3.6.
 |---|---|
 | 1. Początkowy | Pracownik próbuje wykonać zadanie przy użyciu innego sposobu obsługi niż zwykle. |
 | 2. Porządkowania | Ustalono potrzebne sposoby percepcji, rozumienia i obsługi oraz próby wymagające wsparcia. |
-| 3. Wdrażania | Zespół sprawdza istotne warianty, także poprawianie błędów i zakończenie sprawy. Oznacza zakres nierozpoznany. |
+| 3. Wdrażania | Zespół sprawdza istotne warianty, także poprawianie błędów i zakończenie sprawy. Warianty, których nie sprawdzono, oznacza się jako zakres nierozpoznany |
 | 4. Utrwalania i doskonalenia | Doświadczenia użytkowników zmieniają scenariusze. Zespół potwierdza przydatność zmian w kolejnych badaniach. |
 
 **Przykład dowodu.** Przebieg tej samej sprawy z klawiaturą i z czytnikiem ekranu.

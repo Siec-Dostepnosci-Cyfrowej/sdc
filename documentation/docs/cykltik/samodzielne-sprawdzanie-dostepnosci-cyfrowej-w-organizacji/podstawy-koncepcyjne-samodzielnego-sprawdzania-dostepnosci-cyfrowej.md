@@ -25,7 +25,7 @@ Pracownik może opisać przeszkodę, wskazać warunki jej wystąpienia i sprawdz
 
 Organizowanie pracy obejmuje określanie oczekiwanych rezultatów, ustalanie wymagań, powierzanie zadań oraz sprawdzanie i ocenianie efektów. Organizacja potrzebuje tych umiejętności także w odniesieniu do dostępności cyfrowej. Bez nich trudno ustalić, czy przyjęte standardy są przydatne, czy wykonawca wywiązał się z zadania i czy poprawa przyniosła użytkownikom oczekiwaną korzyść.
 
-**Cel zalecenia**
+### Cel zalecenia
 
 > Zwiększenie samodzielności organizacji w rozpoznawaniu barier dostępności cyfrowej, zapobieganiu ich powstawaniu i sprawdzaniu skuteczności działań podejmowanych w celu zapewnienia dostępności cyfrowej.
 
@@ -35,7 +35,7 @@ Organizowanie pracy obejmuje określanie oczekiwanych rezultatów, ustalanie wym
 | Zapobieganie barierom | Zespół włącza próbę przewijania do sprawdzania kolejnych szablonów przed publikacją. | Wykrywa i usuwa podobny problem przed udostępnieniem strony. |
 | Sprawdzanie skuteczności działań | Po zmianie nagłówka redaktor ponawia próbę w warunkach, w których wystąpił problem. | Godziny można odczytać i wybrać seans. |
 
-**Zalecenie 26**
+### Zalecenie
 
 > Organizacja włącza sprawdzanie dostępności cyfrowej do swoich procesów pracy. Zapewnia pracownikom odpowiednie przygotowanie, czas, metody, narzędzia i dostęp do potrzebnego wsparcia specjalistycznego. Systematycznie rozwija i doskonali praktykę samodzielnego sprawdzania dostępności cyfrowej oraz wykorzystywania wyników sprawdzeń.
 
@@ -97,7 +97,7 @@ Standard funkcjonalny opisuje oczekiwane działanie. Scenariusz użytkownika wyz
 
 ### Jakie właściwości warto sprawdzać
 
-Na podstawie dziewięciu wzorców Funkcjonalnej Metody Oceny Dostępności (FAEM) można sformułować pytania do wyboru stosownie do zadania.
+W zależności od przeznaczenia badanego rozwiązania i zadań wykonywanych przez użytkownika można wykorzystać poniższe pytania do sprawdzenia właściwości warunkujących dostępność cyfrową.
 
 | Właściwość | Pytanie użytkownika |
 |---|---|
@@ -176,7 +176,6 @@ Zalecenie o wzajemnym wsparciu pomaga zorganizować wspólne zasoby. Zalecenie 2
 - [The WebAIM Strategic Accessibility Framework](https://webaim.org/articles/strategicframework/) – rozpatrywanie warunków działania, przebiegu prac i wyników.
 - [W3C WAI, Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) – organizowanie, planowanie i utrzymywanie działań.
 - [W3C WAI, Easy Checks](https://www.w3.org/WAI/test-evaluate/easy-checks/), [udział użytkowników w ocenianiu](https://www.w3.org/WAI/test-evaluate/involving-users/) oraz [WCAG-EM](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/) – dobór zakresu i podstaw wnioskowania.
-- Stefan Wajda, LepszyWeb, materiały robocze FAEM – wzorce testów funkcjonalnych, standardy strony głównej, nagłówka i menu oraz instrukcja badania menu. Pytania w części 5 stanowią adaptację na potrzeby zalecenia.
 
 [Macierz dojrzałości praktyk](./macierz-dojrzalosci-praktyk-samodzielnego-sprawdzania-dostepnosci-cyfrowej.md) pozwala prześledzić rozwój poszczególnych praktyk i sprawdzić, czy zalecenie daje podstawy do ich podjęcia i doskonalenia.
 
