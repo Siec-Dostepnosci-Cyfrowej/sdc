@@ -2,7 +2,7 @@
 id: macierz-dojrzalosci-praktyk-rozwiazywania-problemow-dostepnosci-cyfrowej
 title: Macierz dojrzałości praktyk rozwiązywania problemów dostępności cyfrowej
 description: Macierz pomaga ocenić, jak organizacja usuwa bariery, ogranicza zaległości, utrzymuje zdolność naprawczą i doskonali swoje działanie.
-sidebar_label: Podstawy koncepcyjne
+sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
 tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
 opracowanie: Stefan Wajda
