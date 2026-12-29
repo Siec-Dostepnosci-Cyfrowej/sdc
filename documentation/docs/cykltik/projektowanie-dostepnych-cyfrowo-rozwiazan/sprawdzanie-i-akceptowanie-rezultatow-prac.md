@@ -3,7 +3,7 @@ id: sprawdzanie-i-akceptowanie-rezultatow-prac
 title: Sprawdzanie i akceptowanie rezultatów prac
 description: Przewodnik uzyskiwania i wykorzystywania wiarygodnych podstaw do akceptowania i korygowania rezultatów prac projektowych i wykonawczych związanych z dostępnością cyfrową.
 sidebar_label: Sprawdzanie i akceptowanie rezultatów prac
-sidebar_position: 7
+sidebar_position: 8
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

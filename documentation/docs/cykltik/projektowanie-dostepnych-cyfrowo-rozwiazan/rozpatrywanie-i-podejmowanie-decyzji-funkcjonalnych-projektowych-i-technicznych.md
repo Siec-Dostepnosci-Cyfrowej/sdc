@@ -3,7 +3,7 @@ id: rozpatrywanie-i-podejmowanie-decyzji-funkcjonalnych-projektowych-i-techniczn
 title: Rozpatrywanie i podejmowanie decyzji funkcjonalnych, projektowych i technicznych
 description: Przewodnik rozpoznawania wymagań, rozpatrywania wariantów rozwiązań, oceny ich wykonalności i przydatności oraz rozstrzygania trudności i ograniczeń z uwzględnieniem dostępności cyfrowej.
 sidebar_label: Podejmowanie decyzji
-sidebar_position: 4
+sidebar_position: 5
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

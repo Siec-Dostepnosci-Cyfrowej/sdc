@@ -2,7 +2,7 @@
 id: projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych
 title: Projektowanie i tworzenie dostępnych rozwiązań cyfrowych
 description: Zalecenie dotyczące kształtowania dostępności cyfrowej podczas podejmowania i realizowania decyzji funkcjonalnych, projektowych i technicznych.
-sidebar_label: Zalecenie 19 i opracowanie
+sidebar_label: Opracowanie zalecenia 19
 sidebar_position: 0
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
@@ -259,4 +259,14 @@ Organizacja korzysta z materiałów stosownie do potrzeb i rodzaju prac. Do pier
 
 ---
 
-*Wersja robocza po weryfikacji koncepcji, macierzy dojrzałości praktyk i wprowadzeniu korekt zestawu załączników Z1–Z7, ze wsparciem sztucznej inteligencji w toku prac redakcyjnych prowadzonych przez Stefana Wajdę. Przeznaczona do uzgodnienia przed publikacją.*
+## Historia wwrsji
+
+## Historia wersji
+
+| Wersja | Data | Etap | Opis zmian |
+|---|---|---|---|
+| 0.1 | 22.12.2026 | Projekt roboczy | Do uzgodnienia  |
+
+---
+
+**Nota redakcyjna**: Wersja robocza po weryfikacji koncepcji, macierzy dojrzałości praktyk i wprowadzeniu korekt zestawu załączników Z1–Z7, ze wsparciem sztucznej inteligencji w toku prac redakcyjnych. Przeznaczona do uzgodnienia przed publikacją.

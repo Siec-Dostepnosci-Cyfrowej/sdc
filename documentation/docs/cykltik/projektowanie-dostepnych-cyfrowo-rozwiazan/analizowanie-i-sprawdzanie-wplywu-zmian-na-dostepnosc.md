@@ -3,7 +3,7 @@ id: analizowanie-i-sprawdzanie-wplywu-zmian-na-dostepnosc
 title: Analizowanie i sprawdzanie wpływu zmian na dostępność
 description: Przewodnik rozpoznawania przewidywanego i rzeczywistego wpływu zmian na dostępność cyfrową, potwierdzania skuteczności korekt oraz wykorzystywania zmian do poprawy dostępności rozwiązań.
 sidebar_label: Wpływ zmian na dostępność
-sidebar_position: 8
+sidebar_position: 9
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

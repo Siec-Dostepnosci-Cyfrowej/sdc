@@ -3,7 +3,7 @@ id: przekladanie-wymagan-dostepnosci-na-projekt-i-wykonanie-rozwiazania
 title: Przekładanie wymagań dostępności na projekt i wykonanie rozwiązania
 description: Przewodnik określania oczekiwanych właściwości dostępnościowych, przygotowywania informacji do wykonania prac oraz zachowywania związku między wymaganiami, decyzjami, wykonaniem i dowodami.
 sidebar_label: Projekt i wykonanie
-sidebar_position: 5
+sidebar_position: 6
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

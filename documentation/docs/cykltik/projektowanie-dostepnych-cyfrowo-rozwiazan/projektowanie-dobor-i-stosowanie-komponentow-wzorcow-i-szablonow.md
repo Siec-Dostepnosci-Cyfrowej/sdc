@@ -3,7 +3,7 @@ id: projektowanie-dobor-i-stosowanie-komponentow-wzorcow-i-szablonow
 title: Projektowanie, dobór i stosowanie komponentów, wzorców i szablonów
 description: Przewodnik tworzenia, doboru, sprawdzania, stosowania i aktualizowania zasobów wielokrotnego wykorzystania w celu kształtowania dostępnych, spójnych i przewidywalnych rozwiązań cyfrowych.
 sidebar_label: Komponenty, wzorce i szablony
-sidebar_position: 6
+sidebar_position: 7
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

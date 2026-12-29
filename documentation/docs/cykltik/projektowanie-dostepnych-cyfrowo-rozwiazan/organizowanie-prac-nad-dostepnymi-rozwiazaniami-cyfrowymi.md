@@ -3,7 +3,7 @@ id: organizowanie-prac-nad-dostepnymi-rozwiazaniami-cyfrowymi
 title: Organizowanie prac nad dostępnymi rozwiązaniami cyfrowymi
 description: Przewodnik integrowania dostępności cyfrowej z organizacją prac projektowych, wykonawczych i rozwojowych oraz rozwijania zdolności organizacji do skutecznego wykonywania tych prac.
 sidebar_label: Organizowanie prac
-sidebar_position: 2
+sidebar_position: 3
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.

@@ -3,7 +3,7 @@ id: rozpoznawanie-potrzeb-uzytkownikow-i-wykorzystywanie-wynikow-badan-w-projekt
 title: Rozpoznawanie potrzeb użytkowników i wykorzystywanie wyników badań w projektowaniu
 description: Przewodnik rozpoznawania potrzeb różnorodnych użytkowników i kontekstów korzystania, oceny przydatności posiadanej wiedzy, prowadzenia dostępnych i inkluzywnych badań na etapie projektowania oraz wykorzystywania ich wyników w decyzjach projektowych.
 sidebar_label: Potrzeby i badania użytkowników
-sidebar_position: 3
+sidebar_position: 4
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
