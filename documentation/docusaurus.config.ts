@@ -82,7 +82,7 @@ plugins: [
     ],
 
     // Obsługuje załączniki HTML jako zasoby statyczne
-    './plugins/html-assets.js',
+    './src/plugins/html-assets.js',
 
     // Plugin nadal potrzebny — generuje stronę /slownik
     // i komponent GlossaryTerm
