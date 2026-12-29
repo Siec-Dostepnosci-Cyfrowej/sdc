@@ -22,13 +22,15 @@ Macierz pomaga rozpoznać, jak organizacja prowadzi inwentaryzację na potrzeby 
 
 ---
 
-## 2. Poziomy dojrzałości SDC
+## 2. Poziomy dojrzałości praktyk przyjęte w macierzy
+
+Macierz przedstawia pomocniczy sposób oceny rozwoju poszczególnych praktyk. Nie stanowi obowiązkowego modelu oceny dojrzałości organizacji ani dodatkowego zalecenia Ministra Cyfryzacji.
 
 | Poziom | Charakterystyka |
 | --- | --- |
 | 1. Początkowy | Działania wynikają z bieżących potrzeb i wiedzy poszczególnych osób. |
 | 2. Porządkowania | Organizacja celowo rozpoznaje zasoby, uzupełnia informacje i ustala podział zadań. |
-| 3. Wdrażania | Organizacja stosuje powtarzalny sposób działania w bieżącej pracy. Jest to podstawowy model realizacji zalecenia. |
+| 3. Wdrażania | Organizacja stosuje powtarzalny sposób działania w bieżącej pracy i osiąga oczekiwane rezultaty praktyki. |
 | 4. Utrwalania i doskonalenia | Praktyka jest utrwalona. Organizacja sprawdza skuteczność, usuwa przyczyny niedostatków i ogranicza zbędny nakład pracy. |
 
 ---
