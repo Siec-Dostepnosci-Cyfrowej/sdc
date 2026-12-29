@@ -78,6 +78,10 @@ const config: Config = {
                 ],
             },
         ],
+		
+		[
+            './plugins/html-assets.js',
+		],
 
         // Plugin nadal potrzebny — generuje stronę /slownik i komponent GlossaryTerm
         [

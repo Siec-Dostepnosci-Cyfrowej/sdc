@@ -1,25 +1,24 @@
 import React from 'react';
-import useBaseUrl from '@docusaurus/useBaseUrl';
 
 export default function Zalacznik({
   plik,
   nazwa,
+  nazwaPliku,
   format = 'HTML',
   rozmiar
 }) {
-  const url = useBaseUrl(plik);
+  const opis = `${format}${rozmiar ? `, ${rozmiar}` : ''}`;
 
   return (
     <ul>
       <li>
-        <a href={url}>
-          Wyświetl: {nazwa} ({format})
+        <a href={plik}>
+          Wyświetl: {nazwa} ({opis})
         </a>
       </li>
       <li>
-        <a href={url} download>
-          Pobierz: {nazwa} ({format}
-          {rozmiar ? `, ${rozmiar}` : ''})
+        <a href={plik} download={nazwaPliku || true}>
+          Pobierz: {nazwa} ({opis})
         </a>
       </li>
     </ul>
