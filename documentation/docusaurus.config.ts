@@ -59,40 +59,41 @@ const config: Config = {
     //  PLUGINS
     // =====================================
 
-    plugins: [
 
-        // Podmienia GlossaryPage z pluginu na naszą wersję (NormalModuleReplacementPlugin)
-        glossaryPageOverride,
+plugins: [
 
-        [
-            '@barrierenlos/docusaurus-prerender-mermaid',
-            {
-                contentPaths: ['docs'],
-                outputDir: 'img/diagrams',
-                outputFormat: 'svg',
-                mmdcArgs: [
-                    '-b',
-                    'transparent',
-                    '--puppeteerConfigFile',
-                    './puppeteer.config.json',
-                ],
-            },
-        ],
-		
-		[
-            './plugins/html-assets.js',
-		],
+    // Podmienia GlossaryPage z pluginu na naszą wersję
+    // (NormalModuleReplacementPlugin)
+    glossaryPageOverride,
 
-        // Plugin nadal potrzebny — generuje stronę /slownik i komponent GlossaryTerm
-        [
-            'docusaurus-plugin-glossary',
-            {
-                glossaryPath: 'slownik/slownik.json',
-                routePath: '/sdc/slownik',
-            },
-        ],
+    [
+        '@barrierenlos/docusaurus-prerender-mermaid',
+        {
+            contentPaths: ['docs'],
+            outputDir: 'img/diagrams',
+            outputFormat: 'svg',
+            mmdcArgs: [
+                '-b',
+                'transparent',
+                '--puppeteerConfigFile',
+                './puppeteer.config.json',
+            ],
+        },
     ],
 
+    // Obsługuje załączniki HTML jako zasoby statyczne
+    './plugins/html-assets.js',
+
+    // Plugin nadal potrzebny — generuje stronę /slownik
+    // i komponent GlossaryTerm
+    [
+        'docusaurus-plugin-glossary',
+        {
+            glossaryPath: 'slownik/slownik.json',
+            routePath: '/sdc/slownik',
+        },
+    ],
+],
     // =====================================
     //  PRESETS
     // =====================================
