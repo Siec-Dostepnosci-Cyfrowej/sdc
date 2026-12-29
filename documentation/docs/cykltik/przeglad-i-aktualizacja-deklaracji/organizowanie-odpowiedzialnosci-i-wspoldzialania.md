@@ -184,7 +184,7 @@ Macierz dojrzałości praktyk SDC pozwala organizacji ocenić i planować rozwó
 
 - [Z1. Organizowanie przeglądu i aktualizacji deklaracji dostępności](./organizowanie-przegladu-i-aktualizacji-deklaracji-dostepnosci.md).
 - [Z2. Karta przeglądu i aktualizacji deklaracji dostępności](./karta-przegladu-i-aktualizacji-deklaracji-dostepnosci.md).
-- [Z3. Lista kontrolna przeglądu i publikacji deklaracji dostępności](./lista-kontrolna-przegladu-i-publikacji-deklaracji-dostepnosci.md).
+- [Z3. Lista kontrolna przeglądu i publikacji deklaracji dostępności](./lista-kontrolna-przegladu-deklaracji-dostepnosci.md).
 - [Z4. Zasady dokumentowania podstaw deklaracji dostępności](./zasady-dokumentowania-podstaw-deklaracji-dostepnosci.md).
 - Zalecenia SDC dotyczące inwentaryzacji zasobów cyfrowych, obserwowania i oceniania stanu dostępności i zgodności, samodzielnego sprawdzania dostępności cyfrowej, rozwiązywania problemów, współpracy i wsparcia oraz ciągłości zapewniania dostępności cyfrowej.
 
