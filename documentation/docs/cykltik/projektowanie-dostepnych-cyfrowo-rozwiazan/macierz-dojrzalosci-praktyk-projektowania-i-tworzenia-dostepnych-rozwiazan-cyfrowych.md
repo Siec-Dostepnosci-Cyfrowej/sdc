@@ -31,6 +31,8 @@ Macierz służy:
 
 Adresatami są podmioty publiczne o zróżnicowanej wielkości, zasobach i dojrzałości, zarówno tworzące rozwiązania własnymi siłami, jak i korzystające z wykonawców oraz wspólnych lub zewnętrznych zasobów.
 
+Macierz jest proponowanym narzędziem wspierającym samoocenę i rozwijanie praktyk organizacyjnych. Organizacja może korzystać z innych metod rozpoznawania i doskonalenia praktyk. Nie jest wymagane osiągnięcie określonego poziomu dojrzałości jako warunek realizacji zalecenia.
+
 Macierz nie jest modelem etapów realizacji projektu, listą obowiązkowych czynności ani metodą oceniania zgodności rozwiązania z wymaganiami dostępności. Nie ustanawia dodatkowych wymagań technicznych. Wysoka dojrzałość praktyk nie jest dowodem zgodności każdego rozwiązania, a stwierdzenie zgodności pojedynczego rozwiązania nie jest dowodem dojrzałości organizacji.
 
 ---
@@ -56,7 +58,7 @@ Funkcje nie odpowiadają kolejnym etapom procesu. Rozpoznawanie, organizowanie, 
 
 Obszary wyodrębniono według funkcji pełnionych przez praktyki, a nie według rodzaju czynności, uczestników prac czy dokumentów. Jedna czynność i jeden dowód mogą służyć kilku funkcjom, o ile rzeczywiście potwierdzają ich realizację. Przykładowo badanie prototypu z użytkownikami może pogłębiać rozpoznanie potrzeb, wspierać wybór projektu, służyć walidacji i dostarczać podstawy rozstrzygnięcia.
 
-Każdy z 25 obszarów ma określoną oczekiwaną zdolność, charakterystyki czterech poziomów dojrzałości i przykładowe dowody. Zachowano oznaczenia obszarów z poprzedniej wersji, rozdzielając M12 na M12a i M12b.
+Każdy z 25 obszarów ma określoną oczekiwaną zdolność, charakterystyki czterech poziomów dojrzałości i przykładowe dowody. Praktyki dotyczące zapewniania informacji potrzebnych do wykonania prac oraz prawidłowego wykonywania przyjętych rozwiązań opisano odrębnie jako M12a i M12b.
 
 ### 2.2. Poziomy dojrzałości
 
@@ -208,7 +210,7 @@ M07 nie zastępuje zarządzania zaopatrzeniem ani odbioru rozwiązania. Pozosta�
 | 1. Początkowy | Decyzje projektowe są podejmowane bez potrzebnej wiedzy uzyskiwanej z badań z użytkownikami. Badania nie uwzględniają istotnych grup lub sposobów korzystania, odbywają się zbyt późno albo ich wyniki nie wpływają na decyzje. |
 | 2. Porządkowania | Organizacja ustala pytania projektowe, potrzebę i zakres udziału użytkowników, rozpoznaje możliwości przeprowadzenia badań oraz zapewnienia dostępnego udziału. Wykonuje pierwsze badania lub pozyskuje wcześniejsze wyniki i podejmuje próby ich wykorzystywania w projektowaniu. |
 | 3. Wdrażania | Organizacja prowadzi lub pozyskuje badania z użytkownikami dostatecznie wcześnie, by ich wyniki mogły wpływać na decyzje, oraz ponawia je stosownie do potrzeb. Dobór uczestników uwzględnia różnorodność użytkowników, w tym istotne dla rozwiązania potrzeby osób z niepełnosprawnościami. Metody, materiały i warunki udziału są dostępne, z odpowiednimi dostosowaniami. Wyniki są wykorzystywane do rozpatrywania, uzasadniania i weryfikowania decyzji, a przydatność wcześniej uzyskanej wiedzy jest sprawdzana. |
-| 4. Utrwalania i doskonalenia | Organizacja ocenia przydatność badań dla decyzji projektowych, reprezentatywność rozpoznawanych doświadczeń w stosunku do pytań badawczych oraz bariery uczestnictwa. Doskonali planowanie badań, dostępność udziału, sposób syntezy wyników i ich wykorzystywania, a potrzebę dalszych badań ustala na podstawie nierozpoznanych zagadnień i skutków wcześniejszych decyzji. |
+| 4. Utrwalania i doskonalenia | Organizacja ocenia przydatność badań dla decyzji projektowych, adekwatność doboru uczestników i rozpoznawanych doświadczeń do pytań badawczych oraz bariery uczestnictwa. Doskonali planowanie badań, dostępność udziału, sposób syntezy wyników i ich wykorzystywania, a potrzebę dalszych badań ustala na podstawie nierozpoznanych zagadnień i skutków wcześniejszych decyzji. |
 
 **Przykładowe dowody:** przygotowanie – pytania badawcze, plan doboru uczestników i warunków dostępnego udziału, dostępne materiały; stosowanie i efekty – wyniki badań makiet, prototypów lub istniejących rozwiązań, synteza doświadczeń osób z niepełnosprawnościami, ślad wpływu ustaleń na wybór lub potwierdzenie projektu; trwałość i doskonalenie – ocena niewystarczającego rozpoznania, doskonalenie organizacji badań, wykorzystanie wyników w kolejnych projektach po sprawdzeniu ich przydatności.
 

@@ -261,7 +261,7 @@ Zastosowanie innej formy realizacji nie uzasadnia pominięcia funkcji potrzebnej
 
 ### 4.3. Skuteczność praktyk w pracach powierzanych
 
-Organizacja kształtuje uzgodnienia dotyczące współpracy w toku prac tak, by umożliwiały jej uzyskiwanie wiedzy i oddziaływanie na rezultat wtedy, gdy jest to potrzebne i możliwe w ramach przyjętych warunków realizacji.
+Organizacja uwzględnia potrzebę współpracy, dostępu do rezultatów pośrednich i wyników sprawdzeń już podczas przygotowywania zamówienia oraz określania warunków umowy. W toku prac wykorzystuje uzgodnione możliwości uzyskiwania wiedzy i oddziaływania na rezultat, odpowiednio do charakteru prac i warunków ich realizacji.
 
 Ogólna deklaracja wykonawcy, że rozwiązanie będzie dostępne, nie wystarcza do rozpoznania skuteczności jego praktyk. Istotne jest to, czy wykonawca rzeczywiście uwzględnia dostępność w istotnych decyzjach, wykonuje prace w uzgodniony sposób, pozyskuje odpowiednie dowody i reaguje na wykryte nieprawidłowości. Nie wymaga to narzucania wykonawcy identycznej metody organizowania prac, jeżeli jego sposób działania skutecznie realizuje potrzebne funkcje.
 

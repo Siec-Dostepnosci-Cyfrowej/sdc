@@ -565,15 +565,15 @@ Rozróżnia się dojrzałość praktyk w określonym zakresie, zasięg ich fakty
 
 Macierz zawiera uproszczoną kartę pierwszego rozpoznania MP01–MP07 oraz pytania przekrojowe o doskonalenie i trwałość zdolności. Karta pozwala rozpocząć rozwijanie praktyk bez przeprowadzania pełnego rozpoznania 25 obszarów. Nie zastępuje przypisania poziomów dojrzałości i nie stanowi podstawy liczbowej oceny organizacji.
 
-### 13.1. Od koncepcji do praktyk
+### 13.4. Od koncepcji do praktyk
 
 [Macierz dojrzałości praktyk projektowania i tworzenia dostępnych rozwiązań cyfrowych](./macierz-dojrzalosci-praktyk-projektowania-i-tworzenia-dostepnych-rozwiazan-cyfrowych.md) służy rozpoznaniu zdolności, a [Z1. Organizowanie prac nad dostępnymi rozwiązaniami cyfrowymi](./organizowanie-prac-nad-dostepnymi-rozwiazaniami-cyfrowymi.md) – przygotowaniu organizacyjnych warunków działania. Kolejne przewodniki rozwijają funkcje: [Z2. Rozpoznawanie potrzeb użytkowników i wykorzystywanie wyników badań w projektowaniu](./rozpoznawanie-potrzeb-uzytkownikow-i-wykorzystywanie-wynikow-badan-w-projektowaniu.md), [Z3. Rozpatrywanie i podejmowanie decyzji funkcjonalnych, projektowych i technicznych](./rozpatrywanie-i-podejmowanie-decyzji-funkcjonalnych-projektowych-i-technicznych.md), [Z4. Przekładanie wymagań dostępności na projekt i wykonanie rozwiązania](./przekladanie-wymagan-dostepnosci-na-projekt-i-wykonanie-rozwiazania.md), [Z5. Projektowanie, dobór i stosowanie komponentów, wzorców i szablonów](./projektowanie-dobor-i-stosowanie-komponentow-wzorcow-i-szablonow.md), [Z6. Sprawdzanie i akceptowanie rezultatów prac](./sprawdzanie-i-akceptowanie-rezultatow-prac.md) oraz [Z7. Analizowanie i sprawdzanie wpływu zmian na dostępność](./analizowanie-i-sprawdzanie-wplywu-zmian-na-dostepnosc.md). Pełny wykaz znajduje się w [sekcji 8 zalecenia 19](./projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych#8-załączniki). Funkcje te mogą być realizowane przez wspólne działania i korzystać z tych samych informacji; nie są odrębnymi etapami obowiązkowej procedury.
 
-Rozpoznanie braku praktyki w Z2 stanowi podstawę do wyboru i proporcjonalnego wykorzystania odpowiedniego przewodnika. Nie wymaga opracowania osobnego planu czy procedury dla każdego obszaru.
+Rozpoznanie braku lub nieskuteczności praktyki, między innymi przy wykorzystaniu macierzy dojrzałości, może stanowić podstawę do wyboru i proporcjonalnego wykorzystania odpowiedniego przewodnika. Nie wymaga opracowania osobnego planu czy procedury dla każdego obszaru.
 
 ---
 
-## 14. Podstawa i status uzgodnionej koncepcji
+## 14. Podstawa i status proponowanej koncepcji
 
 Koncepcja została zrekonstruowana na podstawie projektu zalecenia oraz rozwinięta w kolejnych etapach weryfikacji. Wykorzystano perspektywy zarządzania organizacją, zarządzania jakością i zasad projektowania rozwiązań, w tym podejście oparte na ryzyku, odpowiedzialność połączoną z możliwością działania, projektowanie zorientowane na użytkowników, weryfikację i walidację, usuwanie przyczyn nieskuteczności oraz uczenie się organizacji.
 
@@ -600,7 +600,7 @@ Koncepcję zweryfikowano także poprzez scenariusze zastosowania i przypadki nie
 | Szczegółowa weryfikacja macierzy | DM01–DM15 (15) | Sekcje 7.5–7.11, 8.6, 9 i 13 oraz skorygowana macierz; w tym 25 obszarów zamiast 24, 100 charakterystyk poziomów, zasady oceny i narzędzia pierwszego oraz pełnego rozpoznania. |
 | **Łącznie** | **105** | **Skonsolidowana koncepcja i skorygowana macierz.** |
 
-Zestawienie ma charakter redakcyjnej mapy konsolidacji, a nie odtworzenia kolejnych wersji analiz. Rozstrzygnięcia dotyczące konstrukcji i charakterystyk macierzy są uszczegółowione w odrębnym materiale metodycznym.
+Zestawienie ma charakter redakcyjnej mapy konsolidacji, a nie odtworzenia kolejnych wersji analiz. Nie stanowi samodzielnego dowodu poprawności poszczególnych rozstrzygnięć ani podstawy do uznania koncepcji za zaakceptowaną przez Sieć. Rozstrzygnięcia dotyczące konstrukcji i charakterystyk macierzy są uszczegółowione w odrębnym materiale metodycznym.
 
 Przeprowadzone weryfikacje i kontrola spójności służyły sprawdzeniu poprawności koncepcyjnej, logicznej, wykonalności założeń oraz ich przydatności do rozpatrywanych sytuacji. Nie stanowią empirycznej walidacji skuteczności modelu we wszystkich typach organizacji. Praktyczne stosowanie zalecenia i macierzy może dostarczyć dalszej wiedzy potrzebnej do ich doskonalenia.
 

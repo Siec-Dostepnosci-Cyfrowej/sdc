@@ -295,7 +295,7 @@ Funkcje te mogą być realizowane przez jedną osobę, gdy charakter prac, jej k
 
 ### 4.6. Od pytania decyzyjnego do scenariusza testu
 
-Organizacja korzysta z [Biblioteki testów dostępności cyfrowej Sieci Dostępności Cyfrowej](https://siec-dostepnosci-cyfrowej.github.io/sdc/docs/category/biblioteka-test%C3%B3w-dost%C4%99pno%C5%9Bci-cyfrowej) i [zasad stosowania biblioteki](https://siec-dostepnosci-cyfrowej.github.io/sdc/docs/cykltik/biblioteka-testow-dostepnosci/zasady-stosowania-biblioteki-testow-dostepnosci-cyfrowej). Wyszukuje scenariusz według przedmiotu (cecha, obiekt, proces użytkownika), wymagania, rodzaju rozwiązania oraz profilu stosowania. Rozpoznaje zakres i warunki konkretnej karty, a następnie dobiera sprawdzenia dodatkowe potrzebne do decyzji.
+Organizacja może korzystać z [Biblioteki testów dostępności cyfrowej Sieci dostępności cyfrowej](../biblioteka-testow-dostepnosci/zasady-stosowania-biblioteki-testow-dostepnosci-cyfrowej) oraz innych przydatnych metod sprawdzania dostępności. Dobierając scenariusze, uwzględnia ich aktualność, status opracowania, przedmiot, zakres i warunki stosowania. W razie potrzeby uzupełnia sprawdzenia odpowiednio do rozpatrywanej decyzji.
 
 | Pytanie decyzyjne i kryterium | Konkretny scenariusz lub metoda | Granica wniosku i uzupełnienie |
 | --- | --- | --- |

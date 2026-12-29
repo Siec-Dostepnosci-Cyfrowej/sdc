@@ -27,6 +27,8 @@ Organizacja uwzględnia wymagania dostępności cyfrowej przy projektowaniu funk
 
 ## 3. Proponowane praktyki realizacji zalecenia
 
+Poniższe praktyki stanowią opracowanie Sieci dostępności cyfrowej wspierające realizację zalecenia Ministra Cyfryzacji. Organizacja dobiera sposób ich wykorzystania odpowiednio do charakteru prowadzonych prac, swoich potrzeb i warunków działania. Praktyki nie ustanawiają dodatkowych obowiązków prawnych ani odrębnych wymagań dostępności cyfrowej.
+
 ### 3.1. Uwzględnianie dostępności od początku prac
 
 Organizacja uwzględnia dostępność cyfrową podczas przygotowywania i planowania prac oraz od rozpoczęcia projektowania rozwiązania lub jego zmiany.
@@ -45,7 +47,7 @@ Wykorzystuje przydatną wiedzę o rozwiązaniu rozwijanym, zastępowanym lub pod
 
 ### 3.3. Badania z użytkownikami podczas projektowania
 
-Organizacja prowadzi badania z użytkownikami na etapie projektowania, aby rozpoznać ich potrzeby, rozpatrywać możliwe rozwiązania oraz oceniać przyjęte założenia, projekty i prototypy przed dokonaniem istotnych wyborów.
+Organizacja wykorzystuje wyniki badań z użytkownikami na etapie projektowania, aby rozpoznać ich potrzeby, rozpatrywać możliwe rozwiązania oraz oceniać przyjęte założenia, projekty i prototypy. Prowadzi nowe badania, gdy posiadana wiedza jest niewystarczająca do podjęcia istotnych decyzji projektowych.
 
 Badania uwzględniają różnorodność użytkowników, w tym osoby z niepełnosprawnościami oraz istotne dla rozwiązania sposoby korzystania. Organizacja zapewnia dostępność materiałów, metod i warunków udziału w badaniach oraz dostosowania odpowiednie do potrzeb uczestników.
 
@@ -214,7 +216,9 @@ Ocena skuteczności praktyk, wykorzystywanie doświadczeń i usuwanie przyczyn n
 
 ## 5. Podstawa prawna
 
-- [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych](https://eli.gov.pl/eli/DU/2019/848/ogl), w aktualnym brzmieniu, w tym [tekst jednolity Dz.U. 2023 poz. 1440, art. 5 i załącznik](https://eli.gov.pl/api/acts/DU/2023/1440/text.html).
+- [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych](https://eli.gov.pl/eli/DU/2019/848/ogl), w aktualnym brzmieniu, w szczególności art. 5 i załącznik – w zakresie rozwiązań objętych przepisami tej ustawy.
+
+W przypadku innych rozwiązań cyfrowych organizacja ustala wymagania na podstawie mających do nich zastosowanie przepisów, norm, zobowiązań oraz przyjętych standardów.
 
 ## 6. Źródła i opracowania
 
@@ -255,4 +259,4 @@ Organizacja korzysta z materiałów stosownie do potrzeb i rodzaju prac. Do pier
 
 ---
 
-*Wersja robocza po weryfikacji koncepcji, macierzy dojrzałości praktyk i wprowadzeniu uzgodnionych korekt zestawu Z1–Z9, ze wsparciem sztucznej inteligencji w toku prac redakcyjnych prowadzonych przez Stefana Wajdę. Przeznaczona do uzgodnienia przed publikacją.*
+*Wersja robocza po weryfikacji koncepcji, macierzy dojrzałości praktyk i wprowadzeniu korekt zestawu załączników Z1–Z7, ze wsparciem sztucznej inteligencji w toku prac redakcyjnych prowadzonych przez Stefana Wajdę. Przeznaczona do uzgodnienia przed publikacją.*

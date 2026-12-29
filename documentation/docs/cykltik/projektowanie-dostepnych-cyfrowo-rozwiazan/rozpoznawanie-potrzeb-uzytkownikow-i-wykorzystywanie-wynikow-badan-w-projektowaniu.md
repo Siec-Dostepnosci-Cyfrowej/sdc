@@ -346,7 +346,7 @@ Własny pracownik z niepełnosprawnością nie jest domyślnym testerem wszystki
 
 Sposób dostosowania uzgadnia się z uczestnikiem. Nie wynika on automatycznie z kategorii niepełnosprawności. Organizacja nie wymaga ujawniania informacji medycznych, które nie są potrzebne do udziału i odpowiedzi na pytanie badawcze.
 
-Organizacja chroni prywatność uczestników. Wyjaśnia cel i warunki udziału, uzyskuje dobrowolną, świadomą zgodę na uczestnictwo, uzgadnia zasady obserwacji i ewentualnych nagrań, ogranicza zakres gromadzonych informacji i dostęp do nich. Zagadnienia przetwarzania danych, ich przechowywania i ewentualnego przekazywania rozstrzyga stosownie do obowiązujących wymagań oraz przyjętych w organizacji zasad, z udziałem odpowiednich osób. Udział w badaniu i zgoda na nagrywanie nie są tym samym.
+Organizacja chroni prywatność uczestników. Wyjaśnia cel i warunki udziału w badaniu oraz uzyskuje dobrowolną, świadomą zgodę na uczestnictwo. Uzgadnia zasady obserwacji i ewentualnych nagrań. Odrębnie ustala podstawę prawną przetwarzania danych osobowych zgodnie z art. 6 RODO. Jeżeli badanie wymaga przetwarzania szczególnych kategorii danych osobowych, organizacja ustala również, która przesłanka z art. 9 ust. 2 RODO dopuszcza ich przetwarzanie. Ogranicza zakres gromadzonych informacji, czas ich przechowywania oraz dostęp do nich. W razie potrzeby konsultuje sposób postępowania z inspektorem ochrony danych. Udział w badaniu, zgoda na nagrywanie i podstawa prawna przetwarzania danych osobowych nie są pojęciami równoważnymi.
 
 ### 6.4. Dostępność prototypu i ograniczenia środowiska badania
 

@@ -730,7 +730,7 @@ Jeśli w toku sprawdzania drugiej usługi ujawni się dodatkowe nieprawidłowe p
 
 ### 9.4. Przykład D. Migracja dokumentów lub zmiana sposobu ich przekształcenia
 
-Przykład nawiązuje do przypadku C z Z4 i D z Z6. Organizacja przenosi zbiór dokumentów przygotowanych w różnych okresach do nowej platformy, a część materiałów przekształca do nowej postaci. Wcześniejsze wyniki dotyczą wybranych dokumentów; występują różne szablony i sposoby przygotowania treści.
+Przykład nawiązuje do przypadku C z Z4 i D z Z6 oraz do zalecenia 24 dotyczącego dostępności podczas migracji, archiwizacji i wycofywania zasobów cyfrowych. Koncentruje się na analizowaniu i sprawdzaniu wpływu zmiany na dostępność, nie zastępując zasad przygotowywania i przeprowadzania migracji. Organizacja przenosi zbiór dokumentów przygotowanych w różnych okresach do nowej platformy, a część materiałów przekształca do nowej postaci. Wcześniejsze wyniki dotyczą wybranych dokumentów; występują różne szablony i sposoby przygotowania treści.
 
 | Przedmiot rozpoznania | Przykładowa praktyka |
 | --- | --- |

@@ -368,7 +368,7 @@ Biblioteka przygotowuje prosty formularz zapisów na wydarzenie. Użytkownik pod
 
 Wymagana jest możliwość obsługi formularza również klawiaturą oraz rozpoznawania nazw, stanów, instrukcji i błędów przy korzystaniu z technologii wspomagających.
 
-Przykładowe powiązane wymagania WCAG: 1.3.1 (informacje i relacje), 1.4.1 (użycie koloru), 2.1.1 (klawiatura), 2.4.3 (kolejność fokusu), 3.3.1 (identyfikacja błędu), 3.3.2 (etykiety lub instrukcje), 3.3.3 (sugestie korekty błędów, gdy mają zastosowanie), 4.1.2 (nazwa, rola, wartość).
+Przykładowe powiązane wymagania WCAG: 1.3.1 (informacje i relacje), 1.3.5 (określenie pożądanego celu danych wejściowych, gdy ma zastosowanie), 1.4.1 (użycie koloru), 2.1.1 (klawiatura), 2.4.3 (kolejność fokusu), 2.5.3 (etykieta w nazwie), 3.3.1 (identyfikacja błędu), 3.3.2 (etykiety lub instrukcje), 3.3.3 (sugestie korekty błędów, gdy mają zastosowanie), 4.1.2 (nazwa, rola, wartość) oraz 4.1.3 (komunikaty o stanie, jeżeli komunikaty spełniają warunki stosowania tego kryterium). Zestawienie nie stanowi kompletnego wykazu wymagań dotyczących formularza.
 
 #### Opis projektu i adnotacje
 
