@@ -1,141 +1,233 @@
 ---
 id: organizacja-i-zadania-zespolu-naprawczego
-title: Organizacja i zadania zespołu odpowiedzialnego za naprawę problemów dostępności cyfrowej
-description: Model operacyjny organizacji i zadań zespołu naprawczego ds. dostępności cyfrowej
+title: Organizacja i zadania zespołu odpowiedzialnego za rozwiązywanie problemów dostępności cyfrowej
+description: Załącznik pomaga organizacji ustalić, kto koordynuje naprawy, podejmuje decyzje, wykonuje prace i potwierdza ich skuteczność oraz jak zorganizować współdziałanie tych osób.
 sidebar_label: Zespół naprawczy
-sidebar_position: 2
-keywords: [rozwiązanie systemowe, cykl życia TIK]
-tags: [rozwiązanie systemowe, cykl życia TIK]
-opracowanie: Stefan Wajda, Cezary Tomczyk
+sidebar_position: 5
+tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+opracowanie: Cezary Tomczyk, Stefan Wajda
 data_zgloszenia: 30 marca 2026 r.
-ostatnia_aktualizacja: 30 marca 2026 r.
+ostatnia_aktualizacja: 24 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Załącznik nr 1 do Zalecenia w sprawie systemowego rozwiązywania problemów dostępności cyfrowej**
+## 1. Cel i zastosowanie załącznika
 
-## 1. Cel
+Załącznik pomaga podzielić zadania, uzgodnić uprawnienia i zorganizować współpracę osób, od których zależy skuteczne i terminowe rozwiązywanie problemów dostępności cyfrowej. Określenie **zespół naprawczy** oznacza w tym materiale osoby współdziałające przy rozwiązywaniu problemów, niezależnie od ich miejsca w strukturze organizacji.
 
-Organizacja zapewnia zdolność do skutecznego, terminowego i udokumentowanego usuwania problemów dostępności cyfrowej oraz koordynacji działań naprawczych w całym cyklu życia usług i produktów cyfrowych, w tym zapewnienia zgodności z obowiązującymi wymaganiami prawnymi i standardami.
+Organizacja może wykorzystać opisane rozwiązania przy tworzeniu zespołu lub do uporządkowania współpracy osób już wykonujących te zadania. W małym podmiocie jedna osoba może koordynować prace, samodzielnie wykonywać część napraw i korzystać z pomocy innych osób lub dostawcy. Powołanie odrębnej komórki jest jednym z możliwych rozwiązań.
 
-## 2. Zakres odpowiedzialności
+Pracę nad podziałem zadań można rozpocząć od trzech pytań.
 
-Zespół naprawczy (lub wyznaczona osoba) jest odpowiedzialny za:
+1. Kto doprowadzi do rozwiązania konkretnego problemu, również gdy trzeba zaangażować kilka osób lub podmiotów?
+2. Kto ma obraz wszystkich nierozwiązanych problemów i może zaproponować, jak pogodzić pilne interwencje z usuwaniem nagromadzonych barier?
+3. Kto podejmie decyzję, gdy do wykonania prac zabraknie czasu, środków, uprawnień lub możliwości technicznych?
 
-- koordynację procesu naprawy problemów dostępności,
-- ustalanie priorytetów napraw zgodnie z przyjętym modelem klasyfikacji,
-- zapewnienie kompletności zgłoszeń (opis, lokalizacja, kroki reprodukcji, załączniki),
-- współpracę z zespołami IT, redakcyjnymi, biznesowymi i wykonawcami zewnętrznymi,
-- monitorowanie skuteczności działań naprawczych,
-- zapewnienie zgodności napraw z wymaganiami dostępności,
-- inicjowanie działań zapobiegawczych na podstawie analizy przyczyn źródłowych.
+---
 
-## 3. Forma organizacyjna
+## 2. Kiedy warto zorganizować zespół naprawczy
 
-- Zespół może funkcjonować jako wyodrębniona jednostka organizacyjna lub jako zespół zadaniowy powołany spośród pracowników różnych komórek.
-- W małych podmiotach dopuszcza się realizację zadań przez jedną osobę (np. koordynatora dostępności) przy zapewnieniu zastępowalności i wsparcia wykonawcy zewnętrznego.
-- Zakres odpowiedzialności, dostępność czasowa oraz ścieżka eskalacji muszą być formalnie określone.
+Potrzeba stałej współpracy pojawia się zwłaszcza wtedy, gdy:
 
-Decyzja o wyborze formy organizacyjnej musi być udokumentowana i uwzględniać analizę ryzyka związanego z dostępnością cyfrową w danej organizacji.
+- usunięcie jednej bariery wymaga współdziałania redakcji, informatyków, osób odpowiedzialnych za usługę i wykonawcy,
+- kilka rozwiązań korzysta ze wspólnych szablonów, komponentów lub mechanizmów,
+- problemy trafiają do różnych osób, a po przekazaniu sprawy trudno ustalić, kto odpowiada za dalsze działanie,
+- wykonawcy dostarczają poprawki, ale brakuje potwierdzenia ich wdrożenia i skuteczności,
+- bieżące interwencje stale wypierają prace nad wcześniej rozpoznanymi barierami,
+- osoby odpowiedzialne za różne rozwiązania konkurują o czas tych samych specjalistów.
 
-## 4. Minimalny skład i role
+Przy wyborze formy współpracy organizacja uwzględnia liczbę i znaczenie rozwiązań, zakres ich współzależności, skalę napraw oraz to, kto może wprowadzać zmiany. Nawet przy jednej usłudze potrzebne mogą być stałe uzgodnienia między kilkoma zespołami.
 
-Zespół obejmuje co najmniej:
+---
 
-- **Lidera** - odpowiedzialnego za nadzór nad procesem naprawy, przydzielanie zgłoszeń, nadzór nad SLA, raportowanie, zatwierdzanie zamknięcia zgłoszeń oraz uruchamianie środków na naprawy zewnętrzne.
-- **Rolę techniczną (IT / deweloperską / administratora systemu)** - odpowiedzialną za realizację lub zlecanie napraw, zapewnienie braku regresji oraz współpracę z QA.
-- **Rolę treściową (redakcja / komunikacja / UX writer)** - odpowiedzialną za naprawy dotyczące treści, w tym alternatywy tekstowe, strukturę nagłówków, język i poprawność redakcyjną.
-- **Rolę weryfikacyjną (QA / tester dostępności)** - odpowiedzialną za potwierdzanie poprawności napraw przy użyciu testów automatycznych i manualnych oraz weryfikację braku regresji. W małych podmiotach rola ta może być łączona z rolą techniczną, co musi być wyraźnie odnotowane w dokumentacji zespołu.
+## 3. Formy organizacji pracy
 
-W zależności od skali organizacji role mogą być łączone.
+| Forma | Kiedy może się sprawdzić | Co warto uzgodnić |
+|---|---|---|
+| Wyznaczona osoba współpracująca z innymi pracownikami lub dostawcą | Zadań jest niewiele, a odpowiedzialność za rozwiązania łatwo ustalić. | Czas na koordynację, zastępstwo, sposób zlecania prac i uzyskiwania decyzji. |
+| Podział zadań w istniejącym zespole utrzymania lub rozwoju | Zespół już planuje, wykonuje i sprawdza zmiany w rozwiązaniu. | Kto ocenia skutki dla użytkowników, sprawdza poprawki i pilnuje starszych problemów. |
+| Stały zespół zadaniowy złożony z pracowników różnych komórek | Odpowiedzialność za treści, technologię i usługę jest rozproszona. | Kto koordynuje wspólne prace, jak uczestnicy uzyskują czas na ich wykonanie i kto rozstrzyga spory o priorytety. |
+| Wyodrębniony zespół wspierający wiele rozwiązań | Liczne zespoły korzystają ze wspólnych technologii i specjalistów. | Które naprawy wykonuje zespół wspólny, a za które odpowiadają osoby utrzymujące poszczególne rozwiązania. |
 
-## 5. Zadania operacyjne
+Dla usunięcia dużej grupy zaległych problemów organizacja może także powołać zespół czasowy. Przed zakończeniem jego pracy ustala, kto przejmie niezakończone zadania, sprawdzi skutki wdrożeń i będzie reagować na ponowne wystąpienie barier.
 
-### 5.1. Obsługa problemów
+Każdą z tych form można połączyć z wykonywaniem napraw własnymi zasobami, korzystaniem z usług zewnętrznych na podstawie umowy lub łączeniem obu sposobów. Pomoc w ocenie możliwości wykonania prac zawiera [załącznik 2. Odpowiedzialność i zdolność naprawcza](./odpowiedzialnosc-i-zdolnosc-naprawcza.md).
 
-- przyjmowanie i rejestracja zgłoszeń w rejestrze problemów,
-- wstępna analiza i klasyfikacja problemów zgodnie z modelem priorytetów,
-- weryfikacja kompletności zgłoszeń,
-- przypisywanie odpowiedzialności za naprawę.
+---
 
-### 5.2. Koordynacja napraw
+## 4. Zakres odpowiedzialności zespołu
 
-- nadzór nad terminową realizacją napraw zgodnie z SLA,
-- współpraca z wykonawcami i zespołami wewnętrznymi,
-- zapewnienie komunikacji zwrotnej do zgłaszającego,
-- eskalacja w przypadku opóźnień lub braku możliwości realizacji.
+Organizacja określa, jakimi rozwiązaniami i rodzajami problemów zajmuje się zespół, jakie prace wykonuje samodzielnie, jakie koordynuje i w jakich sprawach przygotowuje decyzje dla innych osób. Zakres może obejmować również problemy wykryte podczas projektowania, tworzenia i odbioru rozwiązania.
 
-### 5.3. Weryfikacja
+Zespół odpowiada w powierzonym mu zakresie za:
 
-- potwierdzanie usunięcia problemów na podstawie testów automatycznych lub manualnych - w zależności od charakteru problemu i wymaganej metody weryfikacji,
-- weryfikacja, czy naprawa nie spowodowała nowych problemów w miejscach, które współdziałają z naprawianym fragmentem,
-- potwierdzanie naprawy przez zgłaszającego - z wyjątkiem zgłoszeń pochodzących z monitoringu automatycznego lub audytów zewnętrznych.
+- doprowadzenie każdej rozpoznanej bariery do decyzji o sposobie działania i wskazanie osoby prowadzącej dalsze prace,
+- uzgodnienie oczekiwanego rezultatu i sprawdzenie, czy osiągnięto go w całym ustalonym zakresie,
+- planowanie prac nad zbiorem problemów i śledzenie realizacji planu,
+- ujawnianie przeszkód oraz przedstawianie spraw wymagających decyzji,
+- przekazywanie wyników osobom, które odpowiadają za stan rozwiązania, obsługę użytkowników i doskonalenie sposobu pracy.
 
-### 5.4. Monitorowanie i raportowanie
+Dla każdego problemu organizacja wskazuje osobę, która śledzi jego rozwiązanie od rozpoznania do sprawdzenia wyniku. Gdy pracę przejmuje inna osoba, obie uzgadniają, co pozostaje do wykonania, kto odpowiada za następny krok i kiedy sprawdzi postęp.
 
-- prowadzenie rejestru problemów,
-- analiza czasu naprawy i zgodności z SLA,
-- identyfikacja problemów powtarzalnych,
-- raportowanie do kierownictwa, w tym liczby napraw nieskutecznych.
+---
 
-### 5.5. Działania zapobiegawcze
+## 5. Role i zadania
 
-- identyfikacja przyczyn źródłowych problemów,
-- dokumentowanie wyników analiz i przekazywanie ich właścicielom procesów,
-- rekomendowanie zmian w procesach publikacji, wytwarzania oprogramowania i utrzymania,
-- współpraca przy tworzeniu standardów i wytycznych.
+Poniższy podział przedstawia funkcje potrzebne przy rozwiązywaniu problemów. Organizacja może łączyć role i powierzać je pracownikom w ramach ich dotychczasowych obowiązków. Niektóre zadania mogą wykonywać osoby spoza stałego składu zespołu.
 
-## 6. Uprawnienia zespołu
+| Rola | Zadania | Rezultat pracy |
+|---|---|---|
+| Osoba koordynująca pracę zespołu | Łączy informacje z różnych źródeł, uzgadnia odpowiedzialność, przygotowuje plan, śledzi terminy i występuje o potrzebne decyzje. | Wiadomo, kto prowadzi każdą sprawę naprawczą, co pozostaje do wykonania i co wymaga rozstrzygnięcia. |
+| Osoba odpowiedzialna za rozwiązanie lub usługę | Określa znaczenie funkcji dla użytkowników, uzgadnia priorytety i terminy, podejmuje decyzje w granicach uprawnień. | Prace uwzględniają możliwość skorzystania z usługi i jej znaczenie dla użytkowników. |
+| Osoba odpowiedzialna za treści | Poprawia treści, dokumenty i multimedia. Rozpoznaje problemy wynikające z szablonów lub sposobu publikowania. | Poprawione materiały są dostępne po publikacji, a wspólne przyczyny przekazano do usunięcia. |
+| Osoba odpowiedzialna za zmiany techniczne lub projektowe | Ustala przyczynę, identyfikuje zależności, projektuje i wdraża zmianę albo uzgadnia ją z wykonawcą. | Wiadomo, gdzie zastosowano poprawkę, w której wersji i co pozostało do wdrożenia. |
+| Osoba sprawdzająca rezultat | Dobiera sposób sprawdzenia, odtwarza warunki występowania bariery, sprawdza wykonanie zadania użytkownika i wpływ zmiany na inne funkcje. | Wynik uzasadnia zakończenie, kontynuację lub wznowienie prac. |
+| Osoba odpowiedzialna za współpracę z wykonawcą | Zleca prace w ramach uprawnień, śledzi wykonanie umowy, uzyskuje wyniki sprawdzeń i inicjuje działania w razie opóźnień. | Ustalenia z wykonawcą i ich realizację można powiązać z konkretnymi problemami. |
 
-Zespół posiada:
+Koordynator dostępności cyfrowej może prowadzić zespół, uczestniczyć w analizie lub wspierać go wiedzą specjalistyczną. Organizacja określa zakres tej roli z uwzględnieniem czasu, kompetencji i możliwości podejmowania decyzji.
 
-- uprawnienie do wstrzymania publikacji treści lub zablokowania wdrożenia zmiany w przypadku krytycznego naruszenia dostępności - decyzja w tym zakresie nie wymaga dodatkowej akceptacji przełożonych i jest skuteczna z chwilą jej podjęcia przez lidera zespołu,
-- dostęp do systemów zgłoszeń, monitoringu i backlogów zespołów IT/redakcyjnych,
-- możliwość zgłaszania zadań do realizacji przez zespoły IT lub wykonawców,
-- możliwość inicjowania przeglądów jakości dostępności,
-- możliwość eskalacji problemów do kierownictwa,
-- dostęp do informacji o planowanych zmianach w systemach.
+Jeśli ta sama osoba wykonuje i sprawdza naprawę, przed rozpoczęciem prac określa oczekiwany rezultat, a po wdrożeniu powtarza odpowiednie sprawdzenie. Przy poważnych skutkach bariery, niejednoznacznym wyniku lub kolejnej nieskutecznej próbie warto skorzystać ze wsparcia drugiej osoby.
 
-## 7. Współpraca z wykonawcami zewnętrznymi
+---
 
-Zespół współpracuje z wykonawcami w zakresie:
+## 6. Uprawnienia i podejmowanie decyzji
 
-- przekazywania zgłoszeń i ustalania priorytetów,
-- realizacji napraw zgodnie z formalnymi SLA,
-- odbioru prac na podstawie dowodów naprawy (zrzuty ekranu, opis zmian, wyniki testów automatycznych i/lub manualnych).
+Organizacja zapewnia dostęp do informacji o zgłoszeniach, wynikach badań, planowanych zmianach i stanie prac oraz uprawnienia do wykonywania powierzonych czynności. Ustala, kto może zlecać prace, uzgadniać terminy, zatwierdzać wydatki, przyjmować poprawki i decydować o wdrożeniu.
 
-## 8. Powiązanie z innymi procesami
+| Sytuacja | Zadanie zespołu | Kto rozstrzyga według przykładowego podziału |
+|---|---|---|
+| Dwa pilne problemy wymagają pracy tego samego specjalisty | Przedstawia skutki oczekiwania i możliwą kolejność prac. | Osoba odpowiedzialna za oba rozwiązania lub przełożony uprawniony do podziału zasobów. |
+| Naprawa wykracza poza umowę | Ustala zakres, koszt, skutki zwłoki i dostępne możliwości wykonania zmiany. | Osoba uprawniona do zaciągnięcia zobowiązania lub zapewnienia środków. |
+| Zmiana może uniemożliwić wykonanie ważnego zadania | Przedstawia wynik sprawdzenia i proponuje poprawienie, wstrzymanie lub wycofanie zmiany. | Osoba uprawniona do decyzji o publikacji lub wdrożeniu. |
+| Wykonawca uznaje zadanie za zakończone, a bariera trwa | Przekazuje wynik powtórnego sprawdzenia i wskazuje brakujący rezultat. | Osoba odpowiedzialna za odbiór rozstrzyga o przyjęciu prac w granicach umowy. |
 
-Zespół działa w powiązaniu z:
+Organizacja może upoważnić lidera zespołu do wstrzymania publikacji lub wdrożenia w określonych sytuacjach. Ustala wówczas przesłanki skorzystania z tego uprawnienia, sposób powiadomienia zainteresowanych osób i warunki wznowienia prac. Gdy decyzja należy do innej osoby, zespół ma możliwość dotarcia do niej przed planowaną publikacją.
 
-- procesem utrzymania systemów IT,
-- procesem zarządzania zmianą (z obowiązkową weryfikacją dostępności przed wdrożeniem),
-- procesem budżetowania (na wypadek płatnych napraw zewnętrznych),
-- monitoringiem dostępności (ciągłym lub okresowym) - z obowiązkową integracją wyników z rejestrem problemów,
-- obsługą zgłoszeń użytkowników,
-- aktualizacją deklaracji dostępności.
+---
 
-Monitoring dostępności obejmuje co najmniej automatyczne sprawdzanie stron i zasobów po stronie serwera (np. weryfikacja kodu HTML, dostępności usługi, poprawności nagłówków).
+## 7. Koordynowanie rozwiązywania problemów
 
-Jednak monitoring po stronie serwera wykrywa jedynie część problemów i nie odzwierciedla rzeczywistego doświadczenia użytkownika korzystającego z konkretnej przeglądarki, urządzenia lub technologii asystującej.
+Przy przekazywaniu pracy między osobami szczególne znaczenie mają cztery uzgodnienia.
 
-Monitoring w środowisku użytkownika umożliwia wykrywanie problemów w warunkach rzeczywistego korzystania: przy wprowadzaniu nowych treści, aktualizacjach systemu CMS lub zmianach konfiguracji - zanim problem zauważy użytkownik. Z tego względu powinien być traktowany jako docelowy poziom dojrzałości monitoringu dostępności.
+1. **Po rozpoznaniu problemu** osoba koordynująca ustala, kto poprowadzi sprawę. Sprawdza, czy istnieje już zadanie dotyczące tej samej przyczyny. Łączy powiązane informacje bez utraty danych o poszczególnych wystąpieniach.
+2. **Przed rozpoczęciem naprawy** osoba prowadząca uzgadnia z wykonującym i sprawdzającym zmianę, jaki wynik ma zostać osiągnięty, gdzie poprawka ma działać i do kiedy. Ustala, kto potwierdzi wdrożenie.
+3. **Przy zagrożeniu terminu** osoba prowadząca przekazuje informację o przeszkodzie, skutkach oczekiwania i potrzebnej decyzji. Zapisuje, kto i kiedy rozstrzygnie sprawę. Nowa prognoza wykonawcy ani data decyzji nie zastępują terminu rozwiązania problemu.
+4. **Po wdrożeniu** osoba sprawdzająca przekazuje wynik osobie prowadzącej. Ta ustala, czy można zakończyć prace, wskazuje niewykonany zakres lub inicjuje ponowne rozpatrzenie problemu. Informuje osoby oczekujące na rezultat.
 
-## 9. Minimalne wymagania wdrożeniowe
+Gdy źródłem informacji był użytkownik, jego doświadczenie może pomóc odtworzyć trudność i ocenić poprawkę. Zespół organizuje sprawdzenie także wtedy, gdy użytkownik nie może ponownie uczestniczyć w ocenie.
 
-Organizacja spełnia co najmniej:
+Przykłady zapisów i sposób postępowania przy częściowym wdrożeniu przedstawia [załącznik 1. Postępowanie z problemami dostępności cyfrowej](./postepowanie-z-problemami-dostepnosci-cyfrowej.md).
 
-- wyznaczenie osoby odpowiedzialnej za koordynację,
-- przeprowadzenie szkolenia z dostępności cyfrowej dla członków zespołu (lub jednej osoby),
-- przyjęcie modelu klasyfikacji problemów i priorytetów,
-- przyjęcie minimalnego SLA dla napraw,
-- zapewnienie narzędzi do testowania dostępności (automatycznych i manualnych),
-- zapewnienie dostępu do zasobów technicznych (wewnętrznych lub zewnętrznych),
-- prowadzenie rejestru problemów,
-- monitorowanie czasu naprawy i zgodności z SLA.
+---
 
-## 10. Zasada działania
+## 8. Zarządzanie zbiorem nierozwiązanych problemów
 
-Zespół działa w trybie ciągłym (w godzinach pracy organizacji, z określoną ścieżką awaryjną poza nimi). Każde wykrycie lub zgłoszenie problemu dostępności - niezależnie od źródła (użytkownik, monitoring automatyczny, audyt) - uruchamia proces naprawczy koordynowany przez zespół lub wyznaczoną osobę.
+Podczas planowania prac osoba koordynująca zestawia informacje o bieżących i wcześniejszych problemach. Wykorzystuje istniejące wykazy zadań. Przegląd można włączyć do spotkań dotyczących utrzymania usług, publikowania treści lub planowania zmian.
 
-Ścieżka awaryjna musi być formalnie opisana i dostępna dla wszystkich członków zespołu.
+Zespół ustala wspólnie:
+
+- które bariery wymagają pilnego działania i jakie są skutki dalszego oczekiwania,
+- które problemy pozostają nierozwiązane najdłużej, w tym mimo kolejnych odroczeń,
+- gdzie jedna zmiana może usunąć wiele wystąpień i kto odpowiada za jej wdrożenie w poszczególnych rozwiązaniach,
+- które wcześniej zaplanowane naprawy można zakończyć przy dostępnych zasobach,
+- jakie przeszkody wymagają decyzji poza zespołem.
+
+Wynikiem przeglądu jest uzgodnienie najbliższych prac, osób odpowiedzialnych, terminów i spraw wymagających decyzji. Przy kolejnym przeglądzie zespół sprawdza, co stało się z wcześniej wskazanymi barierami. Oddzielnie rozpatruje problemy nowo ujawnione i te, które powróciły po naprawie.
+
+Jeżeli bieżące zadania stale wypierają starsze naprawy, zespół przedstawia kierownictwu skalę niewykonanych prac i możliwe sposoby ograniczenia długu dostępności. Po decyzji sprawdza, czy wcześniejsze bariery ustępują i czy organizacja nadal terminowo rozwiązuje nowe problemy.
+
+---
+
+## 9. Współpraca z wykonawcami i dostawcami
+
+Przed przekazaniem problemu wykonawcy zespół uzgadnia, kto jest uprawniony do zlecenia naprawy i kto będzie śledził jej wykonanie po stronie organizacji. Przekazuje opis trudności, miejsce i warunki jej występowania, oczekiwany rezultat oraz informacje o innych znanych wystąpieniach.
+
+Osoba prowadząca sprawę ustala z wykonawcą zakres odpowiedzialności stron, przewidywany czas wykonania, sposób wdrożenia i dowody potrzebne do odbioru. Jeżeli poprawkę przygotowuje dostawca, a wdraża lokalny administrator, każde z tych zadań ma wskazanego wykonawcę.
+
+Gdy dostawca odmawia zmiany, zespół ustala przyczynę odmowy i jej skutki. Przedstawia osobie odpowiedzialnej za rozwiązanie możliwe działania, w tym zmianę warunków współpracy, zlecenie prac innemu wykonawcy, zmianę rozwiązania lub jego zastąpienie. Odnotowuje, kto i kiedy wróci do oceny sytuacji.
+
+Zagadnienia wymagające uzgodnienia przy zawieraniu umowy opisano w [załączniku 3. Dostępność cyfrowa w umowach utrzymania i rozwoju](./dostepnosc-cyfrowa-w-umowach-utrzymania-i-rozwoju.md).
+
+---
+
+## 10. Współdziałanie z innymi osobami i komórkami organizacji
+
+| Z kim współpracuje zespół | Co uzyskuje | Co przekazuje |
+|---|---|---|
+| Osoby obserwujące i oceniające stan rozwiązania – zalecenie 21 | Ustalenia, warunki sprawdzenia i zakres potwierdzonych problemów. | Wyniki napraw, zakres wdrożenia, pozostałe bariery i potrzebę dalszych ocen. |
+| Osoby prowadzące sprawy użytkowników – zalecenie 55 | Opis trudności i informacje pomocne w jej odtworzeniu. | Informacje o postępie, przeszkodach i wyniku naprawy, również po załatwieniu sprawy użytkownika. |
+| Osoby organizujące dostęp przy braku dostępności – zalecenie 56 | Informacje o potrzebach użytkowników i skutkach utrzymującej się bariery. | Zakres niedostępności, przewidywany czas jej trwania oraz potwierdzenie przywrócenia dostępu w rozwiązaniu. |
+| Osoby przeglądające deklarację dostępności – zalecenie 22 | Informacje o opisanych w deklaracji barierach wymagających działania. | Zweryfikowane zmiany stanu, daty i zakres usuniętych lub nadal występujących problemów. |
+| Zespoły projektowe, redakcje i osoby odpowiedzialne za wdrożenia | Informacje o planowanych zmianach i współdzielonych elementach. | Ustalenia o wspólnych przyczynach, ryzyku regresji i potrzebnych usprawnieniach. |
+
+Jeżeli jedna osoba wykonuje kilka z tych zadań, może wykorzystać wspólny zapis. Osobno ocenia, czy użytkownik uzyskał dostęp, czy załatwiono jego sprawę i czy skutecznie rozwiązano problem w samym rozwiązaniu cyfrowym.
+
+---
+
+## 11. Ciągłość działania
+
+Osoba zastępująca koordynatora lub wykonawcę prac ma dostęp do informacji o otwartych problemach, terminach, oczekiwanych decyzjach i sposobach kontaktu. Przy zmianie pracownika lub wykonawcy organizacja sprawdza, czy następca może rzeczywiście przejąć zadania. Może w tym celu przeprowadzić próbę zgłoszenia, zlecenia i sprawdzenia zmiany.
+
+Dla usług, w których zwłoka do następnego dnia pracy może pozbawić użytkownika możliwości załatwienia sprawy w terminie, organizacja ustala, czy i jak uruchomić pomoc poza zwykłymi godzinami pracy. Może wykorzystać istniejące zasady reagowania na awarie. Ustala, kto odbierze informację, kto podejmie decyzję i jak zespół przejmie dalsze prace.
+
+---
+
+## 12. Informowanie kierownictwa i inicjowanie usprawnień
+
+Zespół przekazuje kierownictwu informacje potrzebne do podjęcia decyzji w czasie, w którym można jeszcze wpłynąć na rezultat. Przy zagrożeniu terminu uruchamia uzgodniony sposób powiadomienia bez czekania na kolejny przegląd.
+
+### Przykład informacji do decyzji
+
+| Element | Przykładowa treść |
+|---|---|
+| Problem i skutki | W czterech formularzach nie można wybrać daty za pomocą klawiatury. Za tydzień rozpoczyna się nabór wniosków. |
+| Co ustalono | Dostawca poprawił komponent. Administrator może przed naborem zaktualizować dwa formularze. Dwa pozostałe korzystają ze starszej wersji i wymagają dodatkowych prac. |
+| Potrzebna decyzja | Osoba odpowiedzialna za usługę do środy rozstrzyga, czy przesunąć mniej pilne prace administratora, czy zlecić aktualizację dwóch formularzy dostawcy w ramach dostępnych środków. |
+| Dalsze działanie | Koordynator uzgadnia wykonawców i terminy. Osoba sprawdzająca potwierdza możliwość wyboru daty i zakończenia zadania w każdym formularzu przed rozpoczęciem naboru. |
+| Wniosek na przyszłość | Przy kolejnej aktualizacji wspólnego komponentu administrator sprawdzi wykaz wdrożonych wersji i potwierdzi zakres wymaganych zmian. |
+
+Zespół wykorzystuje również informacje o nawrotach, nieskutecznych naprawach i opóźnieniach. Uzgadnia z osobą odpowiedzialną za dany sposób pracy, co zostanie zmienione i jak obie strony sprawdzą efekt. Przykładowo po poprawieniu szablonu dokumentów redakcja sprawdza kolejne publikacje, a osoba koordynująca ustala, czy ten sam problem przestał się powtarzać.
+
+---
+
+## 13. Przykłady organizacji pracy
+
+### 13.1. Szkoła prowadząca witrynę informacyjną i BIP
+
+Nauczyciel prowadzący witrynę koordynuje prace i poprawia treści. Drugi pracownik ma uprawnienia do zastępstwa i pomaga sprawdzić poprawki. Dostawca na podstawie umowy usuwa błędy szablonu. Dyrektor decyduje o wydatkach wykraczających poza umowę.
+
+Gdy na obu witrynach wystąpi błąd menu, nauczyciel wskazuje dostawcy oba miejsca i oczekiwany rezultat. Po potwierdzeniu wdrożenia pracownicy sprawdzają obie witryny. Jeśli w BIP pozostała starsza wersja, w wykazie zadań pozostaje informacja o brakującym wdrożeniu i odpowiedzialnej osobie.
+
+### 13.2. Urząd gminy z własną redakcją i zewnętrzną obsługą techniczną
+
+Przedstawiciele redakcji, informatyki i komórki prowadzącej daną usługę tworzą zespół zadaniowy. Pracownik odpowiedzialny za umowę zleca naprawy wykonawcy. Koordynator zespołu uzgadnia wspólną kolejność prac i przedstawia kierownictwu sprawy, w których potrzebne jest przesunięcie środków lub czasu pracowników.
+
+Gdy zaległości dotyczą dokumentów pochodzących z wielu wydziałów, zespół ustala, które materiały są potrzebne do bieżących spraw. Redakcja poprawia wspólny szablon, a wydziały stopniowo zastępują niedostępne dokumenty. Przy przeglądzie zespół odrębnie sprawdza postęp poprawiania archiwalnych publikacji objętych planem i jakość nowych dokumentów.
+
+### 13.3. Duża organizacja utrzymująca wiele usług
+
+Zespół wspólny analizuje problemy dotyczące wielu usług, utrzymuje kontakt z dostawcami wspólnych technologii i koordynuje prace nad komponentami. Zespoły poszczególnych usług wdrażają zmiany i sprawdzają je w rzeczywistych procesach użytkowników. Osoby odpowiedzialne za usługi uzgadniają priorytety, a spory o zasoby rozstrzyga kierownictwo.
+
+Po poprawieniu wspólnego mechanizmu logowania zespół wspólny zestawia potwierdzenia wdrożenia i wyniki sprawdzeń poszczególnych usług. Dla wdrożeń wymagających odrębnej zmiany wskazuje z lokalnymi zespołami dalsze zadania i terminy.
+
+### Karta ustaleń organizacyjnych
+
+Poniższą kartę można wykorzystać podczas uzgadniania współpracy lub przeglądu istniejącego podziału zadań. Jeśli ustalenia są już zapisane w innym miejscu, wystarczy wskazać, gdzie można je znaleźć.
+
+| Pytanie do uzgodnienia | Ustalenie organizacji |
+|---|---|
+| Jakie rozwiązania i rodzaje prac obejmuje współpraca? | … |
+| Kto koordynuje całość i kto przejmuje zadania podczas nieobecności? | … |
+| Kto prowadzi konkretny problem do potwierdzenia rezultatu? | … |
+| Kto ustala priorytety, terminy i podział czasu między nowe i zaległe prace? | … |
+| Kto wykonuje zmiany treści, konfiguracji i kodu, a kto je wdraża? | … |
+| Kto zleca prace zewnętrzne i kto decyduje o dodatkowych wydatkach? | … |
+| Kto sprawdza rezultat i kto może zdecydować o przyjęciu lub wstrzymaniu zmiany? | … |
+| Kto rozstrzyga o dalszym działaniu, gdy naprawa jest zagrożona? | … |
+| Gdzie są dostępne ustalenia i komu przekazuje się informacje o wynikach? | … |
+| Kiedy i w jaki sposób organizacja sprawdzi, czy ten podział pracy się sprawdza? | … |
+
+---
+
+
+**Nota redakcyjna**: Pierwotne opracowanie „Organizacja i zadania zespołu odpowiedzialnego za naprawę problemów dostępności cyfrowej” – Cezary Tomczyk i Stefan Wajda. Nowe opracowanie przygotowano ze wsparciem sztucznej inteligencji.
