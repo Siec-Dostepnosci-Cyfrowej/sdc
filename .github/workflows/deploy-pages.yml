@@ -14,7 +14,7 @@ permissions:
   id-token: write
  
 env:
-  MERMAID_OUTPUT_DIR: documentation/static/img/diagrams
+  MERMAID_OUTPUT_DIR: documentation/.mermaid-cache
  
 jobs:
   build:
