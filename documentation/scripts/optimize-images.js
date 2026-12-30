@@ -9,7 +9,11 @@ const EXT_JPEG = '.jpeg';
 const EXT_JPG = '.jpg';
 const EXT_PNG = '.png';
 
-const extensions = new Set([EXT_JPEG, EXT_JPG, EXT_PNG]);
+const extensions = new Set([
+  EXT_JPEG,
+  EXT_JPG,
+  EXT_PNG
+]);
 const roots = [
   path.resolve('docs'),
   path.resolve('static')
@@ -50,7 +54,12 @@ const collectFiles = async (dir) => {
     const fullPath = path.join(dir, entry.name);
 
     if (entry.isDirectory()) {
-      files.push(...(await collectFiles(fullPath)));
+      try {
+        files.push(...(await collectFiles(fullPath)));
+      } catch (error) {
+        logError(`❌ Cannot scan directory ${fullPath}:`, error);
+      }
+
       continue;
     }
 
@@ -163,4 +172,7 @@ const main = async () => {
   console.log(styleText('green', `\n✅ Done: ${summary}.`));
 };
 
-main();
+main().catch((error) => {
+  logError('❌ Unexpected error:', error);
+  process.exitCode = 1;
+});
