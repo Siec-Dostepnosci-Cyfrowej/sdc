@@ -73,18 +73,21 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - rozumie znaczenie dostępności dokumentów cyfrowych,  
 - zna podstawowe zasady struktury dokumentu i ich znaczenie dla użytkowników,  
 - zna typowe błędy dostępności w dokumentach tekstowych,  
 - zna funkcje wspierające dostępność w edytorze dokumentów tekstowych.  
 
 ### Umiejętności  
+
 - tworzy dokumenty z zachowaniem logicznej struktury i hierarchii treści,  
 - stosuje style i narzędzia strukturalne zamiast formatowania wizualnego,  
 - przygotowuje dostępne elementy graficzne i tabele,  
 - weryfikuje dokument i wprowadza poprawki zwiększające jego dostępność.  
 
 ### Kompetencje społeczne  
+
 - uwzględnia potrzeby różnych użytkowników,  
 - dba o jakość i dostępność tworzonych dokumentów,  
 - współpracuje z innymi osobami w procesie przygotowania treści,  

@@ -51,6 +51,7 @@ Poziom **integracji** osiąga się, gdy dowody wskazują, że:
 
 
 ### Optymalny
+
 Poziom **optymalny** osiąga się, gdy dowody wskazują, że:
 
 - Personel obsługi klienta jest w pełni przeszkolony i jest w stanie udzielić użytkownikom odpowiedzi na pytania dotyczące dostępności.
@@ -84,6 +85,7 @@ Punkty dowodowe Wsparcia mogą obejmować między innymi:
 - Osoby z niepełnosprawnościami są angażowane w planowanie i wdrażanie działań na rzecz dostępności.
 
 ### Wsparcie zewnętrzne
+
 - Opublikowane (i dostępne) oświadczenie o dostępności stron internetowych wraz ze wskazówkami o mechanizmach wsparcia.
 - Pisemna polityka dotycząca wnioskowania i zapewniania klientom usprawnień związanych z TIK
 - Udostępniono dokumentację dotyczącą dostępności do użytku zewnętrznego

@@ -20,6 +20,7 @@ Wzmacnianie zdolności jednostek i podmiotów do zapewniania dostępności cyfro
 W organizacji działającej z udziałem wielu jednostek lub podmiotów organizacja oraz uczestniczące w realizacji jej zadań jednostki i podmioty współdziałają w zapewnianiu dostępności cyfrowej, odpowiednio do swoich ról i zakresu odpowiedzialności. Organizacja zapewnia warunki i wsparcie potrzebne do realizacji tych zadań, koordynuje współpracę i w ramach swoich kompetencji pomaga rozwiązywać problemy wymagające wspólnego działania.
 
  ## 3. Rekomendacje 
+
  ### 3.1. Rola organizacji i zakres działania 
 
 Organizacja wykorzystuje możliwości wynikające ze swojej roli do wspierania jednostek, koordynowania współpracy i wspólnych działań oraz – jeżeli ma odpowiednie kompetencje – do kontroli lub nadzoru.

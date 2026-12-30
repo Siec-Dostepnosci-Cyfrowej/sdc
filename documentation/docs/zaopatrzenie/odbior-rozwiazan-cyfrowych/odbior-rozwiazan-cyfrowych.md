@@ -140,7 +140,7 @@ Przeprowadzenie audytu nie zwalnia wykonawcy z odpowiedzialności za zapewnienie
 ---
 
 
-### 3.9. Decyzja o odbiorze:
+### 3.9. Decyzja o odbiorze
 
 Organizacja odbiera rozwiązanie, jeżeli na podstawie dokumentacji dostępności i przeprowadzonej weryfikacji uzyskała uzasadnioną pewność, że rozwiązanie spełnia warunki odbioru.
 

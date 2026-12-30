@@ -10,6 +10,7 @@ wersja_robocza: true
 ---
 
 ## 🟦 Wymiar Personel (wcześniej: Pracownicy)
+
 **(Obecność, inkluzywność, racjonalne usprawnienia, włączenie doświadczenia pracowników z niepełnosprawnościami)**
 
 ### Definicja
@@ -50,18 +51,21 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 ### 1. Inkluzyjne i dostępne środowisko pracy
 
 #### 1.1. Polityki i zasady organizacyjne
+
 - Istnieje polityka równego traktowania i niedyskryminacji obejmująca kwestie dostępności.  
 - Istnieje polityka dostępnej rekrutacji, wdrażania do pracy i rozwoju zawodowego.  
 - Dostępność cyfrowa jest ujęta w dokumentach strategicznych i kadrowych.  
 - Organizacja ma formalnie wskazaną osobę lub komórkę odpowiedzialną za koordynację dostępności w procesach HR.
 
 #### 1.2. Infrastruktura i narzędzia pracy
+
 - Narzędzia pracy (systemy kadrowe, intranet, platformy szkoleniowe, systemy obiegu dokumentów) są dostępne i zgodne z WCAG / EN 301 549.  
 - Pracownicy z niepełnosprawnościami mają zapewniony dostęp do technologii wspomagających (AT).  
 - Procesy konfiguracji stanowiska pracy przewidują obsługę racjonalnych usprawnień.  
 - Dostępne są wzorce dokumentów HR (wnioski, formularze, instrukcje) w formach zgodnych z wymogami dostępności.
 
 #### 1.3. Organizacyjne wsparcie i klimat pracy
+
 - Istnieje Grupa Zasobów Pracowniczych (ERG) osób z niepełnosprawnościami lub jej odpowiednik.  
 - Badania satysfakcji pracowników uwzględniają pytania dotyczące dostępności, barier i potrzeb.  
 - Pracownicy wiedzą, jak zgłosić barierę dostępową w miejscu pracy.  
@@ -73,6 +77,7 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 ### 2. Dostępne i inkluzyjne procesy HR w całym cyklu zatrudnienia
 
 #### 2.1. Rekrutacja
+
 - Ogłoszenia rekrutacyjne zawierają informację o dostępności procesu oraz zachęty do aplikowania dla osób z niepełnosprawnościami.  
 - Formularze, portale rekrutacyjne i narzędzia testów kompetencyjnych są dostępne cyfrowo.  
 - Pracownicy prowadzący rekrutację przeszli szkolenia z zakresu dostępnej i niedyskryminacyjnej rekrutacji.  
@@ -80,12 +85,14 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 - Organizacja analizuje, czy rekrutacja przyciąga kandydatów z niepełnosprawnościami, i podejmuje działania naprawcze.
 
 #### 2.2. Wprowadzanie do pracy (onboarding)
+
 - Materiały onboardingowe (instrukcje, prezentacje, e-learningi) są dostępne cyfrowo.  
 - Nowi pracownicy otrzymują informacje o polityce dostępności, procesach zgłaszania barier i racjonalnych usprawnień.  
 - Wprowadzający do pracy są przeszkoleni w zakresie inkluzywnego wdrażania nowych osób.  
 - W trakcie onboardingu analizowane są potrzeby pracownika w zakresie usprawnień i technologii wspomagających.
 
 #### 2.3. Rozwój, awans i ocena pracy
+
 - System okresowej oceny pracowników uwzględnia kryteria związane z przestrzeganiem zasad dostępności w działaniach.  
 - Organizacja zapewnia równy dostęp do szkoleń (materiały, platformy, e-learningi są dostępne).  
 - Analizy awansów i ścieżek karier uwzględniają monitorowanie barier dla osób z niepełnosprawnościami.  
@@ -93,6 +100,7 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 - Pracownicy z niepełnosprawnościami mają równy dostęp do rozwoju zawodowego i udziału w projektach.
 
 #### 2.4. Utrzymanie zatrudnienia
+
 - Organizacja analizuje odchodzenie pracowników pod kątem barier dostępności.  
 - Prowadzona jest ocena wykorzystania i skuteczności racjonalnych usprawnień.  
 - W przypadku reorganizacji i zmian systemowych analizowane są konsekwencje dla dostępności w środowisku pracy.
@@ -102,12 +110,14 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 ### 3. Zaangażowanie pracowników w działania na rzecz dostępności cyfrowej
 
 #### 3.1. Rola pracowników z niepełnosprawnościami
+
 - Pracownicy z niepełnosprawnościami są angażowani w testowanie dostępności zakupowanych technologii.  
 - Opinie pracowników z niepełnosprawnościami są wykorzystywane w projektach dotyczących zmian w TIK.  
 - Organizacja posiada kanał zgłaszania problemów z dostępnością narzędzi pracy.  
 - W projektach dotyczących usług cyfrowych udział osób z niepełnosprawnościami jest planowy, nie incydentalny.
 
 #### 3.2. Rola wszystkich pracowników
+
 - Pracownicy rozumieją swoją rolę w zapewnianiu dostępności cyfrowej niezależnie od stanowiska.  
 - Organizacja ma zdefiniowane „role dostępnościowe” w różnych działach (np. redaktorzy treści, twórcy dokumentów, osoby zamawiające oprogramowanie).  
 - Procesy i instrukcje wskazują obowiązki dostępnościowe na poszczególnych stanowiskach.  
@@ -115,6 +125,7 @@ Oba wymiary są komplementarne i wzajemnie zależne: inkluzywna organizacja (Per
 - Dostępność cyfrowa jest elementem kultury organizacji i praktyk codziennej pracy.
 
 #### 3.3. Współpraca między działami
+
 - Istnieje międzydziałowa grupa koordynacyjna lub zespół dostępności.  
 - HR, IT i komunikacja współpracują przy zapewnianiu dostępnych narzędzi pracy.  
 - Organizacja prowadzi stały dialog z koordynatorem ds. dostępności.  
@@ -276,24 +287,28 @@ W odróżnieniu od wymiaru **„Wiedza i umiejętności”**, który dotyczy kom
 # Skrócona lista punktów dowodowych
 
 ## 1. Inkluzyjne środowisko pracy
+
 - Polityka równego traktowania i dostępnej rekrutacji.  
 - Dostępne narzędzia pracy i dokumenty HR.  
 - Procedury zgłaszania i realizacji racjonalnych usprawnień.  
 - Organizacyjne wsparcie różnorodności (np. ERG).
 
 ## 2. Dostępne procesy HR
+
 - Dostępna rekrutacja i wolne od barier materiały rekrutacyjne.  
 - Dostępny onboarding (materiały, platformy, instrukcje).  
 - Równy dostęp do szkoleń i rozwoju zawodowego.  
 - Uwzględnienie odpowiedzialności za dostępność w ocenach pracowniczych.
 
 ## 3. Zaangażowanie pracowników w dostępność cyfrową
+
 - Pracownicy znają swoje obowiązki w zakresie dostępności.  
 - Osoby z niepełnosprawnościami uczestniczą w testowaniu i opiniowaniu technologii.  
 - Międzydziałowa współpraca w obszarze dostępności (HR, IT, komunikacja, zakupy).  
 - Określone role odpowiedzialne za dostępność w procesach i zespołach.
 
 ## 4. Monitorowanie i doskonalenie
+
 - Monitorowanie i analiza działań dostępnościowych w obszarze personelu.  
 - Regularna aktualizacja procesów HR pod kątem dostępności.  
 - Okresowe samooceny dojrzałości i działania naprawcze.  

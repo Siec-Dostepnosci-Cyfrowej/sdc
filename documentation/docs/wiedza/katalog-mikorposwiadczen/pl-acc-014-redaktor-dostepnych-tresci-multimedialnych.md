@@ -67,17 +67,20 @@ Osoba wykonuje te działania samodzielnie, także w sytuacjach wymagających oce
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady dostępności multimediów (wideo, audio, grafika),  
 - rozumie znaczenie napisów, transkrypcji i opisów alternatywnych,  
 - zna typowe błędy dostępności w materiałach multimedialnych.  
 
 ### Umiejętności  
+
 - redaguje materiały multimedialne pod kątem dostępności,  
 - ocenia kompletność elementów dostępności,  
 - formułuje rekomendacje dla twórców materiałów,  
 - podejmuje decyzje redakcyjne dotyczące publikacji.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie za jakość komunikacji audiowizualnej,  
 - współpracuje z zespołem produkcyjnym i redakcyjnym,  
 - wspiera wdrażanie standardów dostępności w organizacji.  
