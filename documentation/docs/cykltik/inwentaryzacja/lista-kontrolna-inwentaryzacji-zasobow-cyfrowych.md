@@ -13,7 +13,7 @@ wersja_robocza: true
 
 ## Jak korzystać z listy
 
-Wybierz część listy odpowiednią do wykonywanego zadania. Możesz zacząć od jednego rodzaju zasobów, np. witryn, albo od jednej jednostki organizacyjnej. Zaznacz, co udało się potwierdzić. Przy pytaniach wymagających wyjaśnienia zapisz, czego brakuje i kto może pomóc. Pomiń pytania, które nie dotyczą sprawdzanego zakresu.
+Wybierz część listy odpowiednią do wykonywanego zadania. Możesz zacząć od jednego rodzaju zasobów, np. witryn, albo od jednej jednostki organizacyjnej. Przy każdym pytaniu odnotuj wynik: potwierdzono, nie potwierdzono, do ustalenia lub nie dotyczy. Przy pytaniach wymagających wyjaśnienia zapisz, czego brakuje i kto może pomóc.
 
 Wykorzystaj istniejące wykazy i dokumentację. Jeśli trzeba uporządkować informacje, skorzystaj z [wzoru rejestru zasobów cyfrowych](wzor-rejestru-zasobow-cyfrowych.md). Wyniki sprawdzenia możesz zapisać tam, gdzie organizacja zwykle odnotowuje ustalenia i zadania.
 
