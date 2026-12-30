@@ -1,6 +1,6 @@
 ---
 id: podstawy-koncepcyjne-zalecenia-odpowiedzialne-wykorzystanie-sztucznej-inteligencji
-title: Podstawy koncepcyjne zalecenia Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
+title: Podstawy koncepcyjne zalecenia nr 25 „Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej”
 sidebar_label: Podstawy koncepcyjne zalecenia
 sidebar_position: 1
 description: Materiał określa podstawy koncepcyjne zalecenia 25 Sieci dostępności cyfrowej. Służy opracowaniu spójnej treści zalecenia, rekomendacji szczegółowych, macierzy dojrzałości praktyk oraz materiałów wspomagających ich realizowanie. Nie jest samodzielnym zaleceniem wdrożeniowym ani instrukcją obsługi sztucznej inteligencji. 
@@ -11,44 +11,15 @@ ostatnia_aktualizacja: 27 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O Podstawach
 
-## 1. Przeznaczenie i podstawa opracowania
+Materiał metodyczny Sieci Dostępności Cyfrowej. Stanowi podstawę metodyczną zalecenia, macierzy dojrzałości i załączników; nie jest samodzielnym zaleceniem wdrożeniowym ani instrukcją obsługi sztucznej inteligencji (AI).
 
-Materiał określa podstawy koncepcyjne zalecenia 25 Sieci dostępności cyfrowej. Służy opracowaniu spójnej treści zalecenia, rekomendacji szczegółowych, macierzy dojrzałości praktyk oraz materiałów wspomagających ich realizowanie. Nie jest samodzielnym zaleceniem wdrożeniowym ani instrukcją obsługi sztucznej inteligencji (AI).
+**Synteza koncepcji.** Zalecenie ma charakter przekrojowy i warunkowy. Chroni wiarygodność ocen dostępności cyfrowej i skuteczność rozwiązywania problemów, jeżeli w tych pracach wykorzystywana jest AI. Celowość, rzeczywista kontrola odpowiednia do ryzyka, wiarygodne podstawy ustaleń, sprawdzanie rezultatów i zachowanie odpowiedzialności organizacji tworzą spójny mechanizm zarządzania. Dojrzałość oznacza skuteczność i utrwalanie praktyk, a nie intensywność wykorzystania AI.
 
-Przyjęto za podstawę:
+:::
 
-- cztery kolejne wersje projektu zalecenia (0.0–0.3, od 22 maja do 13 października 2026 r.), opinię do projektu pierwotnego, uwagi do wersji 0.1 oraz analizę poprzedzającą opracowanie wersji 0.2;
-- treść zalecenia 25 przyjętą w dokumencie końcowym Sieci oraz jej uzgodnioną korektę;
-- rekonstrukcję podstaw koncepcyjnych i uzgodnione rozstrzygnięcia K01–K16;
-- wyniki weryfikacji według wiedzy o zarządzaniu, zarządzaniu jakością i ryzykiem, modeli i metodyk dostępności cyfrowej, ram zarządzania AI, podstaw normatywnych i prawnych oraz dziewięciu scenariuszy zastosowań;
-- propozycje uzupełniających rozstrzygnięć W01–W16 i uporządkowania katalogu praktyk organizacyjnych, wynikające z przeprowadzonych weryfikacji.
-
-Rozstrzygnięcia K01–K16 oraz korekty celu i zalecenia zostały zaakceptowane. Rozstrzygnięcia W01–W16 i dwie dodatkowe praktyki AI-13 oraz AI-14 włączono do skonsolidowanej koncepcji zgodnie z dyspozycją opracowania materiału, jako propozycje do końcowego uzgodnienia. Nie przypisuje się im statusu odrębnie zatwierdzonych rozstrzygnięć.
-
-Weryfikacje potwierdziły zasadniczą trafność dotychczasowej koncepcji i nie wykazały potrzeby ponownej zmiany tytułu, celu ani treści zalecenia. Uzupełnienia dotyczą przede wszystkim podstaw wiarygodności rezultatów, organizowania kontroli i wykonalności praktyk.
-
----
-
-## 2. Uzgodniony tytuł, cel i zalecenie
-
-### 2.1. Tytuł
-
-Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
-
-### 2.2. Cel zalecenia
-
-Zachowanie wiarygodności ocen dostępności cyfrowej i skuteczności rozwiązywania problemów dostępności cyfrowej w warunkach wykorzystywania sztucznej inteligencji.
-
-### 2.3. Zalecenie 25
-
-Organizacja wykorzystująca sztuczną inteligencję w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej robi to w sposób celowy i kontrolowany, zachowując odpowiedzialność za rezultaty prac. Odpowiednio do ryzyka zapewnia nadzór kompetentnych osób, sprawdzanie wyników mających wpływ na dokonywane ustalenia i podejmowane działania oraz weryfikowanie rezultatów wykonanych działań.
-
----
-
-## 3. Zasadniczy problem organizacyjny
-
-### 3.1. Problem, który rozwiązuje zalecenie
+## 1. Problem systemowy
 
 Organizacja wykorzystująca sztuczną inteligencję w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej może utracić kontrolę nad wiarygodnością uzyskiwanych informacji, prawidłowością wykonywanych działań i podejmowanych decyzji oraz skutkami tych działań dla dostępności rozwiązań cyfrowych.
 
@@ -66,15 +37,50 @@ Szczególne znaczenie mają:
 - ograniczona możliwość rozpoznania wpływu AI na ustalenia, zmiany i decyzje;
 - utrata kontroli nad informacjami, uprawnieniami i operacjami oraz osłabienie zdolności organizacji do samodzielnego kontrolowania rezultatów.
 
-### 3.2. Brak AI nie stanowi problemu organizacyjnego
+## 2. Przedmiot, adresaci, zakres i stosowalność
+
+### 2.1. Charakter zalecenia
+
+Zalecenie jest przekrojowym zaleceniem dotyczącym cyklu życia TIK o charakterze warunkowym. Określa dodatkowe zasady wykonywania czynności oceniających i naprawczych w istniejących procesach, jeżeli wykorzystywana jest AI. Nie ustanawia osobnego procesu zapewniania dostępności ani programu wdrażania sztucznej inteligencji.
+
+Odrębne zalecenie jest uzasadnione szczególnymi właściwościami AI i ryzykiem utraty kontroli nad procesami oraz rezultatami prac. Nie służy powtarzaniu wszystkich zasad skutecznego prowadzenia badań, napraw i odbiorów.
+
+### 2.2. Zakres przedmiotowy
+
+Kryterium objęcia zastosowania AI zaleceniem stanowi funkcja wykonywanej czynności oraz wpływ AI na przebieg prac, podstawy ustaleń, działania i rezultaty.
+
+Zakres obejmuje m.in.:
+
+- planowanie i organizowanie badań, dobór wymagań, metod, obiektów i zakresów ocen;
+- rozpoznawanie i diagnozowanie problemów, przygotowywanie i wykonywanie testów;
+- przetwarzanie, klasyfikowanie, interpretowanie, agregowanie i syntetyzowanie wyników badań;
+- formułowanie ustaleń o dostępności i zgodności, przygotowywanie raportów, deklaracji i podstaw decyzji;
+- przygotowywanie propozycji rozwiązań i wykonywanie działań naprawczych (w tym modyfikowanie dokumentów, treści, kodu i interfejsów);
+- sprawdzanie skuteczności napraw oraz odbiór zmian i aktualizowanie wiedzy o stanie dostępności.
+
+Zalecenie obejmuje czynności oceniające i naprawcze wykonywane na każdym etapie cyklu życia TIK, w tym podczas projektowania, rozwoju, odbioru, utrzymania i migracji. Nie dotyczy automatycznie każdego tworzenia treści lub kodu z wykorzystaniem AI. Jeżeli AI tworzy nową funkcję niezwiązaną z oceną ani naprawą dostępności, samo jej wykorzystanie nie stanowi przedmiotu zalecenia 25; mają jednak zastosowanie ogólne zasady projektowania, tworzenia i oceniania dostępnych rozwiązań.
+
+Zalecenie jest neutralne technologicznie. Obejmuje systemy konwersacyjne, generatywne, multimodalne, rozwiązania klasyfikujące i analizujące, funkcje AI w narzędziach specjalistycznych oraz systemy agentowe. Nie jest uzależnione od nazw, wersji lub architektury produktów.
+
+### 2.3. Zakres podmiotowy i zastosowania pośrednie
+
+Adresatem zalecenia jest organizacja odpowiedzialna za zapewnianie dostępności cyfrowej. Prace mogą być wykonywane przez jej pracowników, zespoły projektowe, podmioty współpracujące, audytorów, dostawców usług utrzymania i wykonawców napraw.
+
+Organizacja rozpoznaje istotne zastosowania AI również wtedy, gdy AI jest funkcją wykorzystywanego narzędzia lub gdy korzysta z niej wykonawca. Nie wymaga to rozpoznawania wszystkich szczegółów wewnętrznych działania narzędzi ani rejestrowania każdej aktywności pracowników. Znaczenie ma rzeczywisty wpływ na prace objęte zaleceniem i możliwość jego kontroli.
+
+### 2.4. Warunkowa stosowalność
 
 Organizacja może skutecznie zapewniać dostępność cyfrową bez wykorzystywania AI. Zalecenie nie ustanawia oczekiwania rozpoczęcia jej stosowania, zwiększania zakresu automatyzacji ani rozszerzania autonomii systemów.
 
 Problem organizacyjny występuje w przypadku wykorzystywania AI bez warunków pozwalających zachować wiarygodność i skuteczność prac, także przy zastosowaniach pośrednich i pracach zlecanych.
 
----
+Stosowalność praktyk rozstrzyga się przed oceną dojrzałości i odpowiednio do rzeczywistych zastosowań AI. Praktyka niemająca zastosowania nie obniża oceny. Rozpoznany brak wykorzystania AI w objętych zaleceniem pracach nie jest niską dojrzałością. Brak wiedzy o zastosowaniach własnych lub pośrednich nie jest podstawą do stwierdzenia, że praktyki nie mają zastosowania.
 
-## 4. Oczekiwany rezultat i mechanizmy jego zapewniania
+## 3. Cel i oczekiwane rezultaty
+
+**Cel zalecenia**
+
+Zachowanie wiarygodności ocen dostępności cyfrowej i skuteczności rozwiązywania problemów dostępności cyfrowej w warunkach wykorzystywania sztucznej inteligencji.
 
 Nadrzędnym rezultatem jest zachowanie wiarygodnej wiedzy o stanie dostępności i skutecznego rozwiązywania problemów dostępności mimo dodatkowych ryzyk związanych z wykorzystywaniem AI. Wiarygodność oznacza istnienie wystarczających podstaw ustaleń, adekwatnych do celu i zakresu faktycznie dokonanej oceny. Skuteczność oznacza rzeczywiste rozwiązanie problemu i zachowanie innych właściwości dostępności rozwiązania.
 
@@ -94,60 +100,9 @@ Kontrola, kompetencje, dokumentowanie i rozpoznawanie ryzyka nie są celami samo
 
 Nie oczekuje się bezbłędności każdej odpowiedzi AI. Oczekuje się takiego doboru zadań, metod, środków kontroli i podstaw akceptacji, aby rezultaty całych prac były prawidłowe, wiarygodne i możliwe do sprawdzenia w odpowiednim zakresie.
 
----
+## 4. Podstawowe zasady: celowość i przydatność wykorzystania AI
 
-## 5. Funkcja i granice zalecenia w systemie zaleceń SDC
-
-### 5.1. Charakter zalecenia
-
-Zalecenie jest przekrojowym zaleceniem dotyczącym cyklu życia TIK o charakterze warunkowym. Określa dodatkowe zasady wykonywania czynności oceniających i naprawczych w istniejących procesach, jeżeli wykorzystywana jest AI. Nie ustanawia osobnego procesu zapewniania dostępności ani programu wdrażania sztucznej inteligencji.
-
-Odrębne zalecenie jest uzasadnione szczególnymi właściwościami AI i ryzykiem utraty kontroli nad procesami oraz rezultatami prac. Nie służy powtarzaniu wszystkich zasad skutecznego prowadzenia badań, napraw i odbiorów.
-
-### 5.2. Zakres przedmiotowy
-
-Kryterium objęcia zastosowania AI zaleceniem stanowi funkcja wykonywanej czynności oraz wpływ AI na przebieg prac, podstawy ustaleń, działania i rezultaty.
-
-Zakres obejmuje m.in.:
-
-- planowanie i organizowanie badań, dobór wymagań, metod, obiektów i zakresów ocen;
-- rozpoznawanie i diagnozowanie problemów, przygotowywanie i wykonywanie testów;
-- przetwarzanie, klasyfikowanie, interpretowanie, agregowanie i syntetyzowanie wyników badań;
-- formułowanie ustaleń o dostępności i zgodności, przygotowywanie raportów, deklaracji i podstaw decyzji;
-- przygotowywanie propozycji rozwiązań i wykonywanie działań naprawczych (w tym modyfikowanie dokumentów, treści, kodu i interfejsów);
-- sprawdzanie skuteczności napraw oraz odbiór zmian i aktualizowanie wiedzy o stanie dostępności.
-
-Zalecenie obejmuje czynności oceniające i naprawcze wykonywane na każdym etapie cyklu życia TIK, w tym podczas projektowania, rozwoju, odbioru, utrzymania i migracji. Nie dotyczy automatycznie każdego tworzenia treści lub kodu z wykorzystaniem AI. Jeżeli AI tworzy nową funkcję niezwiązaną z oceną ani naprawą dostępności, samo jej wykorzystanie nie stanowi przedmiotu zalecenia 25; mają jednak zastosowanie ogólne zasady projektowania, tworzenia i oceniania dostępnych rozwiązań.
-
-Zalecenie jest neutralne technologicznie. Obejmuje systemy konwersacyjne, generatywne, multimodalne, rozwiązania klasyfikujące i analizujące, funkcje AI w narzędziach specjalistycznych oraz systemy agentowe. Nie jest uzależnione od nazw, wersji lub architektury produktów.
-
-### 5.3. Zakres podmiotowy i zastosowania pośrednie
-
-Adresatem zalecenia jest organizacja odpowiedzialna za zapewnianie dostępności cyfrowej. Prace mogą być wykonywane przez jej pracowników, zespoły projektowe, podmioty współpracujące, audytorów, dostawców usług utrzymania i wykonawców napraw.
-
-Organizacja rozpoznaje istotne zastosowania AI również wtedy, gdy AI jest funkcją wykorzystywanego narzędzia lub gdy korzysta z niej wykonawca. Nie wymaga to rozpoznawania wszystkich szczegółów wewnętrznych działania narzędzi ani rejestrowania każdej aktywności pracowników. Znaczenie ma rzeczywisty wpływ na prace objęte zaleceniem i możliwość jego kontroli.
-
-### 5.4. Powiązania z innymi zaleceniami
-
-| Obszar | Funkcja zalecenia 25 |
-|---|---|
-| Obserwowanie i ocenianie stanu dostępności i zgodności | Wiarygodność badań, zakresu ocen, interpretacji i syntezy wyników |
-| Systemowe rozwiązywanie problemów dostępności | Kontrola propozycji, napraw i rzeczywistej skuteczności zmian |
-| Samodzielne sprawdzanie dostępności cyfrowej | Zachowanie zdolności do wykonywania i kontrolowania zadań |
-| Biblioteka testów dostępności cyfrowej | Sprawdzanie prawidłowości metod i testów opracowanych z udziałem AI |
-| Projektowanie i tworzenie dostępnych rozwiązań | Kontrola czynności oceniających i naprawczych w procesie wytwarzania |
-| Przegląd i aktualizacja deklaracji dostępności | Wiarygodne podstawy ustaleń i treści deklaracji |
-| Odbiór rozwiązań oraz zaopatrzenie | Wymagania wobec rezultatów prac zlecanych i dowody ich prawidłowości |
-| Ciągłość zapewniania dostępności | Zachowanie wiedzy, kompetencji i możliwości dalszego wykonywania zadań |
-| Wiedza i umiejętności | Przygotowanie osób do wykorzystywania AI i rzeczywistej kontroli |
-
-Zalecenie nie przesądza sposobów wdrażania ogólnoorganizacyjnych zasad zarządzania AI, bezpieczeństwa informacji, ochrony danych, zarządzania umowami czy zmianą. Wykorzystuje istniejące mechanizmy w zakresie potrzebnym dla prac dotyczących dostępności cyfrowej.
-
----
-
-## 6. Celowość i przydatność wykorzystania AI
-
-### 6.1. Celowość
+### 4.1. Celowość
 
 AI jest środkiem wykonywania zadań, nie samoistnym celem. Uzasadnioną korzyścią może być rozszerzenie zakresu badań, rozpoznanie dodatkowych problemów, usprawnienie prac powtarzalnych, przygotowanie użytecznych propozycji napraw, zwiększenie możliwości samodzielnego wykonywania prac lub zmniejszenie nakładów bez obniżenia jakości rezultatów.
 
@@ -155,7 +110,7 @@ Ocenę celowości prowadzi się z perspektywy całego zadania lub procesu. Krót
 
 Nie oczekuje się sporządzania odrębnej formalnej analizy ekonomicznej każdego zastosowania.
 
-### 6.2. Rozpoznawanie przydatności systemu i sposobu pracy
+### 4.2. Rozpoznawanie przydatności systemu i sposobu pracy
 
 Przed powtarzalnym lub szerokim wykorzystaniem AI organizacja rozpoznaje, czy określony sposób wykonywania prac dostarcza użytecznych wyników i czy ograniczenia można skutecznie kontrolować. Przedmiotem jest przydatność systemu w konkretnej konfiguracji, w określonym zadaniu i kontekście, a nie całościowa ocena modelu AI.
 
@@ -163,11 +118,11 @@ Rozpoznanie może obejmować sprawdzanie działania na przykładach o znanym rez
 
 Rozpoznanie przydatności nie zastępuje kontroli wyników konkretnego zadania, lecz umożliwia dobór systemu, zadania i metod kontroli.
 
----
+Zasadami przekrojowymi są także zachowywanie odpowiedzialności, dobór kontroli odpowiednio do ryzyka bez obniżania wymagań dotyczących rezultatów, rozróżnianie wyników AI i wiarygodnych podstaw ustaleń oraz sprawdzanie rzeczywistych rezultatów. Zasady te rozwinięto odpowiednio w sekcjach 5–9.
 
-## 7. Kontrola wykorzystania AI
+## 5. Mechanizm osiągania celu: kontrola wykorzystania AI
 
-### 7.1. Trzy uzupełniające się mechanizmy
+### 5.1. Trzy uzupełniające się mechanizmy
 
 | Mechanizm | Pytanie kontrolne | Typowe czynności |
 |---|---|---|
@@ -179,13 +134,13 @@ Mechanizmy pełnią różne funkcje. Sprawdzenie propozycji naprawy nie zastępu
 
 Nie ustanawia się trzech odrębnych procedur. Przy prostych zadaniach czynności kontrolne mogą być wykonywane łącznie jako część zwykłej pracy.
 
-### 7.2. Kontrola zapobiegawcza i kontrola podczas wykonywania prac
+### 5.2. Kontrola zapobiegawcza i kontrola podczas wykonywania prac
 
 Odpowiedni sposób kontroli umożliwia zapobieganie błędom i ich powielaniu oraz reagowanie podczas wykonywania prac. Przy zastosowaniach masowych albo autonomicznych sprawdzanie rezultatów wyłącznie po wykonaniu wszystkich prac może być niewystarczające.
 
 Organizacja może wykorzystywać m.in. ograniczone próby, etapowanie prac, wydzielone środowiska, punkty akceptacji, automatyczne ograniczenia uprawnień i możliwość zatrzymania operacji. Dobór tych środków zależy od charakteru zadania.
 
-### 7.3. Proporcjonalność do ryzyka
+### 5.3. Proporcjonalność do ryzyka
 
 Organizacja rozpatruje ryzyko w odniesieniu do celów procesu, oczekiwanych rezultatów i sytuacji użytkowników. Uwzględnia:
 
@@ -202,7 +157,7 @@ Proporcjonalność dotyczy doboru środków i sposobu kontroli. Nie zmienia wyma
 
 Ocena ryzyka dla prac dotyczących dostępności nie jest tożsama z prawną klasyfikacją systemu AI ani nie zastępuje ocen wymaganych przez obowiązujące przepisy.
 
-### 7.4. Dwa niezależne wymiary zastosowania AI
+### 5.4. Dwa niezależne wymiary zastosowania AI
 
 | Funkcja AI w zadaniu | Przykładowe zastosowanie |
 |---|---|
@@ -219,11 +174,9 @@ System może asystować osobie, wykonywać ograniczone zadanie, wykonywać sekwe
 
 Klasyfikacje służą analizie potrzeb kontroli; nie ustanawiają sztywnych poziomów ryzyka przypisanych każdej kategorii narzędzi.
 
----
+## 6. Wiarygodność ocen i podstaw dowodowych
 
-## 8. Wiarygodność ocen i podstaw dowodowych
-
-### 8.1. Rozróżnienie wyniku AI, dowodu i ustalenia
+### 6.1. Rozróżnienie wyniku AI, dowodu i ustalenia
 
 | Element | Znaczenie |
 |---|---|
@@ -235,7 +188,7 @@ Sama wygenerowana odpowiedź AI, deklarowana pewność systemu lub powtórzenie 
 
 Nie wyklucza się wykorzystywania wiarygodnych dowodów uzyskanych z udziałem AI. System może uruchamiać sprawdzone narzędzia pomiarowe lub testy i pozyskiwać informacje o rzeczywistym stanie rozwiązania. O dopuszczalności dowodu rozstrzyga prawidłowość jego podstaw, adekwatność metody i możliwość sprawdzenia ustalenia, nie sam fakt uczestnictwa AI.
 
-### 8.2. Sprawdzanie podstaw metodycznych i normatywnych
+### 6.2. Sprawdzanie podstaw metodycznych i normatywnych
 
 Kontrola obejmuje, odpowiednio do zadania i ryzyka:
 
@@ -247,7 +200,7 @@ Kontrola obejmuje, odpowiednio do zadania i ryzyka:
 
 AI może prawidłowo rozpoznać część niezgodności, jednocześnie pomijając inne. Potwierdzenie wszystkich wskazań nie potwierdza kompletności badania. Brak wskazania niezgodności nie oznacza potwierdzenia spełnienia wymagania ani nawet wykonania odpowiedniego testu.
 
-### 8.3. Niezależność sprawdzania
+### 6.3. Niezależność sprawdzania
 
 Niezależność sprawdzania polega na uzyskiwaniu podstaw potwierdzenia niezależnych od sprawdzanego twierdzenia AI. Nie polega automatycznie na angażowaniu drugiej osoby ani na zakazie stosowania metod automatycznych. Powtórzenie odpowiedzi przez ten sam lub inny model AI nie dostarcza samo w sobie niezależnego dowodu.
 
@@ -255,27 +208,25 @@ Możliwe jest wykorzystanie testów opracowanych lub wykonywanych z udziałem AI
 
 Zachowuje się właściwe dla celu oceny metody badania. AI nie zastępuje wymaganych testów manualnych, funkcjonalnych, badań w odpowiednich środowiskach użytkowania ani badań z udziałem użytkowników. Przewidywanie zachowania interfejsu lub technologii wspomagającej i symulowanie doświadczeń osób z niepełnosprawnościami nie są wynikami rzeczywiście przeprowadzonych badań.
 
-### 8.4. Sprawdzanie przetwarzania wyników
+### 6.4. Sprawdzanie przetwarzania wyników
 
 Kontrola obejmuje także grupowanie, klasyfikację, priorytetyzację, agregowanie, interpretację i syntetyzowanie wyników, jeżeli czynności te wpływają na ustalenia lub decyzje.
 
 Organizacja zachowuje powiązanie syntezy z materiałem źródłowym, rozpoznaje pominięcia i zniekształcenia oraz ustala znaczenie problemów dla użytkowników, a nie wyłącznie na podstawie liczby ich wystąpień. Profesjonalna postać raportu nie stanowi dowodu jakości jego podstaw.
 
-### 8.5. Postępowanie z niewystarczająco potwierdzonymi wynikami
+### 6.5. Postępowanie z niewystarczająco potwierdzonymi wynikami
 
 Gdy nie można wiarygodnie sprawdzić istotnego wyniku, organizacja ogranicza jego wykorzystanie do roli wskazówki, zapewnia dodatkowe sprawdzenie, stosuje inną metodę, korzysta ze wsparcia lub pozostawia zagadnienie jako nierozstrzygnięte. Nie wykorzystuje niedostatecznie potwierdzonego wyniku do ostatecznego rozstrzygnięcia o zgodności ani skuteczności naprawy.
 
 Rozróżnienie wyników potwierdzonych, wymagających dodatkowego sprawdzenia, niepotwierdzonych i odrzuconych jest użyteczne, jeżeli pomaga w organizowaniu dalszych prac. Nie ustanawia się obowiązkowej klasyfikacji każdej odpowiedzi AI.
 
-### 8.6. Sprawdzalność i odtwarzalność podstaw ustaleń
+### 6.6. Sprawdzalność i odtwarzalność podstaw ustaleń
 
 Organizacja potrzebuje wiedzy o możliwościach i ograniczeniach systemu w zakresie potrzebnym do zadania i kontroli jego rezultatów. Nie oczekuje się pełnego wyjaśniania mechanizmów wewnętrznego działania modeli, gdy istnieje inna wystarczająca podstawa sprawdzenia wyniku.
 
 Istotne jest zachowanie możliwości rozpoznania oraz ponownego sprawdzenia podstaw ustaleń i decyzji. Nie oznacza to obowiązku uzyskiwania identycznej odpowiedzi AI przy ponownym wykonaniu zadania.
 
----
-
-## 9. Skuteczność działań naprawczych
+## 7. Skuteczność działań naprawczych
 
 Wykorzystanie AI do przygotowania lub wykonania naprawy nie zmienia kryterium jej skuteczności. Organizacja weryfikuje rzeczywisty stan rozwiązania po zmianie, ustalając, czy problem został rozwiązany, mające zastosowanie wymaganie jest spełnione, a zmiana nie spowodowała regresji dostępności.
 
@@ -287,11 +238,9 @@ Organizacja kontroluje zmiany zgodnie z istniejącymi zasadami zarządzania zmia
 
 Wyniki weryfikacji aktualizują wiedzę o stanie dostępności i statusie rozpoznanego problemu, tak samo jak przy pracach wykonanych bez AI. Nie zamyka się problemu wyłącznie na podstawie wykonania poprawki.
 
----
+## 8. Warunki skuteczności i organizowanie praktyki
 
-## 10. Kompetencje, nadzór i odpowiedzialność
-
-### 10.1. Kompetencje stosownie do zadań
+### 8.1. Kompetencje stosownie do zadań
 
 | Rodzaj kompetencji | Przedmiot |
 |---|---|
@@ -303,7 +252,7 @@ Nie każda osoba wykorzystująca AI musi posiadać kompetencje do rozstrzygania 
 
 Organizacja zapewnia kompetencje w całym przebiegu prac, określa zakres samodzielności osób i umożliwia dostęp do potrzebnego wsparcia. Sama umiejętność obsługi AI nie jest wystarczającą kompetencją do oceniania dostępności.
 
-### 10.2. Rzeczywista kontrola sprawowana przez człowieka
+### 8.2. Rzeczywista kontrola sprawowana przez człowieka
 
 Formalne uczestnictwo człowieka nie oznacza sprawowania skutecznego nadzoru.
 
@@ -311,66 +260,31 @@ Osoby sprawujące kontrolę dysponują kompetencjami odpowiednimi do zadania, do
 
 Organizacja uwzględnia ryzyko nadmiernego polegania na automatyzacji i nie zwiększa zakresu prac ponad rzeczywistą zdolność do zapewnienia wymaganej kontroli.
 
-### 10.3. Zachowanie odpowiedzialności
+### 8.3. Zachowanie odpowiedzialności
 
 Wykorzystanie AI nie zwalnia organizacji, wykonawców i osób uczestniczących w procesach z odpowiedzialności za należące do nich zadania, ustalenia i decyzje. System AI nie przejmuje organizacyjnej odpowiedzialności osoby oceniającej lub zatwierdzającej. Nie rozstrzyga to odrębnej odpowiedzialności prawnej lub umownej dostawcy systemu.
 
 Organizacja określa odpowiedzialność i uprawnienia stosownie do sposobu organizowania prac, także gdy kontrola jest rozłożona między kilka osób lub podmiotów.
 
-### 10.4. Zachowanie zdolności organizacji
+### 8.4. Zachowanie zdolności organizacji
 
 Wykorzystywanie AI nie prowadzi do utraty kompetencji i możliwości potrzebnych do wiarygodnego oceniania i skutecznego rozwiązywania problemów. Organizacja zachowuje zdolność zakwestionowania wyników, uzyskania wiarygodnych podstaw ustalenia oraz kontynuowania nieodzownych zadań, także w razie niedostępności AI lub braku możliwości potwierdzenia jej wskazań.
 
 Nie oznacza to konieczności wykonywania całego zakresu prac bez AI. Możliwe jest wykorzystywanie innych metod, narzędzi lub wsparcia specjalistycznego.
 
----
-
-## 11. Informacje, uprawnienia, działania i dokumentowanie
-
-### 11.1. Kontrola informacji i operacji
+### 8.5. Kontrola informacji i operacji
 
 Organizacja wykorzystuje obowiązujące w niej zasady ochrony informacji, danych i zasobów. Rozpatruje dopuszczalność przekazywania materiałów do systemu, cel i zakres przetwarzania, warunki przechowywania i dalszego wykorzystania informacji, dostęp systemu do chronionych zasobów oraz zakres potrzebnych uprawnień i samodzielności.
 
 Nie ustanawia się generalnego zakazu przetwarzania danych osobowych z wykorzystaniem AI. Dopuszczalność i warunki przetwarzania wynikają z właściwych przepisów i zasad organizacji. System otrzymuje dostęp do danych i operacji w zakresie uzasadnionym zadaniem i odpowiednio zabezpieczonym.
 
-### 11.2. Dokumentowanie
-
-Dokumentowanie wykorzystania AI służy ustaleniu podstaw ocen i decyzji, rozpoznaniu wpływu AI na prace, weryfikacji rezultatów oraz zapewnianiu ciągłości prac. W odpowiednim zakresie zachowuje się informacje o zadaniu, zastosowaniu AI, systemie lub konfiguracji (gdy ma znaczenie), podstawach wyniku, sposobie jego sprawdzenia, wyniku weryfikacji działań i nierozstrzygniętych ograniczeniach.
-
-Dokumentacja jest powiązana z dokumentacją wyników badań, napraw, zmian i odbioru. Nie wymaga prowadzenia osobnego rejestru każdego użycia AI ani zachowywania pełnego zapisu każdej rozmowy. Znaczenie ma możliwość rozpoznania podstaw istotnych ustaleń i decyzji.
-
-### 11.3. Informowanie
-
-Informowanie o istotnym wykorzystaniu AI umożliwia odbiorcom ocenę podstaw i ograniczeń rezultatów oraz ich prawidłowe wykorzystanie. Zakres informacji wynika z wpływu AI na wykonanie prac i rezultat, potrzeb odbiorcy, ustaleń umownych i obowiązujących przepisów.
-
-Rozróżnia się informowanie służące wiarygodności prac od obowiązków prawnych dotyczących przejrzystości określonych zastosowań AI. Nie ustanawia się generalnego obowiązku oznaczania każdej informacji i każdego wytworu przygotowanego z pomocą AI.
-
----
-
-## 12. Prace zewnętrzne, doskonalenie i reagowanie na zmiany
-
-### 12.1. Prace wykonywane na rzecz organizacji
+### 8.6. Prace wykonywane na rzecz organizacji
 
 Organizacja zachowuje możliwość wiarygodnego zaakceptowania prac niezależnie od tego, kto faktycznie wykorzystuje AI. Ustala z wykonawcą, odpowiednio do przedmiotu i ryzyka zadania, oczekiwania wobec dopuszczalnego sposobu przetwarzania informacji, informowania o istotnym wykorzystaniu AI, wiarygodności dowodów, podstaw ustaleń, sprawdzania skuteczności napraw oraz odpowiedzialności za rezultat.
 
 Zamawiający potrzebuje podstaw do oceny i odbioru, nie pełnego zapisu każdej czynności wykonawcy. Nie musi samodzielnie powtarzać całego audytu, jeżeli dysponuje innymi wystarczającymi podstawami oceny jego wiarygodności.
 
-### 12.2. Reagowanie na istotne zmiany
-
-Organizacja ponownie rozpatruje przydatność i warunki wykorzystania AI, jeżeli zmiana systemu, konfiguracji, metod, zakresu zadań, uprawnień lub środowiska może wpłynąć na prawidłowość wyników lub skuteczność kontroli. Zakres ponownego sprawdzenia odpowiada charakterowi i znaczeniu zmiany. Nie oznacza pełnej weryfikacji wszystkich zastosowań przy każdej zmianie wersji systemu.
-
-### 12.3. Doskonalenie praktyk
-
-Organizacja wykorzystuje informacje o rzeczywistej użyteczności AI, rozpoznanych błędach i pominięciach, skutkach działań naprawczych, nakładach na kontrolę i zmianach warunków pracy do doskonalenia sposobu wykorzystania AI.
-
-Doskonalenie może oznaczać zmianę metody, poprawę środków kontroli, ograniczenie zakresu wykorzystania lub rezygnację z zastosowania, które nie przynosi oczekiwanych korzyści albo nie daje się wiarygodnie kontrolować. Nie oznacza obowiązku zwiększania automatyzacji.
-
----
-
-
-## 13. Podstawy wykonalności i dojrzałości praktyk
-
-### 13.1. Wykonalność w organizacjach różnej wielkości
+### 8.7. Wykonalność w organizacjach różnej wielkości
 
 Minimalne praktyki mogą być częścią zwykłej pracy niewielkiego podmiotu: ustalenie dopuszczalnych zadań i danych, rozpoznanie własnych możliwości, sprawdzenie istotnego wyniku oraz odnotowanie podstaw ustalenia lub skorzystanie ze wsparcia.
 
@@ -380,26 +294,25 @@ Przy pracach masowych, powtarzalnych, zlecanych lub wykonywanych przez systemy o
 
 Wymagania wobec rezultatów nie zmniejszają się wskutek ograniczonych zasobów. Organizacja dostosowuje zakres wykonywanych prac do możliwości ich wiarygodnego sprawdzenia i korzysta z właściwego wsparcia.
 
-### 13.2. Dojrzałość i warunkowa stosowalność
+## 9. Dokumentowanie i zachowywanie wiedzy
 
-Dojrzałość dotyczy sposobu podejmowania decyzji o wykorzystaniu AI, organizowania i wykonywania kontroli oraz doskonalenia praktyk. Nie dotyczy intensywności wykorzystania AI, liczby systemów, zakresu automatyzacji ani stopnia autonomii.
+### 9.1. Dokumentowanie
 
-Przyjmuje się cztery poziomy dojrzałości SDC:
+Dokumentowanie wykorzystania AI służy ustaleniu podstaw ocen i decyzji, rozpoznaniu wpływu AI na prace, weryfikacji rezultatów oraz zapewnianiu ciągłości prac. W odpowiednim zakresie zachowuje się informacje o zadaniu, zastosowaniu AI, systemie lub konfiguracji (gdy ma znaczenie), podstawach wyniku, sposobie jego sprawdzenia, wyniku weryfikacji działań i nierozstrzygniętych ograniczeniach.
 
-1. Początkowy – praktyki są doraźne i zależne od indywidualnej staranności.
-2. Porządkowania – organizacja rozpoznaje zastosowania, ustala podstawowe warunki i porządkuje sposób kontroli.
-3. Wdrażania – kontrola jest włączona do właściwych procesów pracy i stosowana odpowiednio do ryzyka.
-4. Utrwalania i doskonalenia – praktyki są utrwalane, ich skuteczność oceniana, a sposób działania doskonalony na podstawie dowodów i doświadczeń.
+Dokumentacja jest powiązana z dokumentacją wyników badań, napraw, zmian i odbioru. Nie wymaga prowadzenia osobnego rejestru każdego użycia AI ani zachowywania pełnego zapisu każdej rozmowy. Znaczenie ma możliwość rozpoznania podstaw istotnych ustaleń i decyzji.
 
-Stosowalność praktyk rozstrzyga się przed oceną dojrzałości i odpowiednio do rzeczywistych zastosowań AI. Praktyka niemająca zastosowania nie obniża oceny. Rozpoznany brak wykorzystania AI w objętych zaleceniem pracach nie jest niską dojrzałością. Brak wiedzy o zastosowaniach własnych lub pośrednich nie jest podstawą do stwierdzenia, że praktyki nie mają zastosowania.
+### 9.2. Informowanie
 
-Dowody poziomu dojrzałości dotyczą rzeczywistego działania, nie tylko posiadania dokumentów lub deklaracji. Szczegółową charakterystykę poziomów przedstawia odrębna macierz dojrzałości praktyk zalecenia 25.
+Informowanie o istotnym wykorzystaniu AI umożliwia odbiorcom ocenę podstaw i ograniczeń rezultatów oraz ich prawidłowe wykorzystanie. Zakres informacji wynika z wpływu AI na wykonanie prac i rezultat, potrzeb odbiorcy, ustaleń umownych i obowiązujących przepisów.
 
----
+Rozróżnia się informowanie służące wiarygodności prac od obowiązków prawnych dotyczących przejrzystości określonych zastosowań AI. Nie ustanawia się generalnego obowiązku oznaczania każdej informacji i każdego wytworu przygotowanego z pomocą AI.
 
-## 14. Katalog konstytutywnych praktyk organizacyjnych
+Dokumentowanie uzupełnia zdolność ponownego sprawdzenia podstaw ustaleń, opisaną w sekcji 6.6, oraz zachowanie zdolności organizacji, opisane w sekcji 8.4.
 
-Katalog służy opracowaniu macierzy dojrzałości, rekomendacji oraz materiałów wdrożeniowych. Identyfikatory zachowano zgodnie z rekonstrukcją; AI-13 i AI-14 wyodrębniono w wyniku weryfikacji. Nie przesądza się liczby rekomendacji w dokumencie głównym.
+## 10. Oczekiwane praktyki organizacyjne
+
+Katalog służy opracowaniu macierzy dojrzałości, proponowanych praktyk realizacji zalecenia oraz materiałów wdrożeniowych. Identyfikatory umożliwiają jednoznaczne powiązanie praktyk z macierzą dojrzałości.
 
 | Grupa | ID | Praktyka | Oczekiwany rezultat |
 |---|---|---|---|
@@ -418,26 +331,89 @@ Katalog służy opracowaniu macierzy dojrzałości, rekomendacji oraz materiał�
 | D | AI-11 | Kontrolowanie wykorzystania AI przez wykonawców | Organizacja dysponuje podstawami do zaakceptowania zleconych prac |
 | E. Doskonalenie | AI-12 | Ocenianie i doskonalenie sposobu wykorzystania AI | Doświadczenia i zmiany warunków prowadzą do uzasadnionych korekt praktyk |
 
----
+## 11. Ocenianie skuteczności i doskonalenie praktyki
 
-## 15. Podstawy odniesienia i wynik weryfikacji
+### 11.1. Kryteria skuteczności
 
-Przeprowadzone analizy potwierdziły trafność koncepcji zarządczej, jej spójność z podejściem procesowym, zasadami zarządzania jakością i ryzykiem, modelami dojrzałości dostępności, metodykami ocen oraz ramami odpowiedzialnego wykorzystania AI.
+O skuteczności kontrolowanego wykorzystania AI świadczą rezultaty właściwe dla procesów oceniania i rozwiązywania problemów oraz możliwość ich wiarygodnego sprawdzenia. Praktyka może być dojrzała mimo ograniczonej skali wykorzystania AI; duża skala wykorzystania i liczba przygotowanych dokumentów nie są dowodami skuteczności.
+
+| Przedmiot oceny skuteczności | Co pozwala rozpoznać rezultat |
+|---|---|
+| Wiarygodność ocen | Ustalenia odpowiadają rzeczywiście wykonanym badaniom, właściwym wymaganiom i zakresowi; podstawy można sprawdzić, a luki i niepotwierdzone wyniki pozostają widoczne (sekcja 6). |
+| Skuteczność napraw | Sprawdzenie stanu po zmianie potwierdza rozwiązanie problemu i brak regresji w odpowiednim zakresie (sekcja 7). |
+| Rzeczywista kontrola | Organizacja może wykryć, odrzucić lub skorygować błędny wynik, ograniczyć lub zatrzymać operacje; dysponuje potrzebnymi kompetencjami i uprawnieniami (sekcje 5 i 8). |
+| Przydatność sposobu wykorzystania AI | Korzyści z całego zadania uzasadniają nakłady, także na kontrolę; wyniki i doświadczenia prowadzą do utrzymania, modyfikacji, ograniczenia lub rezygnacji z zastosowania (sekcje 4 i 11.2–11.3). |
+| Zachowywanie wiedzy i zdolności | Organizacja może ponownie sprawdzić podstawy istotnych ustaleń, wiarygodnie zaakceptować prace zlecone i kontynuować potrzebne zadania (sekcje 8 i 9). |
+
+Powyższe kryteria syntetyzują przyjętą koncepcję; nie ustanawiają dodatkowych obowiązkowych mierników, formularzy ani procedur. Poziom dojrzałości opisuje utrwalenie sposobu działania, nie zastępuje oceny rzeczywistych rezultatów.
+
+### 11.2. Reagowanie na istotne zmiany
+
+Organizacja ponownie rozpatruje przydatność i warunki wykorzystania AI, jeżeli zmiana systemu, konfiguracji, metod, zakresu zadań, uprawnień lub środowiska może wpłynąć na prawidłowość wyników lub skuteczność kontroli. Zakres ponownego sprawdzenia odpowiada charakterowi i znaczeniu zmiany. Nie oznacza pełnej weryfikacji wszystkich zastosowań przy każdej zmianie wersji systemu.
+
+### 11.3. Doskonalenie praktyk
+
+Organizacja wykorzystuje informacje o rzeczywistej użyteczności AI, rozpoznanych błędach i pominięciach, skutkach działań naprawczych, nakładach na kontrolę i zmianach warunków pracy do doskonalenia sposobu wykorzystania AI.
+
+Doskonalenie może oznaczać zmianę metody, poprawę środków kontroli, ograniczenie zakresu wykorzystania lub rezygnację z zastosowania, które nie przynosi oczekiwanych korzyści albo nie daje się wiarygodnie kontrolować. Nie oznacza obowiązku zwiększania automatyzacji.
+
+### 11.4. Dojrzałość praktyk
+
+Dojrzałość dotyczy sposobu podejmowania decyzji o wykorzystaniu AI, organizowania i wykonywania kontroli oraz doskonalenia praktyk. Nie dotyczy intensywności wykorzystania AI, liczby systemów, zakresu automatyzacji ani stopnia autonomii.
+
+Przyjmuje się cztery poziomy dojrzałości SDC:
+
+1. Początkowy – praktyki są doraźne i zależne od indywidualnej staranności.
+2. Porządkowania – organizacja rozpoznaje zastosowania, ustala podstawowe warunki i porządkuje sposób kontroli.
+3. Wdrażania – kontrola jest włączona do właściwych procesów pracy i stosowana odpowiednio do ryzyka.
+4. Utrwalania i doskonalenia – praktyki są utrwalane, ich skuteczność oceniana, a sposób działania doskonalony na podstawie dowodów i doświadczeń.
+
+Dowody poziomu dojrzałości dotyczą rzeczywistego działania, nie tylko posiadania dokumentów lub deklaracji. Szczegółową charakterystykę poziomów przedstawia odrębna macierz dojrzałości praktyk zalecenia 25.
+
+## 12. Granice funkcjonalne i powiązania systemowe
+
+| Obszar | Funkcja zalecenia 25 |
+|---|---|
+| Obserwowanie i ocenianie stanu dostępności i zgodności | Wiarygodność badań, zakresu ocen, interpretacji i syntezy wyników |
+| Systemowe rozwiązywanie problemów dostępności | Kontrola propozycji, napraw i rzeczywistej skuteczności zmian |
+| Samodzielne sprawdzanie dostępności cyfrowej | Zachowanie zdolności do wykonywania i kontrolowania zadań |
+| Biblioteka testów dostępności cyfrowej | Sprawdzanie prawidłowości metod i testów opracowanych z udziałem AI |
+| Projektowanie i tworzenie dostępnych rozwiązań | Kontrola czynności oceniających i naprawczych w procesie wytwarzania |
+| Przegląd i aktualizacja deklaracji dostępności | Wiarygodne podstawy ustaleń i treści deklaracji |
+| Odbiór rozwiązań oraz zaopatrzenie | Wymagania wobec rezultatów prac zlecanych i dowody ich prawidłowości |
+| Ciągłość zapewniania dostępności | Zachowanie wiedzy, kompetencji i możliwości dalszego wykonywania zadań |
+| Wiedza i umiejętności | Przygotowanie osób do wykorzystywania AI i rzeczywistej kontroli |
+
+Zalecenie nie przesądza sposobów wdrażania ogólnoorganizacyjnych zasad zarządzania AI, bezpieczeństwa informacji, ochrony danych, zarządzania umowami czy zmianą. Wykorzystuje istniejące mechanizmy w zakresie potrzebnym dla prac dotyczących dostępności cyfrowej.
+
+Warunkowy charakter i granice przedmiotowe zalecenia określono w sekcji 2.
+
+## 13. Podstawy merytoryczne, wyniki weryfikacji i źródła
+
+### 13.1. Podstawy merytoryczne koncepcji
+
+Koncepcja opiera się na wiedzy o zarządzaniu, zarządzaniu jakością i ryzykiem, ramach systemowego zapewniania dostępności cyfrowej, metodykach oceniania dostępności, ramach odpowiedzialnego wykorzystania sztucznej inteligencji oraz właściwych podstawach normatywnych i prawnych.
+
+Podejście procesowe wiąże wykorzystywanie AI z rezultatami istniejących procesów i odpowiedzialnością organizacji. Zasady zarządzania jakością i ryzykiem oraz ramy odpowiedzialnego wykorzystania AI uzasadniają dobór warunków działania, środków kontroli i sposobu sprawdzania rezultatów odpowiednio do znaczenia zadań, możliwych błędów i ich konsekwencji. Na metodykach oceniania i wymaganiach dostępności opiera się rozróżnienie wyników AI, podstaw dowodowych i ustaleń oraz zasada weryfikowania rzeczywistej skuteczności napraw. Ramy zapewniania dostępności i modele dojrzałości uzasadniają rozwijanie zdolności organizacji oraz doskonalenie praktyk w ramach istniejących procesów.
+
+### 13.2. Wyniki weryfikacji koncepcji
+
+Przeprowadzone analizy potwierdziły spójność koncepcji zarządczej z podstawami merytorycznymi. Wskazały na znaczenie wiarygodnych podstaw rezultatów, rzeczywistej kontroli prac oraz wykonalności praktyk w zróżnicowanych warunkach organizacyjnych.
 
 Analiza podstaw prawnych potwierdziła potrzebę rozróżniania obowiązków wynikających z przepisów od proponowanych standardów postępowania SDC. Art. 4 aktu w sprawie AI, w brzmieniu po zmianie z lipca 2026 r., dotyczy wspierania rozwoju kompetencji w zakresie AI. Rozwiązania dotyczące nadzoru nad systemami wysokiego ryzyka nie stanowią powszechnie obowiązujących wymagań względem wszystkich zastosowań objętych zaleceniem 25. Klasyfikację systemu, warunki stosowania odpowiednich przepisów i właściwe terminy ustala się odrębnie. Obowiązujące wymagania dostępności i podstawę prawną oceny ustala się dla konkretnego rozwiązania; samo opublikowanie nowszej edycji normy nie zmienia automatycznie tej podstawy.
 
 Scenariusze hipotetyczne obejmujące małą szkołę, bibliotekę, monitorowanie witryn, audyt zlecany, testy automatyczne, naprawy PDF, zastosowania agentowe, zewnętrzną usługę automatycznego poprawiania dostępności i niewykorzystywanie AI potwierdziły koncepcyjną wykonalność zalecenia przy różnym stopniu formalizacji praktyk. Nie są wynikami badań empirycznych.
 
-### 15.1. Podstawy prawne
+### 13.3. Podstawy prawne
 
-- [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych – tekst jednolity](https://eli.gov.pl/eli/DU/2023/1440/ogl), w szczególności art. 5, 10 i 11.
+- [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych – tekst jednolity](https://eli.gov.pl/eli/DU/2023/1440/ogl), zwłaszcza art. 5, 10 i 11.
 - [Decyzja wykonawcza Komisji (UE) 2018/1523 ustanawiająca wzór oświadczenia w sprawie dostępności](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32018D1523), art. 3 – wiarygodność podstaw deklaracji.
 - [Decyzja wykonawcza Komisji (UE) 2018/1524 ustanawiająca metodykę monitorowania dostępności](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32018D1524), jako odniesienie metodyczne; bezpośrednio dotyczy państwowego monitorowania.
 - [Rozporządzenie (UE) 2024/1689 – akt w sprawie sztucznej inteligencji](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) wraz ze [zmianą rozporządzeniem (UE) 2026/1744](https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=OJ:L_202601744), odpowiednio do rodzaju i kontekstu wykorzystania systemu.
 - [Rozporządzenie (UE) 2016/679 – RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj), w zakresie przetwarzania danych osobowych.
 - [Rozporządzenie Rady Ministrów z dnia 21 maja 2024 r. w sprawie Krajowych Ram Interoperacyjności](https://eli.gov.pl/eli/DU/2024/773/ogl), w zakresie właściwym dla organizacji i stanu prawnego.
 
-### 15.2. Podstawy metodyczne i normatywne
+### 13.4. Podstawy metodyczne i normatywne
 
 - [ISO – zasady zarządzania jakością](https://www.iso.org/quality-management/principles); [ISO 9001:2026](https://www.iso.org/standard/9001); [ISO 31000:2018](https://www.iso.org/standard/31000).
 - [W3C Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/).
@@ -452,45 +428,33 @@ Scenariusze hipotetyczne obejmujące małą szkołę, bibliotekę, monitorowanie
 
 Weryfikację źródeł prowadzono według stanu dostępnego 27 grudnia 2026 r. W odniesieniu do płatnych norm ISO i ISO/IEC wykorzystano opublikowane opisy, zasady i dostępne materiały objaśniające. Nie przeprowadzano audytu zgodności z pełnymi tekstami norm.
 
----
+## 14. Konsekwencje dla zalecenia i materiałów wspierających
 
-## 16. Ślad rozstrzygnięć koncepcyjnych
+### 14.1. Treść zalecenia
 
-| ID | Rozstrzygnięcie | Miejsce rozwinięcia |
-|---|---|---|
-| K01 | Kontrolowane, nieobligatoryjne wykorzystanie AI | 3.2, 5, 6 |
-| K02 | Wiarygodność ocen i skuteczność napraw jako nadrzędne rezultaty | 2, 4 |
-| K03 | Zakres funkcjonalny niezależny od fazy cyklu życia | 5.2 |
-| K04 | Wiarygodność dowodu, nie samo pochodzenie wyniku | 8.1 |
-| K05 | Kontrola adekwatności zakresu, także pominięć | 8.2 |
-| K06 | Trzy mechanizmy kontroli | 7.1 |
-| K07 | Niezależność dowodów i dopuszczalność zweryfikowanej automatyzacji | 8.3, 9 |
-| K08 | Kompetencje i rzeczywisty nadzór stosownie do zadań | 10.1–10.2 |
-| K09 | Proporcjonalność do ryzyka, autonomii i skali | 7.3–7.4 |
-| K10 | Status wyników i ograniczanie wykorzystania niepotwierdzonych ustaleń | 8.5 |
-| K11 | Ochrona informacji, kontrola operacji i zmian | 9, 11.1 |
-| K12 | Zachowanie odpowiedzialności uczestników prac | 10.3 |
-| K13 | Dokumentowanie i informowanie stosownie do istotności | 11.2–11.3 |
-| K14 | Uwzględnianie prac wykonawców | 5.3, 12.1 |
-| K15 | Ocenianie użyteczności i doskonalenie praktyk | 6.1, 12.3 |
-| K16 | Dojrzałość niezależna od intensywności wykorzystania AI | 13.2 |
-| W01 | Rzeczywista użyteczność w całym procesie | 6.1, 12.3 |
-| W02 | Zapobieganie błędom i kontrola podczas prac | 7.2 |
-| W03 | Granice proporcjonalności kontroli | 7.3 |
-| W04 | Ponowna ocena po istotnej zmianie | 12.2 |
-| W05 | Zachowanie zdolności organizacji | 10.4 |
-| W06 | Kontrola podstaw metodycznych i zakresu oceniania | 8.2 |
-| W07 | Weryfikacja metod przed powtarzalnym stosowaniem | 8.3 |
-| W08 | Zachowanie właściwych metod rzeczywistych badań | 8.3, 9 |
-| W09 | Rozpoznawanie przydatności do określonych zastosowań | 6.2 |
-| W10 | Sprawdzalność rezultatu bez pełnej wiedzy o modelu | 8.6 |
-| W11 | Odtwarzalność podstaw ustaleń | 8.6, 11.2 |
-| W12 | Kontrola podstaw normatywnych | 8.2 |
-| W13 | Rozróżnienie dwóch porządków oceny ryzyka | 7.3, 15 |
-| W14 | Rozpoznawanie istotnych zastosowań pośrednich | 5.3, 12.1 |
-| W15 | Stosowalność praktyk | 13.2 |
-| W16 | Postępowanie z niewystarczająco potwierdzonymi wynikami | 8.5, 10.4 |
+Treść zalecenia:
 
----
+> Organizacja wykorzystująca sztuczną inteligencję w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej robi to w sposób celowy i kontrolowany, zachowując odpowiedzialność za rezultaty prac. Odpowiednio do ryzyka zapewnia nadzór kompetentnych osób, sprawdzanie wyników mających wpływ na dokonywane ustalenia i podejmowane działania oraz weryfikowanie rezultatów wykonanych działań.
 
-**Nota o opracowaniu.** Materiał przygotowano ze wsparciem sztucznej inteligencji w ramach prac nad zaleceniami Sieci Dostępności Cyfrowej, na podstawie m.in. projektu opracowanego przez Macieja Budzisza, Cezarego Tomczyka i Stefana Wajdę (współpraca: Bartłomiej Wilk; wersja 0.3 z 13 października 2026 r.), uzgodnień redakcyjnych i przeprowadzonych analiz weryfikacyjnych. Materiał pozostaje przedmiotem końcowej oceny i uzgodnienia merytorycznego.
+Cel opisano w sekcji 3. Rozwinięcie zalecenia obejmuje 13 proponowanych praktyk realizacji zalecenia. Katalog 14 praktyk organizacyjnych z sekcji 10 stanowi podstawę ich opracowania, lecz liczba i układ obu zestawów nie są tożsame. Rozróżniono podstawy badań, sprawdzanie wyników AI i weryfikowanie rezultatów napraw.
+
+### 14.2. Macierz dojrzałości
+
+[Macierz dojrzałości praktyk zalecenia 25](macierz-dojrzalosci-praktyk-odpowiedzialnego-wykorzystania-sztucznej-inteligencji.md) rozwija katalog AI-01–AI-14 w pięciu grupach oraz opisuje poziomy SDC, zasady ustalania stosowalności i przykładowe dowody. Ocena dojrzałości nie dotyczy wdrażania samej AI. Szczegółowe charakterystyki pozostają w odrębnym opracowaniu.
+
+### 14.3. Załączniki
+
+Zestaw materiałów wspomagających realizację zalecenia obejmuje:
+
+1. [Z1. Ustalanie warunków i ocena ryzyka wykorzystania AI](ustalanie-warunkow-i-ocena-ryzyka-wykorzystania-AI.md) – wskazówki i karta ustaleń pomagające rozpoznać przydatność zastosowania, rodzaj zadań, zakres samodzielności systemu, możliwe skutki błędów i odpowiednie mechanizmy kontroli. Zawiera klasyfikację typowych zastosowań AI.
+2. [Z2. Sprawdzanie wyników AI i podstaw ocen dostępności](sprawdzanie-wynikow-AI-i-podstaw-ocen-dostepnosci.md) – przykłady rozróżniania wyników, dowodów i ustaleń, wskazówki sprawdzania podstaw normatywnych, zakresu badań i metod przygotowanych z udziałem AI oraz postępowania z wynikami niewystarczająco potwierdzonymi, w tym przykładowe rozróżnienie wyników potwierdzonych, wymagających dodatkowego sprawdzenia, niepotwierdzonych i odrzuconych.
+3. [Z3. Weryfikowanie rezultatów napraw wykonywanych z wykorzystaniem AI](weryfikowanie-rezultatow-napraw-wykonywanych-z-wykorzystaniem-AI.md) – przykłady sposobów sprawdzania skuteczności napraw, kontroli skutków zmian i regresji, także przy powtarzalnych lub masowych operacjach.
+4. [Z4. Dokumentowanie i informowanie o wykorzystaniu AI](dokumentowanie-i-informowanie-o-wykorzystaniu-AI.md) – wskazówki i przykładowe zapisy służące zachowaniu podstaw ustaleń, informacji o kontroli rezultatów i informowaniu odbiorców, w tym przy zlecaniu i odbiorze prac.
+5. [Z5. Przykłady organizowania kontrolowanego wykorzystania AI](przyklady-organizowania-wykorzystania-AI.md) – przykłady realizowania praktyk w małych i dużych organizacjach, w pracach wykonywanych własnymi siłami i zlecanych podmiotom zewnętrznym.
+
+Załączniki nie ustanawiają dodatkowych obowiązkowych rejestrów i formalności.
+
+## Informacja o opracowaniu
+
+Podstawą opracowania był projekt Macieja Budzisza, Cezarego Tomczyka i Stefana Wajdy (współpraca: Bartłomiej Wilk). Opracowanie przygotowano ze wsparciem sztucznej inteligencji w ramach prac redakcyjnych prowadzonych przez Stefana Wajdę.
+

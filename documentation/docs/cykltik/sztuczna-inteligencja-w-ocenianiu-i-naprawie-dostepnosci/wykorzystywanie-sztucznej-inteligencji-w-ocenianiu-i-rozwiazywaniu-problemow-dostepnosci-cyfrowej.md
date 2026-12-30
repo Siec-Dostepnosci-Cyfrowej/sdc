@@ -4,8 +4,7 @@ title: Zalecenie 25. Odpowiedzialne wykorzystanie sztucznej inteligencji w oceni
 sidebar_label: Odpowiedzialne wykorzystanie AI
 sidebar_position: 0
 description: Zalecenie dotyczące celowego i kontrolowanego wykorzystania sztucznej inteligencji w sposób zapewniający wiarygodność ocen dostępności cyfrowej i skuteczność rozwiązywania problemów dostępności.
-keywords: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, AI, ocenianie dostępności, rozwiązywanie problemów, nadzór, weryfikacja wyników]
-tags: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów]
+tags: [sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów, nadzór, weryfikacja wyników]
 opracowanie: Maciej Budzisz, Cezary Tomczyk, Stefan Wajda
 współpraca: Bartłomiej Wilk
 data_zgloszenia: 22 maja 2026 r.
@@ -217,7 +216,6 @@ Ponownie rozpatruje przydatność systemu i warunki jego wykorzystania, jeżeli 
 
 Wykorzystuje doświadczenia do utrwalania skutecznych praktyk, korygowania sposobów działania, ograniczania zakresu wykorzystania AI lub rezygnowania z zastosowań, które nie przynoszą oczekiwanych korzyści albo nie dają się skutecznie kontrolować.
 
-
 ---
 
 ## 4. Uzasadnienie
@@ -304,7 +302,7 @@ Do materiałów potrzebnych w konkretnym zadaniu należą również dokumentacje
 
 ## 8. Załączniki
 
-Proponuje się następujący zestaw materiałów wspomagających realizację zalecenia:
+Realizację zalecenia wspomaga poniższy zestaw załączników:
 
 1. [Z1. Ustalanie warunków i ocena ryzyka wykorzystania AI](ustalanie-warunkow-i-ocena-ryzyka-wykorzystania-AI.md) – wskazówki i karta ustaleń pomagające rozpoznać przydatność zastosowania, rodzaj zadań, zakres samodzielności systemu, możliwe skutki błędów i odpowiednie mechanizmy kontroli. Zawiera klasyfikację typowych zastosowań AI.
 2. [Z2. Sprawdzanie wyników AI i podstaw ocen dostępności](sprawdzanie-wynikow-AI-i-podstaw-ocen-dostepnosci.md) – przykłady rozróżniania wyników, dowodów i ustaleń, wskazówki sprawdzania podstaw normatywnych, zakresu badań i metod przygotowanych z udziałem AI oraz postępowania z wynikami niewystarczająco potwierdzonymi, w tym przykładowe rozróżnienie wyników potwierdzonych, wymagających dodatkowego sprawdzenia, niepotwierdzonych i odrzuconych.
@@ -312,9 +310,7 @@ Proponuje się następujący zestaw materiałów wspomagających realizację zal
 4. [Z4. Dokumentowanie i informowanie o wykorzystaniu AI](dokumentowanie-i-informowanie-o-wykorzystaniu-AI.md) – wskazówki i przykładowe zapisy służące zachowaniu podstaw ustaleń, informacji o kontroli rezultatów i informowaniu odbiorców, w tym przy zlecaniu i odbiorze prac.
 5. [Z5. Przykłady organizowania kontrolowanego wykorzystania AI](przyklady-organizowania-wykorzystania-AI.md) – przykłady realizowania praktyk w małych i dużych organizacjach, w pracach wykonywanych własnymi siłami i zlecanych podmiotom zewnętrznym.
 
----
-
-## 9. Materiały uzupełniające
+### Materiały uzupełniające
 
 1. [Podstawy koncepcyjne zalecenia Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej](podstawy-koncepcyjne-zalecenia-odpowiedzialne-wykorzystanie-sztucznej-inteligencji.md)
 2. [Macierz dojrzałości praktyk odpowiedzialnego wykorzystania sztucznej inteligencji – zalecenie 25](macierz-dojrzalosci-praktyk-odpowiedzialnego-wykorzystania-sztucznej-inteligencji.md)
@@ -329,4 +325,4 @@ Proponuje się następujący zestaw materiałów wspomagających realizację zal
 - 13 października 2026 r., wersja 0.3 – doprecyzowanie rzeczywistego charakteru sprawdzenia wyników AI, niezależności sprawdzania, kwalifikowania wyników oraz wymagań kompetencyjnych.
 - 27 grudnia 2026 r., wersja 0.4 – korekta tytułu, celu i zalecenia zgodnie z uzgodnionym brzmieniem oraz przebudowa rekomendacji na podstawie zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych.
 
-**Nota redakcyjna.** W wersji 0.4 zachowano oznaczenia autorstwa i współpracy projektu 0.3. Projekt redakcji przygotowano ze wsparciem sztucznej inteligencji, na podstawie wersji 0.3, brzmienia zalecenia 25 z dokumentu końcowego Sieci i jego uzgodnionej korekty, uzgodnień K01–K16, propozycji W01–W16, skonsolidowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. Propozycje wynikające z weryfikacji oraz zestaw załączników pozostają do końcowego uzgodnienia; wersja nie oznacza zatwierdzenia jej przez autorów projektu pierwotnego.
+**Nota redakcyjna.** W wersji 0.4 zachowano oznaczenia autorstwa i współpracy projektu 0.3. Projekt redakcji przygotowano ze wsparciem sztucznej inteligencji, na podstawie wersji 0.3, brzmienia zalecenia 25 z dokumentu końcowego Sieci i jego uzgodnionej korekty, skonsolidowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. Propozycje wynikające z weryfikacji oraz zestaw załączników pozostają do końcowego uzgodnienia; wersja nie oznacza zatwierdzenia jej przez autorów projektu pierwotnego.
