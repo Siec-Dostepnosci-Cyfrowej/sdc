@@ -58,6 +58,9 @@ jobs:
         with:
           name: mermaid-diagrams
           path: ${{ env.MERMAID_OUTPUT_DIR }}
+          # Katalog .mermaid-cache jest ukryty (zaczyna się od kropki); bez tej opcji
+          # upload-artifact go pomija i pobranie artefaktu w jobie commit-diagrams się nie udaje.
+          include-hidden-files: true
  
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
