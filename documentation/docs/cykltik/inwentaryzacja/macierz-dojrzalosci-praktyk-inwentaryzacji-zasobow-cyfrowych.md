@@ -11,6 +11,12 @@ ostatnia_aktualizacja: 23 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O Macierzy dojrzałości praktyk
+Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 18: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+
+Macierz dojrzałości praktyk wspiera organizację w ocenie stopnia rozwoju praktyk zapewniania dostępności cyfrowej, rozpoznawaniu obszarów wymagających poprawy oraz planowaniu i ocenianiu skuteczności działań doskonalących.
+:::
+
 ## 1. Przeznaczenie i sposób oceny
 
 Macierz pomaga rozpoznać, jak organizacja prowadzi inwentaryzację na potrzeby dostępności cyfrowej, co osiąga i jakie usprawnienie przyniesie największą korzyść. Ocenę można rozpocząć od wybranego obszaru, np. witryn jednostek organizacyjnych.

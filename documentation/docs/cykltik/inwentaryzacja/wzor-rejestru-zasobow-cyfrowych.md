@@ -11,8 +11,12 @@ ostatnia_aktualizacja: 23 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+Załącznik Z2 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
 
 Wzór pomaga ustalić, jakie informacje o zasobach są potrzebne do zapewniania dostępności cyfrowej i gdzie je zapisywać. Można go wykorzystać do uzupełnienia istniejącej ewidencji lub sporządzenia wykazu zasobów istotnych dla dostępności cyfrowej.
+:::
+
 
 ## 1. Od czego zacząć
 

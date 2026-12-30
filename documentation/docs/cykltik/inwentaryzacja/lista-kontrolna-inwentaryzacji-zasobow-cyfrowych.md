@@ -11,6 +11,10 @@ ostatnia_aktualizacja: 23 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+Załącznik Z1 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+:::
+
 ## Jak korzystać z listy
 
 Wybierz część listy odpowiednią do wykonywanego zadania. Możesz zacząć od jednego rodzaju zasobów, np. witryn, albo od jednej jednostki organizacyjnej. Przy każdym pytaniu odnotuj wynik: potwierdzono, nie potwierdzono, do ustalenia lub nie dotyczy. Przy pytaniach wymagających wyjaśnienia zapisz, czego brakuje i kto może pomóc.
