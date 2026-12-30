@@ -2,9 +2,9 @@
 id: podstawy-koncepcyjne-inwentaryzacji-zasobow-cyfrowych
 title: Podstawy koncepcyjne zalecenia „Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów”
 description: Materiał określa podstawy koncepcyjne zalecenia 18 Ministra Cyfryzacji. Służy opracowaniu spójnej treści zalecenia, rekomendacji szczegółowych, macierzy dojrzałości praktyk oraz materiałów wspomagających ich realizowanie. Nie jest samodzielnym zaleceniem wdrożeniowym.
-sidebar_label: Podstawy koncepcyjne zalecenia 18
+sidebar_label: Podstawy koncepcyjne
 sidebar_position: 1
-tags: [dostępność cyfrowa, inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
+tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Stefan Wajda
 data_zgloszenia: 23 grudnia 2026 r.
 ostatnia_aktualizacja: 30 grudnia 2026 r.

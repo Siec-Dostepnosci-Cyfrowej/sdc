@@ -4,7 +4,7 @@ title: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów
 description: Zalecenie dotyczy rozpoznawania zasobów cyfrowych istotnych dla zapewniania dostępności cyfrowej oraz utrzymywania i wykorzystywania informacji potrzebnych do zarządzania ich dostępnością.
 sidebar_label: Opracowanie do zalecenia nr 18
 sidebar_position: 0
-tags: [dostępność cyfrowa, inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
+tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk, Tomasz Kałużyński, Cezary Tomczyk
 data_zgloszenia: 19 października 2025 r.
 ostatnia_aktualizacja: 23 grudnia 2026 r.

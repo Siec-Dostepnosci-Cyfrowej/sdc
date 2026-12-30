@@ -3,8 +3,8 @@ id: lista-kontrolna-inwentaryzacji-zasobow-cyfrowych
 title: Lista kontrolna inwentaryzacji zasobów cyfrowych
 description: Lista pomaga odnaleźć pominięte zasoby, sprawdzić przydatność i aktualność informacji oraz ustalić, czy działania związane z dostępnością objęły wszystkie właściwe zasoby.
 sidebar_label: Lista kontrolna inwentaryzacji
-sidebar_position: 3
-tags: [dostępność cyfrowa, inwentaryzacja, zasoby cyfrowe, lista kontrolna]
+sidebar_position: 4
+tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 20 września 2026 r.
 ostatnia_aktualizacja: 23 grudnia 2026 r.
@@ -12,7 +12,7 @@ wersja_robocza: true
 ---
 
 :::info O załączniku 
-Załącznik Z1 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+Załącznik Z2 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
 :::
 
 ## Jak korzystać z listy
