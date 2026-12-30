@@ -127,9 +127,10 @@ Organizacja wykorzystuje wyniki inwentaryzacji, gdy:
 
 - ustala, których zasobów dotyczą określone wymagania,
 - rozpoznaje zasoby wymagające oceny lub ponownego sprawdzenia,
+- ustala kolejność ocen i działań naprawczych z uwzględnieniem znaczenia zasobów, potrzeb użytkowników i skutków występujących barier,
 - planuje naprawy, usprawnienia oraz przeglądy i aktualizacje deklaracji dostępności,
 - podejmuje decyzje o utrzymaniu, rozwoju, zastąpieniu lub wycofaniu zasobów,
-- określa potrzeby związane z pozyskiwaniem nowych rozwiązań,
+- określa potrzeby związane z pozyskiwaniem nowych rozwiązań i planowaniem środków na zapewnianie dostępności,
 - rozpoznaje możliwości zapobiegania powstawaniu i powtarzaniu się barier.
 
 Przykładowo powtarzające się problemy z dostępnością dokumentów mogą uzasadniać sprawdzenie generatora, szablonów lub narzędzi wykorzystywanych do ich przygotowywania.
