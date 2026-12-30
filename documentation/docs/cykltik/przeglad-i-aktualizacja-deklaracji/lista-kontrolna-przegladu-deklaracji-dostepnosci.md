@@ -191,7 +191,7 @@ Nie stwierdza się, że wykonano nową pełną ocenę tylko dlatego, że dokonan
 
 Raport z samooceny może wykorzystywać wyniki zgromadzone w toku różnych ocen i ich syntezę, odpowiednio dokumentując metodę, zakres, wnioski i ograniczenia. Nie wynika z warunków obowiązek odrębnego badania tylko po to, aby przygotować raport. Nie jest równoznaczne z raportem wskazanie samej niewypełnionej listy pytań.
 
-Organizacja rozróżnia wymagane odnośniki dotyczące podstawy dokonania oceny od dobrowolnego publikowania dodatkowych materiałów. Nie wymaga się publikacji wszystkich surowych wyników, zapisów zgłoszeń i dokumentacji wewnętrznej. Zob. załącznik [Z4.Zasady dokumentowania podstaw deklaracji dostępności](zasady-dokumentowania-podstaw-deklaracji-dostepnosci.md) 
+Organizacja rozróżnia wymagane odnośniki dotyczące podstawy dokonania oceny od dobrowolnego publikowania dodatkowych materiałów. Nie wymaga się publikacji wszystkich surowych wyników, zapisów zgłoszeń i dokumentacji wewnętrznej. Zob. załącznik [Z4. Zasady dokumentowania podstaw deklaracji dostępności](./zasady-dokumentowania-podstaw-deklaracji-dostepnosci.md)
 
 | ID | Pytanie | Wynik | Podstawa / uwagi |
 | --- | --- | --- | --- |
