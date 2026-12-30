@@ -11,8 +11,12 @@ data_aktualizacji: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
 
-**Jak przenosić zasoby bez utraty dostępności cyfrowej**
+**Jak przenosić zasoby bez utraty dostępności cyfrowej**\
+Załącznik Z2 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+
+:::
 
 ## 1. Przeznaczenie
 

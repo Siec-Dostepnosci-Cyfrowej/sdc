@@ -11,6 +11,12 @@ data_aktualizacji: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+
+Załącznik Z1 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+
+:::
+
 ## 1. Przeznaczenie
 
 Materiał wspiera stosowanie [zalecenia 24](./archiwizacja-migracja-i-wycofywanie-zasobow-cyfrowych.md). Pomaga osobom odpowiedzialnym za zasoby, realizującym zmiany, sprawdzającym ich rezultaty i podejmującym decyzje uwzględniać dostępność cyfrową (DC) w istniejących pracach.

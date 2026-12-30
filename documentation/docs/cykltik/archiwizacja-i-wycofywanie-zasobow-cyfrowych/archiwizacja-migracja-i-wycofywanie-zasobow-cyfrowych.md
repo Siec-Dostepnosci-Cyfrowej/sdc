@@ -2,7 +2,7 @@
 id: archiwizacja-migracja-i-wycofywanie-zasobow-cyfrowych
 title: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
 description: Organizacja zachowuje dostępność cyfrową podczas migracji zasobów, zapewnia odpowiedni dalszy dostęp do informacji i funkcji podczas archiwizacji i wycofywania oraz sprawdza rezultaty zmian.
-sidebar_label: Zalecenie 24 i opracowanie
+sidebar_label: Opracowanie zalecenia 24
 sidebar_position: 0
 tags: [cykl życia rozwiązań cyfrowych, migracja, archiwizacja, wycofywanie zasobów, zasoby cyfrowe]
 opracowanie: Bartłomiej Wilk

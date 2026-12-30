@@ -11,7 +11,12 @@ data_aktualizacji: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Dokumentowanie ustaleń i rezultatów zmian zasobów**
+:::info O załączniku 
+
+**Dokumentowanie ustaleń i rezultatów zmian zasobów**\
+Załącznik Z3 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+
+:::
 
 
 ## 1. Przeznaczenie

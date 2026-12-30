@@ -11,8 +11,12 @@ data_aktualizacji: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
 
-**Jak zapewniać dostęp użytkownikom podczas archiwizacji i wycofywania zasobów**
+**Jak zapewniać dostęp użytkownikom podczas archiwizacji i wycofywania zasobów**\
+Załącznik Z3 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+
+:::
 
 
 ## 1. Przeznaczenie
