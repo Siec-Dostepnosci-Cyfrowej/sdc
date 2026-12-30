@@ -93,7 +93,7 @@ Jeżeli informacje są utrzymywane w różnych miejscach, organizacja umożliwia
 
 Organizacja utrzymuje informacje o wymaganiach dotyczących zasobu i podstawach ich zastosowania. Wymagania mogą być określone wspólnie dla grupy zasobów o podobnych właściwościach i przeznaczeniu.
 
-Jeżeli wymagania dotyczące zasobu nie są znane lub nie zostały określone, organizacja wykorzystuje do ich ustalenia opisy właściwości funkcjonalnych zawarte w rozdziale 4 normy EN 301 549, odpowiednio do przeznaczenia i sposobu użytkowania zasobu.
+Jeżeli wymagania dotyczące zasobu nie są znane lub nie zostały określone, organizacja ustala podstawy ich zastosowania. Do rozpoznawania potrzeb użytkowników może wykorzystać opisy właściwości funkcjonalnych z rozdziału 4 normy EN 301 549. Dobiera odpowiednie wymagania techniczne z uwzględnieniem przeznaczenia zasobu, przepisów, umów i przyjętych standardów.
 
 Informacje o znanym stanie dostępności umożliwiają ustalenie:
 
