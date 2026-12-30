@@ -17,7 +17,7 @@ Macierz pomaga rozpoznać, jak organizacja prowadzi inwentaryzację na potrzeby 
 
 1. Określ obszar oceny, rodzaje zasobów i jednostki, których dotyczą ustalenia.
 2. Dla każdej praktyki sprawdź na przykładach, jak organizacja zwykle działa i jaki uzyskuje rezultat.
-3. Wybierz poziom najlepiej opisujący powtarzalny sposób działania. Jeśli praktyki nie podjęto, odnotuj to poza skalą. Gdy brakuje informacji do oceny, oznacz „do ustalenia”.
+3. Wybierz najwyższy poziom, którego charakterystyczne rezultaty organizacja osiąga w sposób powtarzalny, z uwzględnieniem rezultatów wcześniejszych poziomów. Jeżeli praktyka spełnia tylko część warunków wyższego poziomu, odnotuj osiągnięte rezultaty i pozostałe luki. Jeśli praktyki nie podjęto, odnotuj to poza skalą. Gdy brakuje informacji do oceny, oznacz „do ustalenia”.
 4. Zapisz zasięg, dowód lub przykład, najważniejszą lukę i kolejne usprawnienie. Przy dużych różnicach między jednostkami lub rodzajami zasobów sporządź odrębne profile.
 
 ---
