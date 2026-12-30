@@ -95,9 +95,9 @@ jobs:
       contents: read
 
     steps:
+      # Brak lub błędna konfiguracja aplikacji ma być widoczna (czerwony krok).
       - name: Generate GitHub App token
         id: app-token
-        continue-on-error: true
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ vars.SDC_BOT_CLIENT_ID }}
@@ -105,13 +105,11 @@ jobs:
           permission-contents: write
 
       - name: Checkout repository
-        if: steps.app-token.outcome == 'success'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Download pre-rendered diagrams
-        if: steps.app-token.outcome == 'success'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: mermaid-diagrams
@@ -119,10 +117,14 @@ jobs:
 
       - name: Commit pre-rendered diagrams
         id: commit
-        if: steps.app-token.outcome == 'success'
-        # Niepowodzenie (np. reguła rulesetu) nie ma czerwonić workflow - patrz krok poniżej.
+        # Odrzucenie przez ruleset (np. brak bypassu aplikacji) ma dać ostrzeżenie,
+        # a nie czerwony build. Usuń to i krok poniżej, gdy bypass zostanie potwierdzony.
         continue-on-error: true
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           commit_message: "chore: pre-render Mermaid diagrams [skip ci]"
           file_pattern: ${{ env.MERMAID_OUTPUT_DIR }}/**
+
+      - name: Report skipped diagram commit
+        if: steps.commit.outcome == 'failure'
+        run: echo "::warning title=Diagramy nie zostały zacommitowane::Nie udało się wypchnąć commita na main (sprawdź bypass aplikacji w rulesecie). Deploy strony nie jest dotknięty."
