@@ -84,7 +84,7 @@ Jeżeli o rozwiązaniu decyduje inny podmiot, wpis może wskazywać „właścic
 
 ### 3.3. Wymagania dostępności
 
-Wpis wskazuje wymagania właściwe dla zasobu lub grupy zasobów oraz ich źródło, np. przepis, umowę, specyfikację lub standard organizacji. Gdy zakres wymagań ustalono indywidualnie, przydatne jest odwołanie do uzasadnienia tej decyzji.
+Wpis wskazuje wymagania właściwe dla zasobu lub grupy zasobów oraz ich źródło, np. przepis, umowę, specyfikację lub standard organizacji. Jeżeli występują uzasadnione wyłączenia lub ograniczenia zakresu wymagań, wpis umożliwia ustalenie ich podstawy. Gdy zakres wymagań ustalono indywidualnie, przydatne jest odwołanie do uzasadnienia tej decyzji.
 
 Jeżeli wymagania nie są znane lub nie zostały określone, organizacja oznacza potrzebę ich ustalenia. Przy wyprowadzaniu wymagań z potrzeb użytkowników korzysta z opisów właściwości funkcjonalnych w rozdziale 4 normy EN 301 549. Przykładowo dla edytora treści istotna jest możliwość przygotowania i opublikowania materiału bez korzystania ze wzroku.
 
