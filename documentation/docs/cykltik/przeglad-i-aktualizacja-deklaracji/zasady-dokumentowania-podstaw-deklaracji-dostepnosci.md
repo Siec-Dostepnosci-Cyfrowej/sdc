@@ -11,8 +11,10 @@ ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-
-**Zachowywanie podstaw informacji i historii deklaracji**
+:::info O załączniku 
+**Zachowywanie podstaw informacji i historii deklaracji**\
+Załącznik Z4 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+:::
 
 ## 1. Cel dokumentu
 

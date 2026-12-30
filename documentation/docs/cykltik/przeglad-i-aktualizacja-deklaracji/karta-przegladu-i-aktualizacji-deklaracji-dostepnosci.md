@@ -11,8 +11,10 @@ ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
 **Dokumentowanie wyniku przeglądu i aktualizacji**\
-Załącznik Z2 do Opracoania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+Załącznik Z2 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+:::
 
 
 ## Cel i sposób stosowania

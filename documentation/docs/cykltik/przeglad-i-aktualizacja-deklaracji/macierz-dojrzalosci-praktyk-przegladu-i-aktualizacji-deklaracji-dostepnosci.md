@@ -2,7 +2,7 @@
 id: macierz-dojrzalosci-praktyk-przegladu-i-aktualizacji-deklaracji-dostepnosci
 title: Macierz dojrzałości praktyk przeglądu i aktualizacji deklaracji dostępności cyfrowej
 description: Macierz pomaga organizacji ocenić, jak utrzymuje aktualne, wiarygodne i użyteczne deklaracje dostępności, oraz wyznaczyć kierunki doskonalenia tej praktyki.
-sidebar_laabel: Macierz dojrzałości praktyk
+sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
 tags: [cykl życia rozwiązań cyfrowych, deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, wiedza o stanie dostępności]
 opracowanie: Stefan Wajda
@@ -11,7 +11,12 @@ ostatnia_aktualizacja: 24 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Jak organizacja rozwija praktykę przeglądu i aktualizacji deklaracji dostępności cyfrowej**
+:::info O Macierzy dojrzałości praktyk
+**Jak organizacja rozwija praktykę przeglądu i aktualizacji deklaracji dostępności cyfrowej**\
+Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+
+Macierz dojrzałości praktyk wspiera organizację w ocenie stopnia rozwoju praktyk zapewniania dostępności cyfrowej, rozpoznawaniu obszarów wymagających poprawy oraz planowaniu i ocenianiu skuteczności działań doskonalących.
+:::
 
 ## 1. Przeznaczenie i zakres oceny
 

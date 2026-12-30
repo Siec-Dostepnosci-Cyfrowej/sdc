@@ -11,8 +11,10 @@ ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
 **Organizowanie zadań i warunków utrzymywania deklaracji**\
-Załącznik Z5 do Opracoania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+Załącznik Z5 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+:::
 
 ## 1. Cel dokumentu
 

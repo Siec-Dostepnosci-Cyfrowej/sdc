@@ -11,8 +11,11 @@ ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+**Sprawdzanie przeglądu, treści i rzeczywistej publikacji deklaracji**\
+Załącznik Z3 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+:::
 
-**Sprawdzanie przeglądu, treści i rzeczywistej publikacji deklaracji**
 
 ## 1. Cel i sposób stosowania
 

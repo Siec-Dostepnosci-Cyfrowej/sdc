@@ -12,8 +12,12 @@ ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+
 **Organizowanie procesu utrzymywania deklaracji dostępności**\
-Załącznik Z1 do Opracoania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+Załącznik Z1 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+
+:::
 
 ## 1. Cel i sposób stosowania
 
