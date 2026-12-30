@@ -25,7 +25,7 @@ Umożliwia:
 
 Nie jest macierzą dojrzałości wdrażania AI, poziomu automatyzacji organizacji, jakości poszczególnych modeli ani zgodności rozwiązań cyfrowych z wymaganiami dostępności. Nie służy także klasyfikowaniu systemów AI według kategorii prawnych ani ocenie zgodności organizacji z normami systemów zarządzania AI.
 
-Podstawą macierzy są skonsolidowane podstawy koncepcyjne zalecenia 25, uzgodnienia K01–K16, propozycje W01–W16 wynikające z weryfikacji i wyodrębniony w ich wyniku katalog praktyk AI-01–AI-14. Uzgodnienia W01–W16 oraz praktyki AI-13 i AI-14 włączono jako propozycje do końcowego uzgodnienia.
+Podstawą macierzy są opracowane podstawy koncepcyjne zalecenia 25, rozstrzygnięcia przyjęte na potrzeby opracowania projektu K01–K16, propozycje W01–W16 wynikające z weryfikacji oraz katalog praktyk AI-01–AI-14. Macierz wraz z przyjętymi założeniami pozostaje propozycją do uzgodnienia w ramach prac Sieci.
 
 ### 1.1. Uzgodniony cel i zalecenie 25
 
@@ -47,7 +47,7 @@ Warunkowa stosowalność nie oznacza dowolności w uznawaniu praktyk za nieistot
 
 ## 2. Poziomy i zasady oceny dojrzałości
 
-### 2.1. Poziomy SDC
+### 2.1. Proponowane poziomy dojrzałości praktyk
 
 | Poziom | Nazwa | Ogólna charakterystyka |
 |---|---|---|

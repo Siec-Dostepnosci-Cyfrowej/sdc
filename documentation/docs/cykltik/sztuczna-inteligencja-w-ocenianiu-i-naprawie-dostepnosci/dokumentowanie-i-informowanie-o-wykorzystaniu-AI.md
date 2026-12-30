@@ -47,7 +47,7 @@ Zakres dokumentacji prac dotyczących dostępności nie uchyla zasad dokumentowa
 | Informacja | Kiedy i w jakim celu jest przydatna | Przykład zapisu |
 | --- | --- | --- |
 | Cel i zakres zastosowania AI | Ustalenie, jakie etapy pracy i rezultaty zależały od AI | „AI wykorzystano do przygotowania wstępnych klasyfikacji wyników analizy formularzy”. |
-| System, funkcja, wersja lub konfiguracja | Jeżeli cechy te wpływają na zakres, poprawność lub możliwość sprawdzenia rezultatów | Identyfikator użytej funkcji narzędzia, wersja skryptu, konfiguracja istotnej reguły. |
+| System, funkcja, wersja, konfiguracja i udostępnione narzędzia | Jeżeli cechy te wpływają na zakres, poprawność lub możliwość sprawdzenia rezultatów | Nazwa usługi i modelu, dostępna wersja, istotne elementy konfiguracji, narzędzia i źródła danych dostępne dla agenta. |
 | Zakres samodzielności i kontroli operacji | Jeżeli AI wykonywała operacje na zasobach albo mogła wpływać na zakres prac | „Zmiany przygotowano w kopii; publikacji dokonał redaktor po sprawdzeniu”. |
 | Wynik i wpływ na dalsze prace | Rozpoznanie, które treści, ustalenia lub zmiany powstały z udziałem AI | Odwołanie do propozycji klasyfikacji oraz końcowych ustaleń; identyfikator zmiany kodu. |
 | Podstawy sprawdzenia wyników | Potwierdzenie, dlaczego istotne wyniki można wykorzystać | Identyfikatory dowodów badań, użyte metody, ustalenia sprawdzającego, odnotowane korekty. |
@@ -104,7 +104,7 @@ Zamawiający rozpatruje oczekiwania wobec wykonawcy odpowiednio do celu, skali, 
 
 | Obszar do ustalenia | Przykładowe oczekiwanie wobec wykonawcy |
 | --- | --- |
-| Dane i zasoby | Przetwarzanie powierzonych informacji oraz dostęp do zasobów wyłącznie w ustalonych warunkach i zakresie; uzgodnienie operacji mogących powodować istotne zmiany. |
+| Dane i zasoby | Przetwarzanie powierzonych informacji oraz dostęp do zasobów wyłącznie w ustalonych warunkach i zakresie; określenie dopuszczalnych zasad korzystania z zewnętrznych usług AI, dalszego powierzania i przekazywania danych, ich przechowywania oraz wykorzystywania do trenowania modeli; uzgodnienie operacji mogących powodować istotne zmiany. |
 | Informowanie | Wskazanie istotnych zastosowań AI mających wpływ na podstawy ocen, ustalenia i wykonane działania. |
 | Badanie i ocena | Przedstawienie zakresu rzeczywiście wykonanych badań, metod, dowodów dla istotnych ustaleń oraz rozpoznanych ograniczeń. |
 | Naprawy | Udostępnienie informacji o zmianach, wiarygodnych wynikach weryfikacji skuteczności i kontroli skutków zmian. |

@@ -149,7 +149,7 @@ Kartę można zastosować w całości lub wykorzystać jej pytania w ustaleniach
 | Przydatność, warunki działania i znane ograniczenia | … |
 | Dopuszczalne dane, zasoby i uprawnienia | … |
 | Możliwe błędy, pominięcia i konsekwencje | … |
-| Kontrola warunków i przebiegu, możliwość zatrzymania lub wycofania zmian | … |
+| Kontrola warunków i przebiegu, działania wymagające uprzedniej akceptacji, możliwość zatrzymania lub wycofania zmian | … |
 | Sprawdzanie istotnych wyników AI | … |
 | Weryfikowanie rezultatów działań, jeżeli występują naprawy | … |
 | Osoba odpowiedzialna, dostępne kompetencje i wsparcie | … |

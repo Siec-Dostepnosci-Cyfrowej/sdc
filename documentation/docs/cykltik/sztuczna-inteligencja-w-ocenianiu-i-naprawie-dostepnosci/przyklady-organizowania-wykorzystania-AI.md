@@ -61,7 +61,7 @@ Biblioteka dopuszcza korzystanie z określonej funkcji AI do przygotowywania rob
 - Pracownik ustala, jakie znaczenie ma dany plakat na stronie, i udostępnia AI materiały w dopuszczonym zakresie. AI przygotowuje propozycję odpowiednika tekstowego.
 - Pracownik porównuje wynik z oryginalnym plakatem i informacją od organizatora. Sprawdza datę, miejsce, warunki udziału, dane kontaktowe i istotną treść.
 - Dobiera odpowiednią formę udostępnienia informacji. Gdy plakat przekazuje wiele informacji, może umieścić je w zwykłym tekście strony zamiast przenosić wszystko do jednego atrybutu alternatywnego.
-- Po wykonaniu zmiany sprawdza opublikowaną stronę, obecność istotnych informacji i sposób ich udostępnienia.
+- Przed udostępnieniem sprawdza poprawność i kompletność przygotowanych treści oraz sposób zapewnienia odpowiednika tekstowego. Po publikacji sprawdza, czy informacje są rzeczywiście dostępne dla użytkowników strony.
 
 ### Rozstrzyganie i zachowanie rezultatów
 

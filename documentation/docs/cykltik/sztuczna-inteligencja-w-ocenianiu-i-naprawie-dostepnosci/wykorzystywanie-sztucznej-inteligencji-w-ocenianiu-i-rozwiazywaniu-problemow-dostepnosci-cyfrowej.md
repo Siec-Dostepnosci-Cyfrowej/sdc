@@ -6,7 +6,7 @@ sidebar_position: 0
 description: Zalecenie dotyczące celowego i kontrolowanego wykorzystania sztucznej inteligencji w sposób zapewniający wiarygodność ocen dostępności cyfrowej i skuteczność rozwiązywania problemów dostępności.
 tags: [sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów, nadzór, weryfikacja wyników]
 opracowanie: Maciej Budzisz, Cezary Tomczyk, Stefan Wajda
-współpraca: Bartłomiej Wilk
+wspolpraca: Bartłomiej Wilk
 data_zgloszenia: 22 maja 2026 r.
 ostatnia_aktualizacja: 27 grudnia 2026 r.
 wersja_robocza: true
@@ -36,7 +36,8 @@ AI może wspierać:
 - przetwarzanie i interpretowanie wyników badań oraz przygotowywanie podstaw ocen;
 - rozpoznawanie i przygotowywanie sposobów rozwiązania problemów;
 - wykonywanie napraw, w tym modyfikowanie treści, dokumentów, kodu i innych elementów rozwiązania;
-- przygotowywanie i wykonywanie testów oraz sprawdzanie skuteczności napraw.
+- przygotowywanie i wykonywanie testów oraz sprawdzanie skuteczności napraw;
+- ciągłe lub cykliczne monitorowanie dostępności, wykrywanie zmian i potencjalnych regresji oraz wskazywanie obszarów wymagających ponownego sprawdzenia.
 
 Organizacja rozpatruje celowość wykorzystania AI z perspektywy rezultatów całego zadania, uwzględniając jakość rezultatów, możliwości wykonywania prac oraz nakłady na ich realizowanie, sprawdzanie i korygowanie.
 
@@ -72,7 +73,9 @@ Kontrola obejmuje odpowiednio:
 
 W przypadku czynności pomocniczych, o niewielkim wpływie na rezultat prac, kontrola może być częścią zwykłej pracy osoby wykonującej zadanie. Przy zastosowaniach o większych potencjalnych skutkach, w tym pracach masowych i samodzielnych operacjach systemów AI, organizacja stosuje środki umożliwiające również zapobieganie błędom, ograniczanie ich powielania i reagowanie podczas wykonywania prac.
 
-Proporcjonalność kontroli do ryzyka dotyczy doboru środków i sposobu jej organizowania. Wymagania wobec dostępności rozwiązania oraz warunki uznawania ustaleń i rezultatów za prawidłowe pozostają niezmienione. Rozpoznawanie ryzyka wykonywanych prac nie zastępuje klasyfikacji systemu AI ani ocen ryzyka wymaganych przez obowiązujące przepisy.
+Proporcjonalność kontroli do ryzyka dotyczy doboru środków i sposobu jej organizowania. Wymagania wobec dostępności rozwiązania oraz warunki uznawania ustaleń i rezultatów za prawidłowe pozostają niezmienione.
+
+Rozpoznawanie ryzyka wykonywanych prac nie zastępuje klasyfikacji systemu AI, oceny skutków dla ochrony danych ani oceny wpływu na prawa podstawowe, jeżeli ich przeprowadzenie jest wymagane przez obowiązujące przepisy.
 
 ---
 
@@ -110,7 +113,7 @@ Organizacja wykorzystuje AI zgodnie z obowiązującymi zasadami ochrony informac
 
 Udostępnia systemowi dane i zasoby oraz nadaje uprawnienia w zakresie potrzebnym do wykonania zadania, dopuszczalnym i odpowiednio zabezpieczonym.
 
-Jeżeli system samodzielnie wykonuje operacje, organizacja ustala granice jego działania oraz zapewnia, stosownie do ryzyka, możliwość rozpoznania wykonanych operacji i zmian, sprawdzenia ich skutków, zatrzymania działania systemu oraz skorygowania lub wycofania nieprawidłowych zmian.
+Jeżeli system samodzielnie wykonuje operacje, organizacja ustala granice jego działania oraz określa czynności wymagające uprzedniej akceptacji kompetentnej osoby. Zapewnia, stosownie do ryzyka, możliwość rozpoznania wykonanych operacji i zmian, sprawdzenia ich skutków, zatrzymania działania systemu oraz skorygowania lub wycofania nieprawidłowych zmian.
 
 ---
 
@@ -147,7 +150,9 @@ Sprawdzenie obejmuje odpowiednio:
 
 Organizacja rozróżnia wynik AI od dowodu i ustalenia dokonanego na podstawie dowodów. O wiarygodności dowodu uzyskanego z udziałem AI rozstrzyga prawidłowość jego podstaw, adekwatność metody i możliwość sprawdzenia ustalenia, a nie sam fakt uczestnictwa AI. Możliwe jest wykorzystywanie prawidłowo zweryfikowanych metod automatycznych, także przygotowanych lub wykonywanych z udziałem AI. Organizacja może ustalić prawidłowość wyniku bez pełnej wiedzy o wewnętrznych mechanizmach działania systemu AI, jeżeli dysponuje do tego odpowiednimi dowodami.
 
-Samo potwierdzenie wygenerowanej odpowiedzi przez osobę albo ponowne wygenerowanie podobnej odpowiedzi przez AI nie stanowi rzeczywistego, niezależnego sprawdzenia.
+Samo potwierdzenie wygenerowanej odpowiedzi przez osobę albo ponowne wygenerowanie podobnej odpowiedzi przez ten sam lub inny system AI nie stanowi rzeczywistego, niezależnego sprawdzenia.
+
+Jeżeli AI uczestniczy zarówno w przygotowaniu rozwiązania, jak i opracowaniu lub wykonywaniu jego testów, kompetentna osoba zapewnia niezależne sprawdzenie założeń, metod i podstaw formułowanych ustaleń. Pozytywny wynik testu nie zastępuje wymaganej oceny eksperckiej ani badań manualnych.
 
 Jeżeli brakuje podstaw do wiarygodnego potwierdzenia istotnego wyniku, organizacja ogranicza jego wykorzystanie, zapewnia dodatkowe sprawdzenie, stosuje inną metodę, korzysta ze wsparcia lub pozostawia zagadnienie jako nierozstrzygnięte. Wyniki niewystarczająco potwierdzone nie stanowią podstawy ostatecznego rozstrzygnięcia o zgodności ani skuteczności naprawy.
 
@@ -242,8 +247,10 @@ Wymienione przepisy ustanawiają obowiązki dotyczące dostępności cyfrowej, w
 
 - [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych](https://eli.gov.pl/eli/DU/2023/1440/ogl) – obowiązek zapewnienia dostępności cyfrowej (art. 5), sporządzania deklaracji dostępności oraz jej przeglądu i aktualizacji (art. 10 i 11).
 - [Decyzja wykonawcza Komisji (UE) 2018/1523 ustanawiająca wzór oświadczenia w sprawie dostępności](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32018D1523) – w zakresie podstaw rzetelnej informacji o zgodności, w tym oparcia deklaracji na rzeczywistej ocenie zgodności lub równoważnych podstawach przewidzianych w art. 3.
-- [Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1689 – akt w sprawie sztucznej inteligencji](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), z uwzględnieniem [zmian wprowadzonych rozporządzeniem (UE) 2026/1744 z dnia 8 lipca 2026 r.](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) – art. 4 dotyczący wspierania rozwoju kompetencji w zakresie AI oraz pozostałe przepisy w zakresie wynikającym z rodzaju systemu AI, sposobu jego wykorzystania, roli organizacji i terminów stosowania.
-- [Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 – RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj) – jeżeli wykorzystanie AI wiąże się z przetwarzaniem danych osobowych.
+- [Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1689 – akt w sprawie sztucznej inteligencji](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), z uwzględnieniem [rozporządzenia (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) – w szczególności w zakresie kompetencji w zakresie AI, zakazanych praktyk, klasyfikacji systemów, obowiązków dostawców i podmiotów stosujących oraz przejrzystości, odpowiednio do rodzaju zastosowania i terminów stosowania przepisów.
+- [Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji](https://eli.gov.pl/eli/DU/2026/1003/ogl) (Dz.U. z 2026 r. poz. 1003) – w zakresie krajowego nadzoru nad stosowaniem przepisów dotyczących AI, postępowań w sprawie naruszeń oraz odpowiedzialności administracyjnej.
+- [Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 – RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL) – w szczególności w zakresie zasad i podstaw przetwarzania danych osobowych, przetwarzania szczególnych kategorii danych, obowiązków informacyjnych, powierzania przetwarzania, bezpieczeństwa danych, oceny skutków dla ochrony danych oraz przekazywania danych do państw trzecich.
+- [Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych](https://eli.gov.pl/eli/DU/2018/1000/ogl) – w zakresie mających zastosowanie krajowych przepisów dotyczących ochrony danych osobowych.
 - [Rozporządzenie Rady Ministrów z dnia 21 maja 2024 r. w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych](https://eli.gov.pl/eli/DU/2024/773/ogl) – w zakresie wymagań bezpieczeństwa informacji i systemów teleinformatycznych mających zastosowanie do organizacji.
 
 Rekomendacje przedstawiają proponowany standard organizowania i wykonywania prac związanych z dostępnością cyfrową. Nie wszystkie wynikają bezpośrednio z przepisów prawa dotyczących AI. Wykorzystanie AI w ocenianiu albo naprawianiu dostępności nie przesądza o zakwalifikowaniu systemu do kategorii wysokiego ryzyka w rozumieniu aktu w sprawie AI.
@@ -297,6 +304,7 @@ Do materiałów potrzebnych w konkretnym zadaniu należą również dokumentacje
 - **Stosowanie i rozwijanie Biblioteki testów dostępności cyfrowej** – określa zasady opracowywania, sprawdzania i wykorzystywania scenariuszy testów. Zalecenie 25 dotyczy kontroli metod i testów przygotowywanych lub wykonywanych z udziałem AI.
 - **Ciągłość zapewniania dostępności cyfrowej** – dotyczy zachowywania wiedzy, kompetencji i zdolności organizacji do dalszego wykonywania zadań, również przy zmianie wykorzystywanych narzędzi lub warunków ich stosowania.
 - **Zalecenia dotyczące wiedzy i umiejętności, zaopatrzenia oraz odbioru rozwiązań cyfrowych** – stanowią podstawę zapewniania odpowiedniego przygotowania osób, określania oczekiwań wobec wykonawców i wiarygodnej akceptacji rezultatów zleconych prac, także z wykorzystaniem AI.
+- **[Zapewnianie dostępności cyfrowej w komunikacji wykorzystującej AI](../../komunikacja/ai-w-komunikacji/dostepnosc-komunikacji-wykorzystujacej-ai)** – dotyczy dostępności treści i interfejsów komunikacyjnych wykorzystujących AI. Zalecenie 25 uzupełnia je w zakresie oceniania dostępności oraz wykonywania i weryfikowania działań naprawczych z wykorzystaniem AI.
 
 ---
 

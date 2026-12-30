@@ -409,7 +409,8 @@ Scenariusze hipotetyczne obejmujące małą szkołę, bibliotekę, monitorowanie
 - [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych – tekst jednolity](https://eli.gov.pl/eli/DU/2023/1440/ogl), zwłaszcza art. 5, 10 i 11.
 - [Decyzja wykonawcza Komisji (UE) 2018/1523 ustanawiająca wzór oświadczenia w sprawie dostępności](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32018D1523), art. 3 – wiarygodność podstaw deklaracji.
 - [Decyzja wykonawcza Komisji (UE) 2018/1524 ustanawiająca metodykę monitorowania dostępności](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32018D1524), jako odniesienie metodyczne; bezpośrednio dotyczy państwowego monitorowania.
-- [Rozporządzenie (UE) 2024/1689 – akt w sprawie sztucznej inteligencji](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) wraz ze [zmianą rozporządzeniem (UE) 2026/1744](https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=OJ:L_202601744), odpowiednio do rodzaju i kontekstu wykorzystania systemu.
+- [Rozporządzenie (UE) 2024/1689 – akt w sprawie sztucznej inteligencji](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) wraz ze [zmianą rozporządzeniem (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), odpowiednio do rodzaju i kontekstu wykorzystania systemu oraz terminów stosowania przepisów.
+- [Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji](https://eli.gov.pl/eli/DU/2026/1003/ogl).
 - [Rozporządzenie (UE) 2016/679 – RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj), w zakresie przetwarzania danych osobowych.
 - [Rozporządzenie Rady Ministrów z dnia 21 maja 2024 r. w sprawie Krajowych Ram Interoperacyjności](https://eli.gov.pl/eli/DU/2024/773/ogl), w zakresie właściwym dla organizacji i stanu prawnego.
 

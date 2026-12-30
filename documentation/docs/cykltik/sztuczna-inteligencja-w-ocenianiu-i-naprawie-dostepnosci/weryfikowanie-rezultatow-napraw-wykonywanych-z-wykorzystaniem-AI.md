@@ -75,7 +75,7 @@ Organizacja może wykorzystać:
 - odpowiednią inspekcję lub test funkcjonalny przygotowany przez osobę;
 - połączenie automatycznych sprawdzeń i badań manualnych, zgodnie z przedmiotem weryfikacji.
 
-Źródłem dowodu może być wynik zweryfikowanej metody automatycznej. Niezależność podstaw nie oznacza obowiązku ręcznego powtórzenia każdego sprawdzenia ani zawsze rozdzielenia wykonania naprawy i sprawdzenia między dwie osoby. Wymaga natomiast rzeczywistej możliwości zakwestionowania wyniku i wykrycia błędnego założenia.
+Źródłem dowodu może być wynik zweryfikowanej metody automatycznej. Niezależność podstaw nie oznacza obowiązku ręcznego powtórzenia każdego sprawdzenia ani zawsze rozdzielenia wykonania naprawy i sprawdzenia między dwie osoby. Kompetentna osoba zapewnia jednak niezależną ocenę adekwatności metody i dowodów, a także wykonanie odpowiednich badań manualnych lub funkcjonalnych, jeżeli wymaga tego sprawdzana właściwość.
 
 ---
 
