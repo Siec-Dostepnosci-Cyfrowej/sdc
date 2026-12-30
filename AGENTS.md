@@ -58,7 +58,7 @@ npm run build          # build produkcyjny -> documentation/build (wymaga Puppet
 npm run serve          # podgląd zbudowanego serwisu
 npm run lint:md        # markdownlint dla docs/**/*.md (.markdownlint.json)
 npm run typecheck      # tsc (noEmit; tsconfig służy głównie edytorowi)
-npm run optimize-images  # svgo + imagemin dla obrazów
+npm run optimize-images  # ręcznie i sporadycznie: svgo (SVG) + sharp (PNG/JPG), nie działa w CI
 ```
 
 ## Verification
@@ -148,7 +148,8 @@ Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentat
 - **Linki wewnętrzne:** względne, bez rozszerzenia, np. `[Formowanie zaleceń](formowanie-zalecen)`.
   Przenoszenie/usuwanie pliku wymaga przeszukania całego `documentation/` (build linków nie wybacza).
 - **Obrazy:** obok dokumentu w podkatalogu `img/` lub w `static/img/`, zawsze z tekstem alternatywnym
-  (`![opis](ścieżka)`), pliki zoptymalizowane przez `npm run optimize-images`.
+  (`![opis](ścieżka)`), zalecane jest zoptymalizowanie plików przez `npm run optimize-images` (ręczne uruchomienie
+  lokalne; CI tego nie wymusza ani nie uruchamia). Nie rusza ono `static/img/diagrams/`.
 - **Diagramy Mermaid:** zostaw blok ```` ```mermaid ```` w Markdownie; plugin
   `@barrierenlos/docusaurus-prerender-mermaid` renderuje go do SVG w buildzie, a gotowe
   diagramy bierze z cache w `documentation/.mermaid-cache`.
