@@ -1,5 +1,5 @@
 ---
-id: uwzglednianie-dostępności-cyfrowej-w-inwentaryzacji-zasobów
+id: uwzglednianie-dostepnosci-cyfrowej-w-inwentaryzacji-zasobow
 title: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów
 description: Zalecenie dotyczy rozpoznawania zasobów cyfrowych istotnych dla zapewniania dostępności cyfrowej oraz utrzymywania i wykorzystywania informacji potrzebnych do zarządzania ich dostępnością.
 sidebar_label: Opracowanie do zalecenia nr 18
