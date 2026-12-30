@@ -60,9 +60,9 @@ Może rozpocząć od prostego wykazu zasobów o największym znaczeniu dla reali
 
 ### 3.4. Przypisywanie własności i odpowiedzialności za dostępność cyfrową
 
-Organizacja ustala, kto jest właścicielem każdego zinwentaryzowanego zasobu i kto odpowiada za zapewnianie jego dostępności cyfrowej.
+Organizacja ustala, kto odpowiada za zasób, podejmuje dotyczące go decyzje oraz odpowiada za zapewnianie jego dostępności cyfrowej.
 
-Właścicielem zasobu jest osoba lub komórka organizacyjna pełniąca funkcję właściciela organizacyjnego zasobu, uprawniona do podejmowania dotyczących go decyzji.
+W przypadku rozwiązania cyfrowego organizacja wykorzystuje ustalenia dotyczące jego właściciela, a w przypadku treści cyfrowych również właściciela merytorycznego.
 
 Własność zasobu i odpowiedzialność za zapewnianie jego dostępności cyfrowej mogą być przypisane tej samej osobie lub komórce. Jeżeli odpowiedzialność jest podzielona, organizacja określa jej zakres odpowiednio do zadań i uprawnień każdej z uczestniczących osób, komórek lub podmiotów.
 
