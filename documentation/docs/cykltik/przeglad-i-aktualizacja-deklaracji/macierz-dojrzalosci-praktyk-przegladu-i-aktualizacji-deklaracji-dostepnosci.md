@@ -429,7 +429,7 @@ Poniższa tabela dokumentuje zgodność zakresu macierzy z podstawami koncepcyjn
 | Pozostałe źródła danych, decyzje i obowiązujące podstawy | 7.1–7.2, 8.3, 11 | M08, M14 |
 | Pierwsze sporządzenie i publikacja jako stan wyjściowy | 2.3, 5.4–5.5, 9.4 | M09, M15–M16 |
 | Pełny coroczny przegląd i aktualizacja; kwalifikacja i zakres przeglądów | 5.2–5.5 | M10–M11 |
-| Niezwłoczny przegląd i aktualizacja po każdej zmianie mogącej wpływać na dostępność (W01), także przy potwierdzeniu dotychczasowych informacji | 4, 5.2–5.5, 10.1, 13 | M03, M11–M12, M15–M17 |
+| Niezwłoczny przegląd i aktualizacja po każdej zmianie mogącej wpływać na dostępność, także przy potwierdzeniu dotychczasowych informacji | 4, 5.2–5.5, 10.1 | M03, M11–M12, M15–M17 |
 | Reakcja na inne istotne zdarzenia | 5.2–5.5, 7, 9.3 | M03, M11, M13 |
 | Użyteczność, kompletność, dostępność cyfrowa i osiągalność, kontrola publikacji | 3.1–3.2, 5.5, 7 | M08, M14–M15 |
 | Dokumentowanie podstaw, rozstrzygnięć, wyniku i historii; informacje publiczne i wewnętrzne | 8 | M16 |
