@@ -71,6 +71,9 @@ plugins: [
             contentPaths: ['docs'],
             outputDir: 'img/diagrams',
             outputFormat: 'svg',
+            // Gotowe diagramy zapisujemy w repozytorium (poza static/, żeby nie trafiły na stronę)
+            // i używamy ich ponownie zamiast rysować od nowa.
+            cacheDir: '.mermaid-cache',
             mmdcArgs: [
                 '-b',
                 'transparent',
