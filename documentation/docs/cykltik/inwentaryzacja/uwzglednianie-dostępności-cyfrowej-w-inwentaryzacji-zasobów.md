@@ -189,12 +189,14 @@ Inwentaryzacja jest proponowanym sposobem organizacji pracy wspierającym wykona
 
 ## 7. Powiązania z innymi dokumentami Sieci
 
-- **Zapewnianie dostępności rozwiązań cyfrowych w całym cyklu życia**. Wpis dotyczący zasobu pozwala odtworzyć podział odpowiedzialności, odnaleźć wymagania i uzyskać dokumentację po zmianie zespołu lub wykonawcy.
-- **Projektowanie i tworzenie dostępnych rozwiązań cyfrowych**. Wykaz narzędzi i komponentów pomaga rozpoznać wspólne źródła barier w tworzonych rozwiązaniach.
-- **Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych**. Inwentaryzacja pomaga ustalić zakres ocen. Dokumentacja ocen dostarcza aktualnej wiedzy o dostępności zasobów.
-- **Rozwiązywanie problemów dostępności cyfrowej**. Wykaz pomaga wskazać zasoby, których dotyczy problem, oraz osoby mogące zainicjować jego rozwiązanie.
-- **Przegląd i aktualizacja deklaracji dostępności cyfrowej**. Zestawienie witryn i aplikacji mobilnych pozwala ustalić zasięg przeglądu.
-- **Archiwizacja, migracja i wycofywanie zasobów cyfrowych**. Informacje o zasobach wspierają decyzje dotyczące dalszego udostępniania. Wyniki tych decyzji wpływają na aktualizację wpisów.
+- **Zapewnianie dostępności cyfrowej rozwiązania cyfrowego w cyklu życia** (zalecenie 20). Inwentaryzacja wspiera zachowanie ciągłości informacji o zasobach podczas zmian.
+- **Projektowanie i tworzenie dostępnych rozwiązań cyfrowych** (zalecenie 19). Wykaz narzędzi i komponentów pomaga rozpoznać wspólne źródła barier.
+- **Obserwowanie i ocenianie stanu dostępności cyfrowej i zgodności rozwiązań cyfrowych** (zalecenie 21). Inwentaryzacja pomaga ustalić zakres ocen i odnaleźć ich wyniki.
+- **Rozwiązywanie problemów dostępności cyfrowej** (zalecenie 23). Wykaz pomaga rozpoznać zasoby wymagające działania i osoby odpowiedzialne.
+- **Przegląd i aktualizacja deklaracji dostępności** (zalecenie 22). Zestawienie witryn i aplikacji mobilnych pomaga ustalić zakres przeglądu.
+- **Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów** (zalecenie 24). Informacje o zasobach wspierają decyzje dotyczące dalszego udostępniania.
+- **Wsparcie i koordynacja zapewniania dostępności cyfrowej w organizacji działającej z udziałem wielu jednostek lub podmiotów** (zalecenie 8). Inwentaryzacja umożliwia zestawianie informacji o zasobach i odpowiedzialności w poszczególnych jednostkach.
+- **Dostępność cyfrowa w polityce zakupowej** (zalecenie 37). Informacje o zasobach i ich dostępności wspierają planowanie zakupów i określanie potrzeb.
 
 ---
 
