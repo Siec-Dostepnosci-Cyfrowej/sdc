@@ -132,7 +132,6 @@ Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentat
   description: Zwięzłe opis treści i celu
   sidebar_label: Etykieta w sidebarze
   sidebar_position: 3
-  keywords: [słowo kluczowe 1, słowo kluczowe 2]
   opracowanie: Imię i Nazwisko
   wspolpraca: Imię i Nazwisko        # opcjonalnie
   data_zgloszenia: 19 września 2025 r.
@@ -221,7 +220,7 @@ oraz w konfiguracji. Formatowanie dopasowuj do edytowanego pliku (w repo nie ma 
 
 ## Do not
 
-- Nie edytuj `documentation/build/`, `.docusaurus/`, `node_modules/`, `static/img/diagrams/`, `.mermaid-cache/`.
+- Nie edytuj `documentation/build/`, `.docusaurus/`, `node_modules/`, `static/img/diagrams/`, `documentation/.mermaid-cache/`.
 - Nie dodawaj śmieci do `docs/` (`.docx`, `.zip`, `.csv`, pliki tymczasowe, kopie `OLD-…`,
   `…-new.md`) — treść publikowana powinna być jednym plikiem Markdown.
 - Nie zmieniaj `package.json`/lockfile bez potrzeby; aktualizacje zależności robi Dependabot.
