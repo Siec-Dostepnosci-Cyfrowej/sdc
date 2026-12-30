@@ -39,7 +39,6 @@ W razie wątpliwości rozważ, do jakiej decyzji lub czynności przyda się odr�
 | Organizacja prowadzi profil w serwisie społecznościowym | Ujmij profil. Redakcja może np. dodać napisy do filmu, a problem z obsługą odtwarzacza zgłosić operatorowi. Sprawdź, kto podejmuje każde z tych działań. |
 | Pracownicy obsługują sprawy w systemie centralnym | Uwzględnij system istotny dla realizacji zadań, nawet jeśli o jego funkcjach decyduje inny podmiot. Samo okazjonalne odwiedzanie zewnętrznej witryny zwykle nie uzasadnia wpisu. |
 | Kilka jednostek używa wspólnego systemu kadrowego | Sprawdź, czy jeden wpis pozwala ustalić, w których jednostkach trzeba sprawdzić dostępność formularza urlopowego po zmianie konfiguracji. |
-
 | Szkoła sprawdza gotowość pracowni komputerowej do prowadzenia zajęć | Można ująć pracownię jako całość. Sprawdź, czy z dostępnych informacji da się ustalić np., czy uczeń może podczas zajęć skorzystać ze stanowiska z czytnikiem ekranu. Szczegóły konfiguracji mogą pozostać w ewidencji wyposażenia. |
 | Organizacja publikuje dokumenty PDF w BIP | Zwykle wystarczy wpis dotyczący BIP. Wykaz dokumentów potrzebny do zaplanowania napraw można prowadzić przy tym zadaniu. Osobny wpis może być użyteczny dla generatora, który powiela tę samą barierę w kolejnych dokumentach. |
 
@@ -65,7 +64,6 @@ Wybierz dostępne źródła odpowiednie do sprawdzanego obszaru. Przy każdym wy
 ### Sprawdzenie kompletności wykazu
 
 - [ ] Czy wiadomo, kto organizuje inwentaryzację, kto dostarcza i aktualizuje informacje, a kto sprawdza kompletność i przydatność wyników?
-
 - [ ] Czy wiadomo, które jednostki, obszary działalności i rodzaje zasobów już sprawdzono, a które pozostają do rozpoznania?
 - [ ] Czy porównano wykaz z dostępnymi źródłami, które mogą ujawnić pominięcia?
 - [ ] Czy wyjaśniono rozbieżności, np. kilka adresów tej samej witryny albo serwis działający mimo zakończenia umowy?
