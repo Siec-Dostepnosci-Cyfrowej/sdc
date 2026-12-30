@@ -10,7 +10,7 @@
     "lint:md": "markdownlint docs/**/*.md --config .markdownlint.json",
     "normalize-quotes": "node scripts/normalize-quotes.mjs",
     "validate": "node scripts/validate.mjs",
-    "optimize-images": "svgo --recursive --config=svgo.config.mjs --exclude \"static/img/diagrams\" \"docs/\" \"static/img/\" && node scripts/optimize-images.js",
+    "optimize-images": "svgo --recursive --config=svgo.config.mjs --folder docs && svgo --recursive --config=svgo.config.mjs --folder static && node scripts/optimize-images.js",
     "postinstall": "node fixes/package-fixes.js",
     "serve": "docusaurus serve",
     "start": "docusaurus start",
@@ -58,6 +58,6 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=20.9"
   }
 }

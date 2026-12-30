@@ -149,7 +149,8 @@ Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentat
   Przenoszenie/usuwanie pliku wymaga przeszukania całego `documentation/` (build linków nie wybacza).
 - **Obrazy:** obok dokumentu w podkatalogu `img/` lub w `static/img/`, zawsze z tekstem alternatywnym
   (`![opis](ścieżka)`), zalecane jest zoptymalizowanie plików przez `npm run optimize-images` (ręczne uruchomienie
-  lokalne; CI tego nie wymusza ani nie uruchamia). Nie rusza ono `static/img/diagrams/`.
+  lokalne; CI tego nie wymusza ani nie uruchamia). Polecenie obejmuje `docs/` i `static/`
+  (także lokalnie wygenerowane `static/img/diagrams/`, które i tak nadpisuje build).
 - **Diagramy Mermaid:** zostaw blok ```` ```mermaid ```` w Markdownie; plugin
   `@barrierenlos/docusaurus-prerender-mermaid` renderuje go do SVG w buildzie, a gotowe
   diagramy bierze z cache w `documentation/.mermaid-cache`.
