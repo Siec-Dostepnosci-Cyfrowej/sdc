@@ -109,7 +109,7 @@ Brak rozpoznanych wymagań, dokumentacji lub wyników oceny nie stanowi przeszko
 
 ### 3.7. Aktualizowanie informacji o zasobach
 
-Organizacja włącza aktualizowanie informacji do bieżących czynności związanych z użytkowaniem, utrzymaniem, rozwijaniem zasobów i zapewnianiem ich dostępności. Ujmuje nowe zasoby, gdy zaczyna nimi dysponować w wyniku utworzenia, pozyskania, uruchomienia lub przejęcia do użytkowania albo utrzymania.
+Organizacja włącza aktualizowanie informacji do bieżących czynności związanych z użytkowaniem, utrzymywaniem, rozwijaniem zasobów i zapewnianiem ich dostępności. Ujmuje nowe zasoby najpóźniej wtedy, gdy zaczyna nimi dysponować. Może również ująć rozwiązania na etapie ich tworzenia lub pozyskiwania, jeżeli ułatwia to zachowanie ciągłości informacji.
 
 Aktualizuje informacje w związku ze zdarzeniami istotnymi dla zarządzania dostępnością zasobu, takimi jak:
 
