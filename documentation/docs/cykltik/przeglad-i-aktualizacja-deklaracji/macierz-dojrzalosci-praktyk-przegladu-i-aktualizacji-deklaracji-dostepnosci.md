@@ -422,20 +422,20 @@ Poniższa tabela dokumentuje zgodność zakresu macierzy z podstawami koncepcyjn
 
 | Obszar | Sekcje podstaw koncepcyjnych | Praktyki |
 | --- | --- | --- |
-| Rozpoznawanie rozwiązania i związanych z nim deklaracji, odpowiedzialność i warunki organizacyjne | 2.2, 9.1–9.4 | M01–M04 |
-| Powiązanie przepływu informacji z cyklem życia rozwiązania, wspólne komponenty, dostawcy i ciągłość | 2.3, 5.1–5.2, 9.2–9.4, 11 | M02–M04, M11–M13 |
+| Rozpoznawanie rozwiązania i związanych z nim deklaracji, odpowiedzialność i warunki organizacyjne | 2.2, 7.1–7.2 | M01–M04 |
+| Powiązanie przepływu informacji z cyklem życia rozwiązania, wspólne komponenty, dostawcy i ciągłość | 2.3, 5.1–5.2, 7.3, 11 | M02–M04, M11–M13 |
 | Wykorzystanie dotychczasowej adekwatnej wiedzy i rozpoznawanie jej ograniczeń | 5.1, 5.4, 6.1–6.2, 11.1 | M05, M07 |
-| Niewystarczające podstawy, potrzeba uzupełnień i rozstrzygania sprzeczności | 5.3–5.5, 6.3 | M06, M07 |
+| Niewystarczające podstawy, potrzeba uzupełnień i rozstrzygania sprzeczności | 4.1.3, 5.3–5.5 | M06, M07 |
 | Pozostałe źródła danych, decyzje i obowiązujące podstawy | 7.1–7.2, 8.3, 11 | M08, M14 |
-| Pierwsze sporządzenie i publikacja jako stan wyjściowy | 2.3, 5.4–5.5, 9.4 | M09, M15–M16 |
+| Pierwsze sporządzenie i publikacja jako stan wyjściowy | 2.3, 5.4–5.5, 7.4 | M09, M15–M16 |
 | Pełny coroczny przegląd i aktualizacja; kwalifikacja i zakres przeglądów | 5.2–5.5 | M10–M11 |
 | Niezwłoczny przegląd i aktualizacja po każdej zmianie mogącej wpływać na dostępność, także przy potwierdzeniu dotychczasowych informacji | 4, 5.2–5.5, 10.1 | M03, M11–M12, M15–M17 |
-| Reakcja na inne istotne zdarzenia | 5.2–5.5, 7, 9.3 | M03, M11, M13 |
+| Reakcja na inne istotne zdarzenia | 5.2–5.5, 7 | M03, M11, M13 |
 | Użyteczność, kompletność, dostępność cyfrowa i osiągalność, kontrola publikacji | 3.1–3.2, 5.5, 7 | M08, M14–M15 |
 | Dokumentowanie podstaw, rozstrzygnięć, wyniku i historii; informacje publiczne i wewnętrzne | 8 | M16 |
 | Kontrola skuteczności, doskonalenie i rozdzielenie jakości informacji od dostępności rozwiązania | 3.3, 10 | M17–M18 |
 
-Macierz obejmuje wszystkie osiem obszarów obserwowalnych praktyk wskazanych w sekcji 12.1 podstaw koncepcyjnych. Rozdziela kwalifikację zmiany (M11), ustawowy skutek kwalifikacji w postaci przeglądu i aktualizacji (M12), kontrolę rzeczywistej publikacji (M15), odtwarzanie jej podstaw (M16) oraz ocenę skuteczności praktyki (M17). Umożliwia w ten sposób niezależne rozpoznanie różnych przyczyn problemów prowadzących do nieaktualności deklaracji.
+Macierz obejmuje wszystkie osiem obszarów obserwowalnych praktyk wskazanych w sekcji 6.2 podstaw koncepcyjnych. Rozdziela kwalifikację zmiany (M11), ustawowy skutek kwalifikacji w postaci przeglądu i aktualizacji (M12), kontrolę rzeczywistej publikacji (M15), odtwarzanie jej podstaw (M16) oraz ocenę skuteczności praktyki (M17). Umożliwia w ten sposób niezależne rozpoznanie różnych przyczyn problemów prowadzących do nieaktualności deklaracji.
 
 ---
 

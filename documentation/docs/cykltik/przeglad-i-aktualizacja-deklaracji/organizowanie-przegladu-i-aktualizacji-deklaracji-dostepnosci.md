@@ -248,4 +248,4 @@ Organizacja okresowo analizuje wybrane deklaracje i rzeczywisty przebieg prac: z
 
 
 
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka,Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.
+**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

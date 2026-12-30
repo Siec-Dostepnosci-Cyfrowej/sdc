@@ -237,8 +237,8 @@ Załączniki wdrożeniowe opracowane na podstawie uzgodnionych podstaw koncepcyj
 | 0.2 | 9.06.2026 | Projekt alternatywny |  |
 | 0.3 | 9.07.2026 | Przedłożenie | Scalenie projektu pierwotnego i alternatywnego |
 | 0.4 | 1.10.2026 | Normalizacja  | Przeprowadzono normalizację dokumentu. |
-| 0.5 | 24.12.2026 | Projekt finalny |  |
+| 0.5 | 24.12.2026 | Projekt finalny | Weryfikacja i konsolidacja podstaw koncepcyjnych, macierz dojrzałości, redakcja finalna pakietu (projekt do uzgodnienia z autorami). |
 
 ---
 
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka,Stefana Wajdy i Damiana Żłobickiego. W rekonstrukcji, weryfikacji i konsolidacji podstaw koncepcyjnych, opracowaniu macierzy dojrzałości praktyk oraz redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.
+**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W rekonstrukcji, weryfikacji i konsolidacji podstaw koncepcyjnych, opracowaniu macierzy dojrzałości praktyk oraz redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

@@ -224,7 +224,7 @@ W przypadku przeglądu objętego art. 11 uproszczenie formy zapisu nie usuwa obo
 
 ---
 
-## Przykład kluczowego rozstrzygnięcia W01
+## Przykład kluczowego rozstrzygnięcia po zmianie objętej art. 11
 
 Przykład fikcyjny, ilustrujący sposób zapisania wyniku, a nie wzór deklaracji.
 

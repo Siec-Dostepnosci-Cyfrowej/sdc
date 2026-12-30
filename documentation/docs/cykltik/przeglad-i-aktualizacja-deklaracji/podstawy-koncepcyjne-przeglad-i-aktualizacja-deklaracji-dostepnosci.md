@@ -582,7 +582,7 @@ Szczegóły kontroli technicznej przedstawiono w załączniku [Lista kontrolna p
 
 Źródła zewnętrzne wykorzystano w weryfikacji z 24 grudnia 2026 r.
 
-**Materiały oficjalne uzupełniające podstawy prawne i techniczne**
+#### Materiały oficjalne uzupełniające podstawy prawne i techniczne
 
 - [Warunki techniczne deklaracji dostępności – serwis Dostępność cyfrowa](https://www.gov.pl/web/dostepnosc-cyfrowa/publikowanie-deklaracji-dostepnosci) i [informacja o zmianie w wersji 2.0](https://www.gov.pl/web/dostepnosc-cyfrowa/zmienione-warunki-techniczne-publikacji-oraz-struktury-dokumentu-elektronicznego-deklaracji-dostepnosci--wersja-20).
 - [Deklaracja dostępności – przykład Ministerstwa Cyfryzacji](https://www.gov.pl/web/dostepnosc-cyfrowa/deklaracja-dostepnosci-przyklad); [deklaracja serwisu Dostępność cyfrowa](https://www.gov.pl/web/dostepnosc-cyfrowa/deklaracja-dostepnosci). Przykłady nie zastępują szczegółowych reguł statusu i wymagań technicznych.
