@@ -173,6 +173,7 @@ Inwentaryzacja jest proponowanym sposobem organizacji pracy wspierającym wykona
 2. [Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych](https://eli.gov.pl/eli/DU/2019/848/ogl).
 3. [Dyrektywa (UE) 2019/882 w sprawie wymogów dostępności produktów i usług](https://eur-lex.europa.eu/eli/dir/2019/882/oj?locale=pl) – w zakresie, w jakim ma zastosowanie do działalności organizacji.
 4. [Ustawa z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze](https://eli.gov.pl/eli/DU/2024/731/ogl) – w zakresie, w jakim ma zastosowanie do działalności organizacji.
+5. [Rozporządzenie Rady Ministrów z dnia 21 maja 2024 r. w sprawie Krajowych Ram Interoperacyjności](https://eli.gov.pl/eli/DU/2024/773/ogl) – w szczególności § 19 ust. 2 pkt 2, dotyczący utrzymywania aktualności inwentaryzacji sprzętu i oprogramowania.
 
 ---
 
