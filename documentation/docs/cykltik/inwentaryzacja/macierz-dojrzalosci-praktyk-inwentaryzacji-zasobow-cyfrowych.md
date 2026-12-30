@@ -7,7 +7,7 @@ sidebar_position: 2
 tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów, macierz dojrzałości praktyk]
 opracowanie: Stefan Wajda
 data_zgloszenia: 23 grudnia 2026 r.
-ostatnia_aktualizacja: 23 grudnia 2026 r.
+ostatnia_aktualizacja: 30 grudnia 2026 r.
 wersja_robocza: true
 ---
 

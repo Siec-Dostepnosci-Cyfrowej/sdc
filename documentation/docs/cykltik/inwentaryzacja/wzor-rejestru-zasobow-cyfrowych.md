@@ -7,7 +7,7 @@ sidebar_position: 3
 tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów, ]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 20 września 2026 r.
-ostatnia_aktualizacja: 23 grudnia 2026 r.
+ostatnia_aktualizacja: 30 grudnia 2026 r.
 wersja_robocza: true
 ---
 

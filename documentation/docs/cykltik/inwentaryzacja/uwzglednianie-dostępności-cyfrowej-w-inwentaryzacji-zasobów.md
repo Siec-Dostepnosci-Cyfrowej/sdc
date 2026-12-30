@@ -7,7 +7,7 @@ sidebar_position: 0
 tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk, Tomasz Kałużyński, Cezary Tomczyk
 data_zgloszenia: 19 października 2025 r.
-ostatnia_aktualizacja: 23 grudnia 2026 r.
+ostatnia_aktualizacja: 30 grudnia 2026 r.
 wersja_robocza: true
 ---
 
@@ -226,4 +226,4 @@ Projekty dwóch załączników do wersji z 20 września opracował Bartłomiej W
 
 ---
 
-**Nota redakcyjna.** Ta wersja projektu zalecenia została zredagowana na podstawie zrekonstruowanych, a nastepnie zweryfikowanych i skonsolidowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. Propozycje wynikające z weryfikacji oraz zestaw załączników pozostają do końcowego uzgodnienia; wersja nie oznacza zatwierdzenia jej przez autorów projektu pierwotnego.
+**Nota redakcyjna.** Ta wersja projektu zalecenia została zredagowana na podstawie zrekonstruowanych, a następnie zweryfikowanych i skonsolidowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. Propozycje wynikające z weryfikacji oraz zestaw załączników pozostają do końcowego uzgodnienia; wersja nie oznacza zatwierdzenia jej przez autorów projektu pierwotnego.
