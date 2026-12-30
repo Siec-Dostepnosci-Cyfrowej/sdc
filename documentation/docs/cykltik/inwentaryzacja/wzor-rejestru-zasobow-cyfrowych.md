@@ -52,14 +52,16 @@ Tabelę można skopiować jako kartę zasobu albo wykorzystać wybrane nazwy inf
 | Informacja | Wpis lub odwołanie do źródła |
 | --- | --- |
 | Nazwa i adres, lokalizacja lub identyfikator zasobu | |
-| Przeznaczenie i sposób użytkowania lub udostępniania | |
+| Przeznaczenie, sposób użytkowania lub udostępniania oraz znaczenie dla użytkowników | |
+| Powiązania z innymi zasobami, jeżeli są istotne | |
 | Właściciel zasobu | |
 | Odpowiedzialność za dostępność cyfrową | |
 | Zakres wpływu organizacji na dostępność | |
-| Wymagania dostępności i ich podstawa | |
+| Wymagania dostępności, ich podstawa i ewentualne wyłączenia | |
 | Dokumentacja dostępności cyfrowej | |
 | Data, zakres i wynik ostatniej oceny | |
 | Aktualna wiedza o dostępności i jej ograniczenia | |
+| Planowane działania lub odwołanie do informacji o nich | |
 | Deklaracja dostępności, jeżeli dotyczy | |
 
 Wykaz z części 1 i karta przedstawiają dwa sposoby pracy z tymi samymi informacjami. Organizacja może rozbudowywać pierwszy wykaz bez zakładania osobnych kart. Jeżeli korzysta z istniejącego rejestru, uzupełnia tylko brakujące informacje lub odwołania.
