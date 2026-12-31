@@ -113,6 +113,45 @@ Pełny opis (nagłówek pliku, zakres, cykl życia): `documentation/todo/README.
 - **Dependabot**: aktualizacje npm dla `/documentation`.
 - **Netlify**: build preview z `documentation/` tym samym komendem co CI.
 
+### Zasady przeglądu PR
+
+Zasady gromadzone na bieżąco; dopisuj tu ustalenia z kolejnych przeglądów.
+
+- **Język i forma:** komentarze pisz po polsku, oszczędnie: lokalizacja, problem,
+  konkretna poprawka. Jedna uwaga = jeden punkt; bez wstępów i pochwał w każdym
+  komentarzu.
+- **Oznaczenie wagi** na początku komentarza:
+  - `🔴 błąd:` — popsute działanie, błąd powodujący niepowodzenie kontroli
+    albo błędne wyświetlenie strony.
+  - `🟡 ryzyko:` — działa, ale kruche albo niespójne (np. numeracja załączników,
+    rozjazd metadanych między plikami).
+  - `🔵 drobiazg:` — literówka, styl, drobna poprawka; autor może zignorować.
+  - `❓ pytanie:` — prawdziwe pytanie, nie sugestia poprawki.
+- **Poprawki proponuj blokiem `suggestion`** (jedna linia = jedna zmiana), żeby autor
+  mógł przyjąć ją jednym kliknięciem. Poprawek czysto językowych proponuj tylko tyle,
+  ile wymaga autor/opis PR — jeśli prosi o ograniczenie ich do zauważonych błędów,
+  nie przepisuj stylu.
+- **Nie dubluj uwag** już zgłoszonych przez innych recenzentów. Przed pisaniem
+  własnych przeczytaj istniejące komentarze i przeglądy; w podsumowaniu wskaż wprost,
+  czego celowo nie powtarzasz.
+- **Aktualny branch PR:** zanim zaczniesz przegląd, zmerge'uj `main` do brancha PR,
+  żeby przegląd dotyczył aktualnego stanu kodu, a nie rozjechanej kopii. Konflikty
+  rozstrzygaj zgodnie z intencją obu stron i opisz rozstrzygnięcie w podsumowaniu
+  przeglądu. Jeśli lokalny katalog ma cudze niezacommitowane zmiany, pracuj w osobnym
+  worktree — nie ruszaj cudzej pracy. Bez uprawnień do pushu nie rób merge'a na siłę:
+  zgłoś braki aktualności w komentarzu do PR.
+- **Weryfikuj samodzielnie przed przeglądem:** uruchom kontrole przewidziane
+  w sekcji Verification dla zmienionych plików (`npm run lint:md`,
+  `npm run typecheck`, `npm run build`). Wynik podaj w podsumowaniu przeglądu
+  (które kontrole przeszły, a które nie przeszły, i z jakiego powodu) —
+  komentarz liniowy tylko tam, gdzie jest konkretna poprawka do zastosowania.
+- **Odroczone uwagi** poza zakresem PR zapisuj w `documentation/todo/` (sekcja
+  powyżej), nie w komentarzach PR.
+- **Decyzję końcową przeglądu** (akceptacja, żądanie zmian, sam komentarz) podejmuje
+  recenzent po ocenie treści; nie wypełniaj jej automatycznie.
+- **Wysłanego przeglądu na GitHubie nie da się edytować ani usunąć** (API zwraca
+  404/422) — etykiety i treść komentarzy ustal przed wysłaniem.
+
 ## Content conventions
 
 Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentation/docs/`.
