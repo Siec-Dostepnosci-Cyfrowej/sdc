@@ -1,5 +1,5 @@
 ---
-id: karta-ustalen-i-rezultatow-migracji-archiwizacji-i-wycofywania
+id: karta-ustalen-i-rezultatow
 title: Karta ustaleń i rezultatów postępowania
 description: Przykładowy zakres informacji dokumentujących decyzje i wyniki sprawdzeń dostępności cyfrowej podczas zmian zasobów.
 sidebar_label: Karta ustaleń i rezultatów
@@ -7,14 +7,14 @@ sidebar_position: 6
 tags: [cykl życia rozwiązań cyfrowych, migracja, archiwizacja, wycofywanie zasobów, zasoby cyfrowe]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 26 grudnia 2026 r.
-data_aktualizacji: 26 grudnia 2026 r.
+ostatnia_aktualizacja: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info O załączniku 
 
 **Dokumentowanie ustaleń i rezultatów zmian zasobów**\
-Załącznik Z3 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+Załącznik Z4 do Opracowania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
 
 :::
 
@@ -226,7 +226,7 @@ Nie wymaga to odrębnego badania zgodności całej witryny ani utrzymywania udos
 
 - [Sposób postępowania podczas migracji, archiwizacji i wycofywania zasobów](./postepowanie-podczas-migracji-archiwizacji-i-wycofywania.md).
 - [Zachowanie dostępności cyfrowej podczas migracji](./zachowanie-dostepnosci-podczas-migracji.md).
-- [Dalszy dostęp podczas archiwizacji i wycofywania zasobów ](./dalszy-dostep-podczas-archiwizacji-i-wycofywania.md).
+- [Dalszy dostęp podczas archiwizacji i wycofywania zasobów](./dalszy-dostep-podczas-archiwizacji-i-wycofywania.md).
 - [Modułowa lista kontrolna](./modulowa-lista-kontrolna-migracji-archiwizacji-i-wycofywania.md).
 
 ---

@@ -27,7 +27,9 @@ Macierz obejmuje 16 praktyk w pięciu obszarach:
 
 Oznaczenia M01–M16 służą identyfikowaniu praktyk, zapisywaniu ustaleń i porównywaniu kolejnych ocen. Praktyki nie ustanawiają szesnastu odrębnych procesów, nie wszystkie też mają zastosowanie do każdej zmiany.
 
-### 1.1. Poziomy dojrzałości SDC
+### 1.1. Proponowana skala rozwoju praktyk
+
+Przedstawiona skala ma charakter pomocniczy i służy rozpoznawaniu stopnia rozwoju poszczególnych praktyk. Nie stanowi przyjętego modelu oceny dojrzałości całej organizacji.
 
 | Poziom | Co można zaobserwować |
 | --- | --- |

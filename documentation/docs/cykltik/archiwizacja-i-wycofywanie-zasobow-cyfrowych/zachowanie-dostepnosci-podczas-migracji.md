@@ -7,14 +7,14 @@ sidebar_position: 4
 tags: [cykl życia rozwiązań cyfrowych, migracja, archiwizacja, wycofywanie zasobów, zasoby cyfrowe]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 29 kwietnia 2026 r.
-data_aktualizacji: 26 grudnia 2026 r.
+ostatnia_aktualizacja: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info O załączniku 
 
 **Jak przenosić zasoby bez utraty dostępności cyfrowej**\
-Załącznik Z2 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+Załącznik Z2 do Opracowania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
 
 :::
 

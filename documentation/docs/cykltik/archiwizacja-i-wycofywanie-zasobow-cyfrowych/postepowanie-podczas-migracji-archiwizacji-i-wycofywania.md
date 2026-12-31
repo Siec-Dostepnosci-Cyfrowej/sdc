@@ -7,13 +7,13 @@ sidebar_position: 3
 tags: [cykl życia rozwiązań cyfrowych, migracja, archiwizacja, wycofywanie zasobów, zasoby cyfrowe]
 opracowanie: Bartłomiej Wilk, Stefan Wajda
 data_zgloszenia: 29 kwietnia 2026 r.
-data_aktualizacji: 26 grudnia 2026 r.
+ostatnia_aktualizacja: 26 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info O załączniku 
 
-Załącznik Z1 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+Załącznik Z1 do Opracowania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
 
 :::
 
@@ -86,7 +86,7 @@ Ustala, co może się zmienić z perspektywy użytkownika: miejsce i sposób odn
 
 Organizacja ustala, czy po zmianie nadal ma udostępniać dany zasób, zawartą w nim informację lub funkcję. Rozróżnia potrzebę autentycznego dokumentu, potrzebę dostępu do zawartej w nim treści i potrzebę wykonania zadania za pomocą odpowiedniego narzędzia.
 
-Ustala wymagania dostępności cyfrowej dla rezultatu i rozpatruje ponownie podstawy wcześniejszych wyłączeń, jeśli sposób publikowania lub inne istotne okoliczności mogą ulec zmianie. Więcej wskazówek zawiera załącznik [Dalszy dostęp podczas archiwizacji i wycofywania zasobów](./dalszy-dostep-podczas-archiwizacji-i-wycofywania.md);.
+Ustala wymagania dostępności cyfrowej dla rezultatu i rozpatruje ponownie podstawy wcześniejszych wyłączeń, jeśli sposób publikowania lub inne istotne okoliczności mogą ulec zmianie. Więcej wskazówek zawiera załącznik [Dalszy dostęp podczas archiwizacji i wycofywania zasobów](./dalszy-dostep-podczas-archiwizacji-i-wycofywania.md).
 
 | Ustalenie | Wynik decyzji |
 | --- | --- |
