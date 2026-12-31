@@ -2,7 +2,7 @@
 id: podstawy-koncepcyjne-projektowania-i-tworzenia-dostepnych-rozwiazan-cyfrowych
 title: Podstawy koncepcyjne zalecenia „Projektowanie i tworzenie dostępnych rozwiązań cyfrowych”
 description: Uzasadnienie potrzeby zalecenia oraz opis mechanizmu, warunków i rezultatów systemowego uwzględniania dostępności cyfrowej podczas projektowania, tworzenia i rozwijania rozwiązań cyfrowych.
-sidebar_label: Podstawy koncepcyjne zalecenia 19
+sidebar_label: Podstawy koncepcyjne zalecenia
 sidebar_position: 1
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
