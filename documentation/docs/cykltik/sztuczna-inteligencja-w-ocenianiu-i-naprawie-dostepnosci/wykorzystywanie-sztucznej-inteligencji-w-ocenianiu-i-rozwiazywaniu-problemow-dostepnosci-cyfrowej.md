@@ -1,19 +1,18 @@
 ---
 id: wykorzystywanie-sztucznej-inteligencji-w-ocenianiu-i-rozwiazywaniu-problemow-dostepnosci-cyfrowej
 title: Zalecenie 25. Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
-sidebar_label: Odpowiedzialne wykorzystanie AI
+sidebar_label: Opracowanie do zalecenia 25
 sidebar_position: 0
 description: Zalecenie dotyczące celowego i kontrolowanego wykorzystania sztucznej inteligencji w sposób zapewniający wiarygodność ocen dostępności cyfrowej i skuteczność rozwiązywania problemów dostępności.
 tags: [sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów, nadzór, weryfikacja wyników]
 opracowanie: Maciej Budzisz, Cezary Tomczyk, Stefan Wajda
 wspolpraca: Bartłomiej Wilk
 data_zgloszenia: 22 maja 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info[Opracowanie do zalecenia nr 25 Ministra Cyfryzacji]
-
 ## 1. Cel zalecenia
 
 Zachowanie wiarygodności ocen dostępności cyfrowej i skuteczności rozwiązywania problemów dostępności cyfrowej w warunkach wykorzystywania sztucznej inteligencji.
@@ -21,7 +20,6 @@ Zachowanie wiarygodności ocen dostępności cyfrowej i skuteczności rozwiązyw
 ## 2. Zalecenie
 
 Organizacja wykorzystująca sztuczną inteligencję w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej robi to w sposób celowy i kontrolowany, zachowując odpowiedzialność za rezultaty prac. Odpowiednio do ryzyka zapewnia nadzór kompetentnych osób, sprawdzanie wyników mających wpływ na dokonywane ustalenia i podejmowane działania oraz weryfikowanie rezultatów wykonanych działań.
-
 :::
 
 ## 3. Proponowane praktyki realizacji zalecenia
