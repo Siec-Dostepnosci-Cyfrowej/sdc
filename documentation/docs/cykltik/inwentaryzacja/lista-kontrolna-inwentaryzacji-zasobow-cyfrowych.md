@@ -7,12 +7,12 @@ sidebar_position: 4
 tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 20 września 2026 r.
-ostatnia_aktualizacja: 23 grudnia 2026 r.
+ostatnia_aktualizacja: 30 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info O załączniku 
-Załącznik Z2 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+Załącznik Z2 do Opracowania zalecenia 18: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
 :::
 
 ## Jak korzystać z listy

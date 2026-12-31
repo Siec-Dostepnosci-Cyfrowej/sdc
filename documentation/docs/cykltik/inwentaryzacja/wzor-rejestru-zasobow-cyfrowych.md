@@ -4,7 +4,7 @@ title: Wzór rejestru zasobów cyfrowych
 description: Przykładowy sposób rejestrowania i aktualizowania informacji o zasobach cyfrowych istotnych dla zapewniania dostępności cyfrowej.
 sidebar_label: Wzór rejestru
 sidebar_position: 3
-tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów, ]
+tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 20 września 2026 r.
 ostatnia_aktualizacja: 30 grudnia 2026 r.
@@ -12,7 +12,7 @@ wersja_robocza: true
 ---
 
 :::info O załączniku 
-Załącznik Z1 do Opracowania zalecenia 18: : Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+Załącznik Z1 do Opracowania zalecenia 18: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
 
 Wzór pomaga ustalić, jakie informacje o zasobach są potrzebne do zapewniania dostępności cyfrowej i gdzie je zapisywać. Można go wykorzystać do uzupełnienia istniejącej ewidencji lub sporządzenia wykazu zasobów istotnych dla dostępności cyfrowej.
 :::

@@ -1,7 +1,7 @@
 ---
 id: macierz-dojrzalosci-praktyk-inwentaryzacji-zasobow-cyfrowych
 title: Macierz dojrzałości praktyk inwentaryzacji zasobów cyfrowych
-description: Macierz służy rozpoznawaniu dojrzałości praktyk organizacyjnych, które umożliwiają organizacji objęcie systemowym zapewnianiem dostępności cyfrowej wszystkich istotnych zasobów cyfrowych oraz kontrolowanie zasięgu podejmowanych działań 
+description: Macierz służy rozpoznawaniu dojrzałości praktyk organizacyjnych, które umożliwiają organizacji objęcie systemowym zapewnianiem dostępności cyfrowej wszystkich istotnych zasobów cyfrowych oraz kontrolowanie zasięgu podejmowanych działań
 sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
 tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów, macierz dojrzałości praktyk]
@@ -12,10 +12,9 @@ wersja_robocza: true
 ---
 
 :::info O Macierzy dojrzałości praktyk
-Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 18: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów](inwentaryzacja-zasobow-cyfrowych.md).
+Materiał metodyczny Sieci Dostępności Cyfrowej do opracowania zalecenia 18: [Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów](uwzglednianie-dostępności-cyfrowej-w-inwentaryzacji-zasobów.md).
 :::
 
-# Macierz dojrzałości praktyk inwentaryzacji zasobów cyfrowych
 
 ## 1. Przeznaczenie i zakres macierzy
 

@@ -218,7 +218,7 @@ Katalog praktyk w sekcji 4.2 zachowuje identyfikatory MP01–MP07. Szczegółowe
 
 Załączniki wspierają dobór sposobu działania, nie ustanawiają dodatkowych wymogów formalnych.
 
-## 12 Informacja o opracowaniu
+## 11. Informacja o opracowaniu
 
 Podstawą rekonstrukcji były trzy wersje projektu, dwa załączniki oraz podsumowanie pierwszej przebudowy przygotowane przez Bartłomieja Wilka. Z tej przebudowy zachowano m.in. procesowe podejście do inwentaryzacji, aktualizowanie przy zdarzeniach, powiązanie deklaracji z właściwymi zasobami i ograniczenie powielania dokumentacji.
 
