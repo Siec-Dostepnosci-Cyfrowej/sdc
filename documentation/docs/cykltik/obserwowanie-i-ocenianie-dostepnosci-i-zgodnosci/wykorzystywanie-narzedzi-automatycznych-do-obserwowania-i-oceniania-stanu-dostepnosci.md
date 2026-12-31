@@ -1,199 +1,128 @@
 ---
 id: wykorzystywanie-narzedzi-automatycznych-do-obserwowania-i-oceniania-stanu-dostepnosci
 title: Wykorzystywanie narzędzi automatycznych do obserwowania i oceniania stanu dostępności
-description: Zasady wykorzystywania automatycznych analiz i systemów monitorujących do wykrywania problemów, wspierania oceniania oraz podejmowania i weryfikowania działań służących zapewnianiu i doskonaleniu dostępności cyfrowej.
+description: Zasady wykorzystywania narzędzi automatycznych do pozyskiwania informacji o stanie dostępności, wspierania ocen oraz obserwowania zmian stanu rozwiązań cyfrowych.
 sidebar_label: Narzędzia automatyczne
-sidebar_position: 6
-keywords: [narzędzia automatyczne,automatyczne testowanie,automatyczna analiza,monitorowanie dostępności,skanowanie dostępności,systemy monitorujące,rejestr stanu dostepności i zgodności,]
-tags: [narzędzia automatyczne,automatyczna analiza,monitorowanie dostępności,ocenianie dostępności,rejestr stanu dostepności i zgodności,]
+sidebar_position: 9
+tags: [obserwacja, ocena dostępności, ocena zgodności, narzędzia automatyczne, automatyczna analiza]
 opracowanie: Stefan Wajda
 data_zgloszenia: 13 lipca 2026 r.
-ostatnia_aktualizacja: 29 lipca 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
-
 ---
+
+:::info O załączniku
+Załącznik Z7 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel dokumentu
 
-Dokument określa zasady wykorzystywania narzędzi automatycznych do wykrywania problemów i zmian stanu rozwiązań cyfrowych, wspierania ich oceniania oraz dostarczania informacji potrzebnych do podejmowania, realizowania i weryfikowania decyzji służących zapewnianiu i doskonaleniu dostępności.
+Dokument pomaga osobom prowadzącym lub zlecającym analizy automatyczne oraz korzystającym z ich wyników ustalić, **co narzędzie rzeczywiście sprawdziło, jakie wnioski można uzasadnić i co wymaga dalszej oceny**.
 
-Celem automatycznych analiz nie jest samo wykrywanie, liczenie ani raportowanie problemów. Wyniki analiz powinny dostarczać podstaw do ustalenia, co należy naprawić, zmienić, zmodernizować lub poddać dalszej ocenie.
+Organizacja dobiera sposób analizy do pytania o stan rozwiązania (§§ 3–5). Gdy dysponuje już raportem, może rozpocząć od trzech pytań.
 
-Narzędzia automatyczne mogą zwiększać zdolność organizacji do systematycznego pozyskiwania informacji o stanie rozwiązań cyfrowych. Informacje te powinny być interpretowane, weryfikowane, łączone z informacjami pochodzącymi z innych źródeł i wykorzystywane do:
+1. Czy narzędzie dotarło do właściwego obiektu i stanu oraz wykonało odpowiednią regułę (§ 6)?
+2. Co dokładnie potwierdza wynik i w jakich warunkach można go wykorzystać (§§ 7–8)?
+3. Jeżeli wynik różni się od wcześniejszego, czy zmieniło się rozwiązanie, sposób sprawdzania czy zakres analizy (§§ 9–10)?
 
-- rozpoznawania problemów dostępności;
-- oceniania stanu dostępności i zgodności;
-- podejmowania decyzji;
-- planowania i realizowania działań;
-- weryfikowania skuteczności działań;
-- aktualizowania wiedzy o stanie rozwiązania.
-
-Narzędzia automatyczne nie zastępują testów manualnych i funkcjonalnych, ocen eksperckich ani badań z użytkownikami.
+W prostej sprawie wystarczy odpowiedź dotycząca jednego elementu. Przy powtarzanych analizach organizacja zachowuje także informacje potrzebne do porównania wyników.
 
 ---
 
-##  2. Zasady wykorzystywania narzędzi automatycznych
+## 2. Rola narzędzi automatycznych
 
-### 2.1. Ukierunkowanie na poprawę dostępności
+Narzędzia automatyczne pomagają rozpoznawać właściwości rozwiązania, wyszukiwać powtarzające się problemy i obserwować zmiany. Wyniki mogą wskazać, gdzie potrzebna jest dokładniejsza ocena, oraz dostarczyć dowodów przy sprawdzaniu efektów działania.
 
-Automatyczne analizy wykonuje się w celu dostarczenia informacji potrzebnych do zapewniania i doskonalenia dostępności rozwiązania.
+Znaczenie wyniku zależy od zastosowanej reguły, warunków jej wykonania i pytania, na które organizacja szuka odpowiedzi. Ten sam wynik może wystarczyć do ustalenia konkretnej właściwości elementu i pozostawiać otwartą kwestię wykonania zadania przez użytkownika.
 
-Wyniki powinny, na tyle, na ile pozwala zastosowana metoda, umożliwiać ustalenie:
+---
 
-- jaki problem występuje;
-- gdzie i w jakim zakresie występuje;
-- czy jest problemem jednostkowym, powtarzalnym lub systemowym;
-- czy wymaga dalszej oceny;
-- jakie działanie może być potrzebne;
-- w jaki sposób można zweryfikować skuteczność działania.
+## 3. Zasady wykorzystywania narzędzi automatycznych
 
-Raportowanie problemów, utrzymywanie informacji o stanie rozwiązania oraz prowadzenie rejestrów służą podejmowaniu i realizowaniu decyzji, a nie stanowią samodzielnego celu.
+### 3.1. Automatyzowanie odpowiednich czynności
 
-### 2.2. Pierwszeństwo automatycznego sprawdzania
+Narzędzia automatyczne wykorzystuje się przede wszystkim do czynności, które mogą wykonywać w sposób wiarygodny i efektywny.
 
-Problemy możliwe do wiarygodnego i efektywnego wykrycia automatycznego powinny być identyfikowane za pomocą narzędzi automatycznych, zamiast angażowania pracy eksperckiej do ich ręcznego wyszukiwania.
+Przed uruchomieniem analizy osoba oceniająca formułuje pytanie o konkretną cechę i sprawdza, czy narzędzie potrafi ją rozpoznać. Na przykład narzędzie może odszukać obrazy bez atrybutu tekstu alternatywnego. Ocena, czy opis wykresu przekazuje informacje potrzebne do podjęcia decyzji, wymaga poznania treści i jej przeznaczenia.
 
-Jeżeli badane rozwiązanie i cel oceny pozwalają na zastosowanie narzędzi automatycznych, analizę automatyczną przeprowadza się przed rozpoczęciem szczegółowych testów manualnych albo na początku oceny.
+Automatyzacja powtarzalnych sprawdzeń pozwala przeznaczyć więcej czasu na rozpoznanie przypadków wymagających interpretacji, wykonanie zadań i wyjaśnianie trudności zgłaszanych przez użytkowników.
 
-Wyniki automatycznej analizy mogą służyć do:
+### 3.2. Uzupełnianie innych metod
 
-- usunięcia jednoznacznie rozpoznanych problemów;
-- rozpoznania problemów powtarzalnych i systemowych;
-- wskazania obszarów wymagających dalszej oceny;
-- doboru scenariuszy testów;
-- określenia zakresu dalszych badań;
-- efektywnego wykorzystania pracy osób wykonujących testy manualne i funkcjonalne.
-
-### 2.3. Uzupełnianie metod oceniania
-
-Automatyczne analizy obejmują wyłącznie problemy możliwe do rozpoznania za pomocą zastosowanych reguł.
+Automatyczne analizy obejmują tylko te cechy rozwiązania, które mogą zostać rozpoznane za pomocą zastosowanych reguł.
 
 Brak problemów wykrytych automatycznie nie oznacza, że rozwiązanie jest dostępne ani zgodne z wymaganiami.
 
-Automatycznych analiz nie stosuje się jako zamiennika:
+Skrypt może wykonać zaprogramowaną sekwencję czynności i sprawdzić oczekiwane zmiany. Przy interpretacji wyniku znaczenie ma sposób wykonania każdej czynności. Bezpośrednie wywołanie funkcji otwierającej okno pozwala zbadać zawartość okna. Pozostawia otwarte pytanie, czy osoba korzystająca z klawiatury może sama je otworzyć.
 
-- testów manualnych;
-- testów funkcjonalnych;
-- testów z technologiami wspomagającymi;
-- ocen eksperckich;
-- badań z użytkownikami.
+Oceny znaczenia treści, zrozumiałości komunikatów i możliwości samodzielnego ukończenia zadania wymagają metod odpowiednich do tych pytań. Organizacja uzupełnia wyniki analiz sprawdzeniami funkcjonalnymi, oceną ekspercką lub doświadczeniami użytkowników.
 
-Automatyczne analizowanie oraz inne metody oceniania powinny wzajemnie się uzupełniać.
+### 3.3. Wykorzystywanie wyników zgodnie z ich znaczeniem
 
-### 2.4. Wykorzystywanie wyników do działania
+Osoba oceniająca ustala, jaką właściwość rozpoznaje reguła, do jakich obiektów się odnosi i kiedy jej wynik jest rozstrzygający. Jeżeli podstawa konkretnego ustalenia jest wystarczająca, można wykorzystać wynik bez ręcznego powtarzania tej samej czynności. Zakres dodatkowej weryfikacji zależy od ograniczeń reguły, warunków analizy i konsekwencji błędnego wniosku.
 
-Wartość automatycznej analizy zależy nie tylko od liczby i trafności wykrywanych problemów, lecz także od możliwości wykorzystania wyników do podejmowania decyzji i realizowania działań.
+Przy interpretacji wyniku osoba oceniająca rozróżnia trzy pytania.
 
-Wyniki powinny być przedstawiane i porządkowane w sposób umożliwiający ich wykorzystanie przez osoby odpowiedzialne za:
+| Pytanie | Potrzebna podstawa |
+|---|---|
+| Jaką właściwość elementu potwierdzono? | Wynik reguły i zapis badanego stanu pozwalają ustalić np., że przycisk ma dostępną nazwę. |
+| Czy spełniono wymaganie? | Osoba oceniająca ustala, które warunki wymagania rozstrzyga reguła. Jeżeli wymaganie dotyczy także trafności nazwy, sprawdza jej zgodność z funkcją przycisku. |
+| Czy użytkownik może ukończyć zadanie? | Potrzebne są wyniki obejmujące sposób obsługi i przebieg zadania, np. odnalezienie przycisku, uruchomienie go klawiaturą i uzyskanie oczekiwanego rezultatu. |
 
-- zarządzanie rozwiązaniem;
-- jego utrzymanie i rozwój;
-- tworzenie i publikowanie treści;
-- zapewnianie jakości;
-- zapewnianie dostępności;
-- podejmowanie decyzji zarządczych.
+Jeżeli organizacja wykonuje badanie według metodyki przewidującej dodatkową weryfikację, uwzględnia ją w przebiegu badania. W pozostałych przypadkach dobiera dodatkowe sprawdzenia do pytań, które pozostają otwarte.
+
+Jeśli narzędzie wykorzystuje sztuczną inteligencję np. do interpretowania treści, klasyfikowania problemów lub proponowania poprawek, organizacja uwzględnia zasady nadzoru i weryfikacji wyników określone w zaleceniu 25. W raporcie rozróżnia wynik sprawdzenia reguły, interpretację wygenerowaną przez narzędzie i ustalenie osoby oceniającej.
 
 ---
 
-## 3. Rola automatyzacji w obserwowaniu i ocenianiu stanu dostępności
-
-Narzędzia automatyczne są jednym ze źródeł informacji wykorzystywanych w procesie:
-
-> obserwowanie → ocenianie → decyzja → działanie → weryfikacja → aktualizacja wiedzy.
-
-Automatyczne analizy mogą:
-
-- ujawniać nowe problemy;
-- wykrywać zmiany stanu rozwiązania;
-- dostarczać informacji potrzebnych do wykonania scenariuszy testów;
-- wskazywać potrzebę przeprowadzenia oceny doraźnej;
-- wspierać planowanie ocen;
-- dostarczać informacji do podejmowania decyzji;
-- wspierać weryfikowanie skuteczności działań;
-- wykrywać ponowne wystąpienie wcześniej usuniętych problemów.
-
-Wynik wygenerowany przez narzędzie nie powinien być automatycznie utożsamiany z:
-
-- obserwacją zarejestrowaną w rejestrze stanu zgodności i dostępności;
-- potwierdzoną niezgodnością;
-- wynikiem scenariusza testu;
-- oceną zgodności rozwiązania.
-
-W zależności od rodzaju wyniku i zastosowanej metody potrzebne może być jego zinterpretowanie, zweryfikowanie, połączenie z innymi informacjami albo wykonanie dodatkowych testów.
-
----
-
-## 4. Sposoby wykorzystywania narzędzi automatycznych
+## 4. Sposoby wykorzystywania automatycznych analiz
 
 ### 4.1. Automatyczne sprawdzanie
 
-Automatyczne sprawdzanie polega na jednorazowym lub doraźnym wykonaniu analizy określonej strony, ekranu, dokumentu, komponentu lub innego obiektu.
-
-Może służyć w szczególności do:
-
-- wstępnego rozpoznania stanu rozwiązania;
-- wsparcia wykonywania oceny;
-- zbadania problemu zgłoszonego przez użytkownika;
-- sprawdzenia zmienionego obiektu;
-- sprawdzenia poprawności wykonanej naprawy.
+Automatyczne sprawdzanie dotyczy wybranego obiektu lub niewielkiej części rozwiązania. Może pomóc w sprawdzeniu zmienionego dokumentu, rozpoznaniu zgłoszonej trudności albo ocenie konkretnego stanu formularza.
 
 ### 4.2. Automatyczne skanowanie
 
-Automatyczne skanowanie polega na analizowaniu większego zbioru obiektów.
+Skanowanie obejmuje większy zbiór obiektów. Pozwala wyszukać powtarzające się wskazania i wybrać przypadki do dalszej oceny. Przykładowo po zmianie szablonu organizacja może ustalić, na których stronach nadal występuje wcześniejsza wada. Granice wniosku zależą od tego, do jakich stron i stanów dotarł skaner (§ 6).
 
-Może służyć w szczególności do:
+### 4.3. Powtarzane analizy automatyczne
 
-- rozpoznania skali występowania problemów;
-- identyfikowania problemów powtarzalnych;
-- wykrywania problemów systemowych;
-- ustalania obszarów podwyższonego ryzyka;
-- wyboru obiektów wymagających dalszej oceny;
-- rozpoznawania stanu dużych rozwiązań cyfrowych.
+Organizacja może powtarzać sprawdzanie pojedynczego obiektu lub skanowanie wielu obiektów po zmianie rozwiązania, przed publikacją albo w ustalonych terminach. Ustala, kto przejrzy wyniki i po czym rozpozna, że oczekiwana analiza nie dostarczyła aktualnych danych.
 
-### 4.3. Automatyczne monitorowanie
+**Jak rozpoznać przerwę w obserwowaniu?** Osoba odpowiedzialna za przegląd wyników porównuje termin oczekiwanej analizy z datą ostatniego zakończonego sprawdzenia. Ustala, czy analiza się rozpoczęła, czy objęła zaplanowane obiekty i reguły oraz czy raport dotarł do odbiorcy. Data odświeżenia widoku raportu może się różnić od daty wykonania analizy.
 
-Automatyczne monitorowanie polega na powtarzaniu analiz rozwiązania oraz utrzymywaniu i porównywaniu wyników w czasie.
+Jeżeli brakuje aktualnego wyniku, osoba ta wskazuje, od kiedy i dla jakiego zakresu brakuje danych. Uzgadnia z osobą obsługującą narzędzie lub wykonawcą, kto i kiedy przywróci analizę lub przekazywanie wyników. Jeżeli wcześniej trzeba podjąć decyzję, ustala, które informacje można uzyskać z innych źródeł lub przez doraźne sprawdzenie.
 
-Może służyć w szczególności do:
-
-- ciągłego obserwowania stanu rozwiązania;
-- wykrywania nowych problemów;
-- wykrywania zmian stanu;
-- obserwowania trendów;
-- śledzenia skuteczności działań naprawczych;
-- wykrywania regresji;
-- utrzymywania historii wyników.
-
-Granice między automatycznym sprawdzaniem, skanowaniem i monitorowaniem nie zawsze są ostre. Jedno narzędzie może wspierać kilka sposobów wykorzystywania automatyzacji.
+Po wznowieniu pracy sprawdza na oczekiwanym obiekcie, czy narzędzie wykonało właściwe reguły i czy można odczytać nowy wynik. Udana analiza bieżącej wersji nie odtwarza automatycznie stanu rozwiązania w czasie przerwy. Zasady porównywania wyników opisano w § 10.3.
 
 ---
 
-## 5. Sposoby automatycznego monitorowania
+## 5. Sposoby wykonywania powtarzanych analiz
 
-### 5.1. Monitorowanie przez automatyczne skanowanie
+### 5.1. Analizowanie obiektów odnajdywanych przez narzędzie
 
-System monitorujący może samodzielnie odwiedzać i analizować obiekty rozwiązania cyfrowego.
+Narzędzie może samodzielnie odnajdywać i analizować obiekty rozwiązania, na przykład przez przeglądanie stron lub innych dostępnych zasobów.
 
-Systemy oparte na automatycznym skanowaniu mogą:
+Takie rozwiązanie może umożliwiać:
 
-- analizować dużą liczbę stron;
-- wykonywać analizy według ustalonego harmonogramu;
-- powtarzać analizy w podobnych warunkach;
-- porównywać kolejne wyniki;
-- wykrywać problemy występujące w wielu obiektach.
+- analizowanie dużej liczby obiektów;
+- wykonywanie analiz według ustalonego harmonogramu;
+- powtarzanie analiz w podobnych warunkach;
+- porównywanie kolejnych wyników;
+- wykrywanie problemów występujących w wielu obiektach.
 
-Zakres obserwacji zależy jednak od zdolności systemu do odnajdywania obiektów i osiągania stanów rozwiązania.
+Zakres analizy zależy od zdolności narzędzia do odnajdywania obiektów i osiągania odpowiednich stanów rozwiązania.
 
-System może nie obejmować między innymi:
+Poza analizą mogą pozostać między innymi:
 
-- obiektów wymagających uwierzytelnienia;
-- niektórych dynamicznych stanów interfejsu;
-- kolejnych etapów procesów użytkownika;
-- treści dostępnych dopiero po wykonaniu określonych interakcji.
+- obiekty wymagające uwierzytelnienia;
+- niektóre dynamiczne stany interfejsu;
+- kolejne etapy procesów użytkownika;
+- treści dostępne dopiero po wykonaniu określonych interakcji.
 
-### 5.2. Monitorowanie podczas rzeczywistego korzystania
+### 5.2. Analizowanie podczas rzeczywistego korzystania
 
-Niektóre systemy wykonują automatyczne analizy podczas rzeczywistych odwiedzin i interakcji użytkowników z rozwiązaniem.
+Niektóre narzędzia mogą wykonywać automatyczne analizy podczas rzeczywistych odwiedzin i interakcji użytkowników z rozwiązaniem.
 
 Analizy mogą wówczas obejmować:
 
@@ -202,353 +131,234 @@ Analizy mogą wówczas obejmować:
 - dynamicznie prezentowane treści;
 - różne urządzenia, systemy, przeglądarki i inne środowiska użytkowania.
 
-Ten sposób monitorowania może dostarczać informacji o problemach występujących w rzeczywiście wykorzystywanych częściach rozwiązania i konkretnych środowiskach użytkowników.
+Ten sposób może dostarczać szczególnie przydatnych informacji o częściach rozwiązania rzeczywiście wykorzystywanych przez użytkowników.
 
-Zakres obserwacji zależy jednak od sposobu korzystania z rozwiązania. Obiekty rzadko odwiedzane lub nieodwiedzane mogą pozostać poza analizą.
+Zakres analizy zależy jednak od rzeczywistego korzystania z rozwiązania. Obiekty rzadko wykorzystywane lub niewykorzystywane mogą pozostać poza obserwacją.
 
-### 5.3. Łączenie sposobów monitorowania
+Osoby, które nie zdołały się zalogować, nie dotrą do formularza. Brak wskazań dotyczących formularza podczas ich wizyt nie dostarcza informacji o jego dostępności. Przy rzadkich zadaniach o poważnych konsekwencjach organizacja planuje potrzebne sprawdzenie także bez zgłoszeń.
 
-Organizacja może łączyć różne sposoby automatycznego monitorowania.
+Przed zastosowaniem analizy podczas wizyt organizacja ustala, jakie dane narzędzie odczytuje, zapisuje i przekazuje oraz kto uzyska do nich dostęp. Ogranicza zbieranie danych do informacji potrzebnych do oceny. Jeżeli wystarczy odtworzenie przebiegu na danych testowych, może w ten sposób uniknąć utrwalania treści rzeczywistych spraw użytkowników.
 
-Automatyczne skanowanie może zapewniać systematyczne sprawdzanie ustalonego zakresu rozwiązania, natomiast analizy wykonywane podczas rzeczywistego korzystania mogą dostarczać informacji o osiąganych stanach rozwiązania i środowiskach użytkowania.
+### 5.3. Analizowanie wywołanych stanów interfejsu
 
-Oba sposoby monitorowania mogą być uzupełniane przez:
+Osoba oceniająca może samodzielnie lub za pomocą skryptu doprowadzić rozwiązanie do określonego stanu i dopiero wtedy uruchomić analizę. Przed wykorzystaniem wyniku sprawdza, czy oczekiwany stan rzeczywiście wystąpił i czy analizę wykonano po pojawieniu się potrzebnych treści.
 
-- oceny planowe;
-- oceny doraźne;
-- testy manualne i funkcjonalne;
-- zgłoszenia użytkowników;
-- wyniki odbiorów;
-- informacje o zmianach;
-- inne źródła obserwacji.
+**Przykład.** Po otwarciu formularza narzędzie nie wykryło problemów z komunikatami o błędach. Na tym etapie komunikaty nie były jeszcze wyświetlane. Osoba oceniająca pomija pole obowiązkowe, próbuje wysłać formularz i sprawdza, czy pojawił się komunikat. Uruchamia analizę ponownie i ustala, czy reguła objęła pole w stanie błędu. Osobno sprawdza, czy użytkownik może odnaleźć komunikat, poprawić dane i kontynuować zadanie.
+
+### 5.4. Łączenie sposobów pozyskiwania informacji
+
+Skanowanie pomaga rozpoznać powtarzalność zjawiska. Analiza wybranego stanu pozwala sprawdzić przypadki pomijane przez skaner. Informacje z rzeczywistego korzystania pomagają odnaleźć inne ważne warianty. Organizacja łączy wyniki w zakresie potrzebnym do odpowiedzi na pytanie. Nie musi stosować wszystkich tych sposobów.
 
 ---
 
-## 6. Ustalanie zakresu automatycznych analiz
+## 6. Ustalanie zakresu automatycznej analizy
 
-Przed rozpoczęciem automatycznej analizy organizacja powinna ustalić:
+Przed analizą organizacja ustala, jakiej informacji potrzebuje, w której wersji rozwiązania i jak zamierza wykorzystać wynik. Po analizie porównuje zakres planowany z wykonanym. W tym celu korzysta z raportu, wykazu przebadanych obiektów, zapisów wykonania i informacji o pominięciach.
 
-- jej cel;
-- rozwiązanie i obiekty objęte analizą;
-- oczekiwany rodzaj informacji;
-- sposób wykorzystania wyników;
-- potrzebę powtarzania analizy;
-- sposób dokumentowania i utrzymywania wyników.
+| Wymiar | Co sprawdzić w wynikach analizy |
+|---|---|
+| Wymagania | Które reguły były włączone, które rzeczywiście wykonano i jaką część wymagania pozwalają ocenić? |
+| Funkcjonalny | Do jakich etapów zadania dotarło narzędzie? Czy objęło przejścia, powrót po błędzie i potwierdzenie zakończenia? |
+| Strukturalny | Jakie obiekty, warianty i stany przeanalizowano? Które pominięto, przekierowano lub wielokrotnie policzono? |
+| Użytkowy | Czy analizowane przypadki obejmują sytuacje osób napotykających bariery, również przed rozpoczęciem zadania? Jakie ważne, choć rzadkie sytuacje pozostały poza obserwacją? |
+| Środowiska użytkowania | W jakiej konfiguracji wykonano analizę? Czy rzeczywiście użyto danego sposobu obsługi lub technologii wspomagającej? |
 
-Przy interpretowaniu zakresu automatycznej analizy należy uwzględniać różne rodzaje pokrycia rozwiązania.
+Jeżeli treść zależy od uprawnień, osoba oceniająca odnotowuje rolę użytkownika i stan sesji, np. „wnioskodawca po zalogowaniu” lub „sesja wygasła”. Ten sam adres może prowadzić do innych funkcji dla wnioskodawcy i pracownika rozpatrującego wniosek. Do rozróżnienia tych przypadków wystarczy opis roli bez identyfikowania konkretnej osoby.
 
-- **Pokrycie strukturalne**: określa, jakie strony, ekrany, dokumenty, komponenty i inne obiekty zostały objęte analizą.
-- **Pokrycie funkcjonalne**: określa, jakie funkcje, procesy użytkownika i stany interfejsu zostały osiągnięte podczas analizy.
-- **Pokrycie użytkowe**: określa, jakie rzeczywiście wykorzystywane części rozwiązania zostały objęte obserwacją.
-- **Pokrycie środowisk użytkowania**: określa, w jakich urządzeniach, systemach, przeglądarkach, konfiguracjach i innych środowiskach wykonano analizy.
-- **Pokrycie wymagań**: określa, jakie wymagania dostępności mogą być sprawdzane za pomocą zastosowanych reguł automatycznych.
+**Przykład.** Raport wykazuje odwiedzenie 30 adresów wymagających logowania. Po wygaśnięciu sesji pod każdym adresem narzędzie otrzymało ten sam ekran logowania. Wyniki dotyczą tego ekranu. Nie potwierdzają sprawdzenia żadnej z 30 chronionych stron.
 
-Duży zakres automatycznego skanowania nie oznacza dużego zakresu oceny zgodności.
+Gdy raport nie pozwala ustalić, co rzeczywiście sprawdzono, osoba korzystająca z wyników prosi wykonawcę o wyjaśnienie lub wykonuje próbę na wybranym obiekcie. Do czasu wyjaśnienia wskazuje, dla jakiego zakresu brakuje podstaw do wnioskowania.
 
-Informacja, że narzędzie przeanalizowało wszystkie lub większość stron rozwiązania, nie oznacza, że oceniono wszystkie istotne funkcje, stany interfejsu, środowiska użytkowania ani wymagania dostępności.
+Zasady określania zakresu konkretnej oceny opisuje załącznik [Profile i zakres ocen stanu dostępności i zgodności](profile-i-zakres-ocen-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
-## 7. Interpretowanie i porządkowanie wyników
+## 7. Interpretowanie wyników
 
-### 7.1. Analizowanie wyników
+### 7.1. Znaczenie wyniku
 
-Wyniki automatycznych analiz powinny być interpretowane odpowiednio do sposobu działania narzędzia, rodzaju zastosowanej reguły oraz celu analizy.
+Nazwy kategorii różnią się między narzędziami. Osoba oceniająca sprawdza opis reguły i materiał, którego dotyczy wskazanie. Poniższe sytuacje pomagają dobrać dalszą czynność.
 
-Organizacja powinna rozróżniać:
+| Sytuacja | Uzasadniony wniosek i dalsza czynność |
+|---|---|
+| Reguła stwierdziła brak atrybutu alt w konkretnym elemencie img. Raport zawiera kod tego elementu w badanym stanie. | Można potwierdzić brak atrybutu w tym stanie. Ocenę znaczenia obrazu i spełnienia właściwego wymagania oprzeć na informacjach potrzebnych dla danego przypadku. |
+| Narzędzie oznaczyło tekst alternatywny jako potencjalnie niewłaściwy. | Porównać opis z funkcją obrazu i treścią otoczenia. Do czasu sprawdzenia zachować wskazanie jako sygnał. |
+| Reguła potwierdziła obecność atrybutu alt. | Ustalono obecność atrybutu. Jego wartość może być pusta lub nieodpowiednia do funkcji obrazu. |
+| Reguła nie znalazła obiektów, do których się odnosi. | Ustalić, czy takich obiektów rzeczywiście nie ma w ocenianym zakresie, czy narzędzie nie osiągnęło potrzebnego stanu. |
+| Reguła objęła właściwy element i zakończyła sprawdzenie bez wykrycia naruszenia. | Można podać, że w badanym stanie reguła nie wykryła naruszenia sprawdzanego warunku. |
+| Regułę wyłączono lub jej wykonanie przerwano. | Brakuje wyniku dla niesprawdzonego zakresu. Ustalić, czy trzeba powtórzyć sprawdzenie lub użyć innej metody. |
+| Raport pokazuje tylko wskazania oznaczone jako najpoważniejsze. | Sprawdzić dane przed filtrowaniem. Ukryte wskazania mogą nadal występować. |
+| Nie ma raportu z oczekiwanej analizy albo widać jedynie starszy raport. | Wyjaśnić przerwę zgodnie z § 4.3. Do tego czasu wskazać datę i ograniczenia dostępnych ustaleń. |
+| Wskazanie jest sprzeczne z obserwacją użytkownika lub wynikiem innej próby. | Porównać stan, wersję, warunki i zakres obu sprawdzeń. Jeśli wynik narzędzia okazał się błędny, zachować powód odrzucenia dla danego przypadku. |
 
-- **problem potwierdzony**: wynik dostarcza wystarczających podstaw do stwierdzenia występowania problemu.
-- **potencjalny problem wymagający weryfikacji**: narzędzie wykryło cechę wskazującą na możliwość występowania problemu, ale jego potwierdzenie wymaga oceny człowieka.
-- **Informację wspierającą ocenę**: wynik nie przesądza o występowaniu problemu, ale dostarcza informacji przydatnej podczas wykonywania scenariusza testu lub innej analizy.
-- **Wynik błędny lub nieprzydatny**: wynik jest fałszywym alarmem, wynika z ograniczeń narzędzia albo nie ma znaczenia dla celu prowadzonej analizy.
+Brak wskazań można interpretować dopiero po ustaleniu, czy reguła miała zastosowanie, została wykonana na właściwym obiekcie i mogła wykryć poszukiwany problem. Jeżeli reguła sprawdza tylko jeden warunek, wynik odnosi się do tego warunku.
 
-Klasyfikacje i nazwy wyników stosowane przez konkretne narzędzia mogą różnić się od klasyfikacji przyjętej przez organizację.
+### 7.2. Grupowanie i analizowanie wyników
 
-### 7.2. Agregowanie wyników
+Każdego komunikatu wygenerowanego przez narzędzie nie traktuje się automatycznie jako odrębnego problemu, obserwacji lub niezgodności.
 
-Organizacja nie powinna automatycznie traktować każdego komunikatu narzędzia jako odrębnej obserwacji lub niezgodności.
-
-Wyniki należy analizować pod kątem:
+Wyniki analizuje się odpowiednio pod kątem:
 
 - duplikatów;
 - powtarzalnych wystąpień;
 - wspólnych przyczyn;
-- problemów dotyczących jednego komponentu lub szablonu;
-- problemów systemowych;
-- zmian stanu wcześniej rozpoznanych problemów.
+- problemów wynikających z jednego komponentu lub szablonu;
+- problemów wynikających ze sposobu tworzenia treści;
+- zmian wcześniej rozpoznanego stanu.
 
-Setki wystąpień tego samego problemu mogą wymagać naprawienia jednego wspólnego komponentu, zmiany szablonu albo poprawienia procesu tworzenia i publikowania treści.
+Wiele wystąpień może wskazywać jeden wspólny problem wymagający zmiany komponentu, szablonu, sposobu tworzenia treści albo innego rozwiązania wspólnego.
 
-Dlatego wyniki powinny być przekształcane w informacje umożliwiające podjęcie właściwego działania:
+**Przykład.** Na 40 stronach narzędzie wskazało brak dostępnej nazwy przycisku. W 36 przypadkach potwierdzono użycie tej samej wersji nagłówka i tę samą przyczynę. Pozostałe cztery przyciski należą do lokalnych formularzy. Organizacja zachowuje informację o 36 wystąpieniach wspólnego problemu oraz osobno sprawdza cztery pozostałe wskazania. Jednakowy komunikat reguły nie rozstrzyga o wspólnej przyczynie.
 
-> surowe wyniki → grupowanie → analiza → weryfikacja → ustalenie problemu → decyzja → działanie.
-
----
-
-## 8. Wykorzystywanie wyników do oceniania i aktualizowania wiedzy
-
-Wyniki automatycznych analiz mogą wspierać ocenianie stanu dostępności i zgodności.
-
-Mogą służyć do:
-
-- wykonywania scenariuszy testów;
-- wskazywania scenariuszy wymagających wykonania;
-- dostarczania części materiałów dowodowych;
-- wybierania obiektów do dalszej oceny;
-- rozszerzania badanej próbki;
-- identyfikowania obszarów podwyższonego ryzyka;
-- podejmowania ocen doraźnych;
-- planowania kolejnych ocen.
-
-Automatyczne analizy mogą być wykorzystywane we wszystkich profilach ocen.
-
-W profilu wstępnym mogą służyć przede wszystkim do szybkiego rozpoznania problemów i obszarów ryzyka.
-
-W profilu rozszerzonym mogą wspierać analizowanie większej próbki, rozpoznawanie problemów powtarzalnych i systemowych oraz planowanie dalszego rozszerzania zakresu oceny.
-
-W profilu pogłębionym mogą być wykorzystywane specjalistyczne narzędzia, zaawansowane sposoby automatyzacji oraz wyniki wymagające wiedzy eksperckiej.
-
-Wyniki automatycznych analiz mogą być wykorzystywane do aktualizowania rejestru stanu zgodności i dostępności (RSZiD).
-
-Do RSZiD nie powinny być automatycznie przenoszone wszystkie komunikaty generowane przez narzędzie.
-
-Rejestrowane mogą być w szczególności:
-
-- potwierdzone problemy;
-- istotne obserwacje wymagające dalszej oceny;
-- problemy powtarzalne;
-- problemy systemowe;
-- zmiany stanu wymagające decyzji lub działania.
-
-Pełne raporty i zbiory wyników mogą być przechowywane jako materiały dowodowe.
+Przy grupowaniu warto zachować możliwość powrotu do poszczególnych obiektów i wyjątków. Zasady łączenia dowodów i wyznaczania granic wniosku przedstawia załącznik [Przetwarzanie wyników obserwowania i oceniania stanu dostępności i zgodności](przetwarzanie-wynikow-obserwowania-i-oceniania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
-## 9. Wykorzystywanie wyników do podejmowania decyzji i działań
+## 8. Wykorzystywanie wyników podczas oceniania
 
-Wyniki automatycznych analiz powinny dostarczać podstaw do podejmowania decyzji służących zapewnianiu i doskonaleniu dostępności rozwiązania.
+Organizacja może wykorzystywać wyniki automatyczne w ocenach planowych i doraźnych. Sposób ich wykorzystania dobiera do celu oceny.
 
-W zależności od charakteru i znaczenia ustaleń organizacja może zdecydować o:
+W profilu wstępnym mogą wspierać pierwsze uporządkowane rozpoznanie stanu oraz wykrywanie podstawowych problemów możliwych do rozpoznania automatycznego.
 
-- naprawieniu pojedynczego problemu;
-- usunięciu wszystkich rozpoznanych wystąpień problemu;
-- naprawieniu wspólnego komponentu lub szablonu;
-- zmianie sposobu tworzenia albo publikowania treści;
-- zmianie procesu utrzymania lub rozwoju rozwiązania;
-- wykonaniu dodatkowych testów;
-- przeprowadzeniu oceny doraźnej;
-- zaangażowaniu specjalistów lub wykonawcy;
-- modernizacji części rozwiązania;
-- przebudowie rozwiązania;
-- uwzględnieniu problemu w planie dalszego doskonalenia dostępności.
+W profilu rozszerzonym mogą wspierać zwiększanie zakresu rozpoznania, analizowanie większych zbiorów obiektów, rozpoznawanie problemów powtarzalnych oraz aktualizowanie wcześniejszej wiedzy.
 
-Wykrycie problemu nie przesądza o sposobie działania.
+W profilu pogłębionym mogą być stosowane specjalistyczne narzędzia i sposoby automatyzacji odpowiednie do zagadnienia wymagającego pogłębionego rozpoznania.
 
-Przy podejmowaniu decyzji należy uwzględniać również inne dostępne informacje, w szczególności:
+W ocenie doraźnej organizacja dobiera reguły do zgłoszonej trudności lub zmiany. Może skorzystać z analizy automatycznej także w ocenie planowej bez przypisanego profilu. Zakresu pozostałych sprawdzeń nie ogranicza do zagadnień, dla których narzędzie wygenerowało komunikaty.
 
-- wpływ problemu na użytkowników;
-- znaczenie obiektu lub procesu;
-- skalę i powtarzalność problemu;
-- wspólną przyczynę wielu wystąpień;
-- ryzyko wystąpienia problemu w innych obiektach;
-- możliwość i koszt naprawy;
-- planowane zmiany i modernizacje rozwiązania.
-
-Wyniki powinny być przedstawiane i utrzymywane w sposób umożliwiający ich wykorzystanie przez osoby podejmujące decyzje oraz osoby odpowiedzialne za wykonanie działań.
+Do dalszej oceny osoba analizująca raport przekazuje istotne wskazania wraz z ich podstawą, zakresem i informacją o potrzebnym potwierdzeniu. Jeżeli rozpozna zagrożenie wymagające pilnej reakcji, przekazuje je osobie mogącej podjąć działanie jeszcze przed zakończeniem analizy całego raportu. Sposób pilnego reagowania opisuje załącznik [Procedura obserwowania i oceniania stanu dostępności i zgodności](procedura-obserwowania-i-oceniania-stanu-dostepnosci-i-zgodnosci.md) (§ 4.2).
 
 ---
 
-## 10. Weryfikowanie skuteczności działań
+## 9. Sprawdzanie rezultatów działań
 
-Narzędzia automatyczne mogą wspierać sprawdzanie skuteczności wykonanych działań.
+Po zmianie rozwiązania osoba oceniająca wraca do warunków, w których wykryto problem. Ustala kolejno:
 
-Ponowna analiza może służyć do:
+1. Czy sprawdzono właściwą wersję po wdrożeniu zmiany, ten sam element lub jego odpowiednik i stan, w którym występował problem?
+2. Czy zastosowana reguła nadal pozwala wykryć tę cechę i czy została wykonana?
+3. Czy wynik wystarcza do potwierdzenia oczekiwanej zmiany? Co trzeba jeszcze sprawdzić, żeby ocenić rezultat dla użytkownika?
 
-- sprawdzenia, czy wcześniej wykryty problem nadal występuje;
-- wyszukania innych wystąpień tego samego problemu;
-- sprawdzenia skutków zmiany komponentu lub szablonu;
-- wykrywania nowych problemów powstałych wskutek zmiany;
-- wykrywania regresji;
-- obserwowania zmian wyników w czasie.
+Jeżeli celem było usunięcie jednoznacznie wykrywalnej wady, wiarygodny wynik ponownej analizy może wystarczyć do potwierdzenia zmiany tej właściwości. Jeżeli oczekiwany rezultat obejmuje wykonanie zadania, organizacja uwzględnia dowody dotyczące przebiegu tego zadania.
 
-Brak ponownego wykrycia problemu nie zawsze stanowi wystarczające potwierdzenie skuteczności działania.
+**Przykład.** Po zmianie przycisku zatwierdzania pliku reguła potwierdziła obecność dostępnej nazwy. Osoba oceniająca sprawdza, czy nazwa trafnie opisuje działanie przycisku i czy użytkownik może go uruchomić klawiaturą. Jeżeli przycisk nadal nie reaguje, potwierdzona zmiana nazwy nie uzasadnia wniosku o przywróceniu samodzielnego zatwierdzania pliku.
 
-Jeżeli charakter problemu tego wymaga, weryfikację należy uzupełnić odpowiednimi testami manualnymi, funkcjonalnymi lub innymi metodami oceny.
-
-Wyniki weryfikacji powinny być wykorzystywane do:
-
-- potwierdzenia skuteczności działania;
-- ponownego otwarcia problemu;
-- podjęcia dodatkowych działań;
-- aktualizacji wiedzy o stanie rozwiązania.
+Ponowna analiza dostarcza dowodu osobie weryfikującej naprawę. O zakończeniu prac rozstrzyga się po sprawdzeniu przyjętego celu zgodnie z zaleceniem 23 dotyczącym rozwiązywania problemów dostępności cyfrowej. Ocenę skutku dla użytkownika wspiera [Synteza stanu dostępności i zgodności oraz rozpoznawanie potrzeb działania](synteza-stanu-dostepnosci-i-zgodnosci-oraz-rozpoznawanie-potrzeb-dzialania.md).
 
 ---
 
-## 11. Utrzymywanie, wymiana i integrowanie informacji
+## 10. Dokumentowanie, wymiana i wykorzystywanie wyników
 
-### 11.1. Systemy monitorujące jako źródło informacji
+### 10.1. Zachowywanie wyników
 
-Systemy automatycznego monitorowania mogą:
+Narzędzia automatyczne mogą przechowywać wyniki kolejnych analiz, umożliwiać ich porównywanie, grupowanie i filtrowanie oraz przedstawiać informacje o zmianach w czasie.
 
-- utrzymywać historię wyników;
-- wykrywać nowe problemy;
-- śledzić zmiany stanu;
-- grupować wystąpienia;
-- przypisywać statusy;
-- wspierać zarządzanie działaniami;
-- dostarczać wskaźników i trendów.
+Nie oznacza to, że system wykorzystywany do automatycznych analiz musi być miejscem utrzymywania całej wiedzy organizacji o stanie rozwiązania.
 
-Dzięki tym właściwościom mogą pełnić funkcję technicznego komponentu rejestru stanu zgodności i dostępności.
+Organizacja ustala, które informacje pozostają w narzędziu, które są wykorzystywane do aktualizowania dokumentowanej wiedzy o stanie, a które wymagają przekazania do innych osób lub systemów.
 
-System monitorujący nie staje się jednak automatycznie pełnym RSZiD.
+### 10.2. Raportowanie, eksportowanie i integrowanie danych
 
-Wiedza o stanie rozwiązania może pochodzić również z:
+Narzędzia mogą udostępniać wyniki w różny sposób:
 
-- testów manualnych i funkcjonalnych;
-- ocen eksperckich;
-- zgłoszeń użytkowników;
-- badań z użytkownikami;
-- odbiorów;
-- informacji o zmianach;
-- decyzji;
-- działań;
-- materiałów dowodowych.
+- **raportowanie** umożliwia przedstawianie wyników w postaci przeznaczonej przede wszystkim do wykorzystania przez człowieka;
+- **eksportowanie danych** umożliwia dalsze przetwarzanie wyników w ustrukturyzowanej postaci;
+- **integracja systemów** umożliwia automatyczne przekazywanie lub synchronizowanie informacji między narzędziami i systemami.
 
-Organizacja powinna ustalić, w jaki sposób informacje pochodzące z systemów monitorujących są łączone z informacjami z innych źródeł i wykorzystywane w procesie podejmowania decyzji.
+Przy przekazywaniu wyniku organizacja zachowuje w zakresie potrzebnym do jego wykorzystania:
 
-### 11.2. Raportowanie, eksportowanie i integrowanie danych
+- datę, identyfikator analizy, wersję rozwiązania i badaną konfigurację;
+- sposób wyboru obiektów, osiągnięte stany, istotną dla wyniku rolę użytkownika i stan sesji, pominięcia i przyczyny przerw;
+- nazwę i wersję narzędzia, zastosowane reguły, ich wersje lub dostępny opis zmian oraz istotne ustawienia, wyłączenia i filtry;
+- identyfikator obiektu, miejsce wystąpienia, treść wskazania i podstawę umożliwiającą jego sprawdzenie;
+- informację o potwierdzeniu, odrzuceniu lub potrzebie weryfikacji wskazania oraz powiązanie z wcześniejszym wynikiem.
 
-Narzędzia mogą udostępniać wyniki na różne sposoby.
+W prostej sprawie wystarczy odsyłacz do zachowanego wyniku i krótka adnotacja w zadaniu. Przy automatycznym przekazywaniu komunikatów do systemu obsługi zgłoszeń organizacja sprawdza na przykładzie, czy zachowano kontekst i czy kolejne wystąpienia powiązano z właściwą sprawą. Samo zniknięcie komunikatu z kolejnego raportu nie uzasadnia automatycznego zamknięcia sprawy.
 
-- **Raportowanie** polega na przedstawianiu wyników w postaci przeznaczonej przede wszystkim do odczytania przez człowieka.
-- **Eksportowanie danych** polega na udostępnianiu wyników w ustrukturyzowanej postaci umożliwiającej ich dalsze przetwarzanie.
-- **Integracja systemów** umożliwia automatyczne przekazywanie, importowanie lub synchronizowanie informacji.
+Sposób zachowania podstaw ustaleń opisuje załącznik [Dokumentowanie wiedzy o stanie dostępności i zgodności](dokumentowanie-wiedzy-o-stanie-dostepnosci-i-zgodnosci.md).
 
-Możliwość wymiany danych pozwala wykorzystywać wyniki analiz poza systemem, który je wygenerował.
+### 10.3. Porównywanie analiz i interpretowanie trendów
 
-Wyniki mogą być:
+Przed interpretacją różnicy osoba oceniająca sprawdza, co narzędzie liczy, np. komunikaty, pojedyncze wystąpienia, różne reguły lub obiekty z co najmniej jednym wskazaniem. Ustala, czy sposób grupowania, filtrowania i obliczania wyniku pozostał taki sam.
 
-- filtrowane;
-- agregowane;
-- porównywane;
-- łączone z wynikami innych narzędzi;
-- wiązane z obiektami rozwiązania;
-- wykorzystywane do aktualizowania RSZiD;
-- przekazywane do systemów zarządzania zadaniami i działaniami.
+Następnie wyodrębnia zakres wspólny dla obu analiz. Sprawdza obiekty, ich stany, środowiska, wersje reguł i sposób ich wykonania. Ta sama nazwa reguły po aktualizacji narzędzia może oznaczać zmieniony sposób sprawdzania. Jeżeli nie da się ustalić porównywalnego zakresu, organizacja opisuje wyniki osobno. Może też powtórzyć analizę w porównywalnych warunkach, jeżeli ma dostęp do potrzebnych wersji.
 
-Przy wymianie danych należy, na tyle, na ile jest to możliwe, zachowywać informacje pozwalające ustalić:
+**Przykład spadku liczby wskazań.** W pierwszej analizie narzędzie zgłosiło 80 wystąpień na 100 stronach. W drugiej zgłosiło 42 wystąpienia na 70 stronach. Po zmianie logowania skaner utracił dostęp do 30 stron. Jedną z reguł wyłączono. W obu raportach każde wystąpienie przypisano do jednej reguły i strony.
 
-- przedmiot wyniku;
-- źródło;
-- czas wykonania analizy;
-- zastosowane narzędzie i regułę;
-- kontekst i środowisko analizy;
-- powiązanie wyniku z wcześniejszymi informacjami o stanie rozwiązania.
+| Rozłączne grupy wyników | Pierwsza analiza | Druga analiza |
+|---|---|---|
+| Wszystkie wskazania na 30 stronach, do których skaner później nie dotarł | 18 | Brak wyników |
+| Wskazania wyłączonej reguły na 70 wspólnych stronach | 12 | Reguły nie wykonano |
+| Wskazania pozostałych, niezmienionych reguł na tych samych 70 stronach w porównywalnych stanach | 50 | 42 |
 
-### 11.3. Wykorzystywanie wskaźników i trendów
+Spośród 38 wskazań różnicy w sumach raportów 30 pochodzi z zakresu, którego druga analiza nie objęła. **W porównywalnym zakresie liczba wskazań zmalała z 50 do 42.** Nie wiadomo jeszcze, ile problemów usunięto. Przykładowo mogło zniknąć dziesięć wcześniejszych wskazań, a pojawić się dwa nowe.
 
-Systemy monitorujące mogą generować:
+Osoba oceniająca porównuje wystąpienia w tych samych miejscach, sprawdza, czy zmienił się kod lub treść, i weryfikuje przyczyny zniknięcia wskazań. Osobno ustala, jak odzyskać możliwość analizy 30 stron i czy potrzebną wiedzę o właściwości objętej wyłączoną regułą można uzyskać inną metodą.
 
-- wyniki punktowe;
-- odsetki;
-- liczby wykrytych problemów;
-- liczby obiektów z problemami;
-- trendy;
-- porównania.
+**Te same strony, inne elementy.** Gdyby z jednej ze wspólnych stron usunięto sekcję z ośmioma przyciskami, których dotyczyły wskazania, mogłoby to wyjaśnić cały spadek z 50 do 42. Trzeba wówczas ustalić, czy użytkownik nadal ma dostęp do potrzebnej funkcji. Jeżeli po zmianie szablonu przycisk otrzymał inny identyfikator, warto porównać jego funkcję, położenie i kontekst. To samo wystąpienie może być w raporcie oznaczone jednocześnie jako usunięte pod starym identyfikatorem i nowe pod zmienionym.
 
-Wskaźniki te mogą służyć do obserwowania zmian i porównywania wyników uzyskanych przy zastosowaniu tej samej metody.
+Utrata zasięgu skanu oznacza brak nowego wyniku dla pominiętych obiektów. Organizacja sprawdza, czy wcześniejsze ustalenia i inne źródła nadal wystarczają do decyzji. Jeżeli nie wystarczają, wskazuje, jakiej informacji brakuje i do kiedy trzeba ją uzyskać.
 
-Nie powinny być traktowane jako samodzielna miara dostępności lub zgodności rozwiązania.
-
-Na porównywalność wyników mogą wpływać zmiany:
-
-- zakresu analizy;
-- zestawu reguł;
-- wersji narzędzia;
-- struktury rozwiązania;
-- sposobu korzystania z rozwiązania;
-- środowisk wykonywania analiz.
+Wyniki punktowe i procentowe można wykorzystywać do śledzenia zmian w zakresie, w którym znane są zasady ich obliczania. Nie wyrażają same przez się stopnia dostępności ani zgodności rozwiązania. Informację o utracie lub rozszerzeniu zasięgu analiz organizacja uwzględnia zgodnie z załącznikiem [Analizowanie i rozwijanie zakresu rozpoznania stanu dostępności i zgodności](analiza-zakresu-rozpoznania-stanu-dostepnosci-i-zgodnosci.md).
 
 ---
 
-## 12. Dobór i rozwijanie sposobu wykorzystania narzędzi
+## 11. Dobór narzędzi i sposobu ich wykorzystania
 
-Organizacja powinna dobierać narzędzia i sposoby ich wykorzystywania odpowiednio do decyzji i działań, które chce wspierać za pomocą automatyzacji.
+Narzędzie dobiera się odpowiednio do informacji, które organizacja potrzebuje uzyskiwać, oraz sposobu ich późniejszego wykorzystania.
 
-Przed wyborem narzędzia należy ustalić:
+O przydatności narzędzia decydują między innymi
 
-- jakie informacje są potrzebne;
-- jakie rozwiązania i obiekty powinny być analizowane;
-- jakie problemy organizacja chce wykrywać;
-- jak często potrzebne są analizy;
-- czy potrzebne jest utrzymywanie historii wyników;
-- czy potrzebne jest obserwowanie rzeczywistego korzystania i środowisk użytkowników;
-- w jaki sposób wyniki będą wykorzystywane podczas oceniania;
-- w jaki sposób wyniki będą przekazywane osobom odpowiedzialnym za decyzje i działania;
-- czy dane powinny być wymieniane z innymi systemami.
-
-Przy ocenie przydatności narzędzia należy uwzględniać w szczególności:
-
+- rodzaje i technologie obsługiwanych rozwiązań;
 - zakres wykonywanych analiz;
-- obsługiwane rodzaje rozwiązań i technologii;
 - sposób pozyskiwania informacji;
-- możliwy zakres pokrycia rozwiązania;
-- możliwość wykonywania analiz w różnych środowiskach;
+- rodzaje reguł i wiarygodność generowanych wyników;
+- możliwy zakres strukturalny i funkcjonalny analizy;
+- możliwość wykonywania analiz w odpowiednich środowiskach;
 - możliwość powtarzania analiz;
-- utrzymywanie historii wyników;
-- grupowanie problemów;
-- wspieranie zarządzania działaniami;
+- możliwość porównywania wyników;
+- sposób prezentowania i grupowania wyników;
 - możliwość eksportowania danych;
-- dostępność API i innych mechanizmów integracji;
-- zakres metadanych przekazywanych wraz z wynikami;
-- możliwość współpracy z RSZiD i innymi systemami organizacji;
+- mechanizmy integracji z innymi narzędziami i systemami;
+- zakres informacji zachowywanych wraz z wynikami;
 - dostępność narzędzia dla osób, które mają się nim posługiwać.
 
-Systemy automatycznego monitorowania mogą być rozwijane od narzędzi wykrywających problemy w kierunku platform wspierających zarządzanie stanem dostępności.
+Znaczenie poszczególnych cech zależy od zamierzonego sposobu wykorzystania narzędzia. Narzędzie przeznaczone do doraźnego sprawdzania pojedynczych obiektów nie musi zapewniać tych samych funkcji co rozwiązanie wykorzystywane do regularnego analizowania dużego zbioru zasobów.
 
-Mogą być wzbogacane o funkcje:
+### 11.1. Sprawdzenie przydatności narzędzia i reguły
 
-- gromadzenia wyników z różnych źródeł;
-- dokumentowania obserwacji;
-- przechowywania wyników testów manualnych;
-- wiązania informacji z materiałami dowodowymi;
-- oceniania wpływu problemów;
-- dokumentowania decyzji;
-- planowania i śledzenia działań;
-- przypisywania odpowiedzialności;
-- weryfikowania skuteczności działań.
+Osoba oceniająca może porównać raporty z analizy formularza przed wywołaniem błędu i po jego wywołaniu. Sprawdza, czy potrafi rozpoznać oba stany, odtworzyć wynik i wyjaśnić ewentualne pominięcie.
 
-Systemy takie mogą ewoluować w kierunku monitorów dostępności cyfrowej.
+**Próba przydatności reguły.** Jeżeli organizacja zamierza wykrywać brak atrybutu `alt`, wybiera regułę sprawdzającą właśnie obecność tego atrybutu. Przygotowuje dwa warianty tego samego obrazu informacyjnego w tej samej treści. W pierwszym pomija atrybut, w drugim podaje go z opisem obrazu. Pozostałe warunki zachowuje bez zmian.
 
-Możliwy jest również odwrotny kierunek rozwoju: monitor dostępności cyfrowej może integrować się z zewnętrznymi narzędziami automatycznymi albo zostać wyposażony we własne funkcje automatycznej analizy.
+Osoba oceniająca sprawdza, czy reguła objęła oba warianty, wykryła brak w pierwszym i nie zgłosiła tego samego braku w drugim. Jeśli raport przedstawia tylko naruszenia, sprawdza w danych wykonania, czy drugi wariant rzeczywiście objęto analizą. Gdy nie może tego ustalić, zaznacza ograniczenie próby. Wynik dotyczy badanej reguły i tych warunków. Nie przesądza o trafności opisu obrazu ani wiarygodności innych reguł. Po istotnej zmianie reguły lub narzędzia warto powtórzyć odpowiednią próbę.
 
-Niezależnie od zastosowanego rozwiązania technicznego celem jest stworzenie mechanizmu, który wspiera organizację w:
+### 11.2. Gdy wykonawca przekazał tylko wynik zbiorczy
 
-> wykrywaniu problemów i zmian → ocenianiu ich znaczenia → podejmowaniu decyzji → realizowaniu działań → weryfikowaniu rezultatów → doskonaleniu dostępności rozwiązania.
+Przed wykorzystaniem wyniku do decyzji zamawiający może poprosić wykonawcę o trzy informacje.
+
+1. Jakie obiekty i stany faktycznie sprawdzono, które pominięto i dlaczego?
+2. Jakie reguły i filtry zastosowano? Jeśli wykonawca porównuje analizy, co zmieniło się od poprzedniego sprawdzenia?
+3. Czy na jednym przykładzie można prześledzić drogę od badanego obiektu i stanu przez wynik reguły do wniosku wykonawcy?
+
+Jeżeli wykonawca podał tylko zmianę wyniku punktowego, a podstaw porównania nie można odtworzyć, organizacja może odnotować zmianę wskaźnika. Do oceny, czy usunięto konkretną barierę, pozyskuje wynik dotyczący tej bariery.
+
+Organizowanie warunków prowadzenia badań, zapewnienie kompetencji i dobór potrzebnego wsparcia omawia zalecenie 26 dotyczące zdolności organizacji do badania dostępności cyfrowej.
 
 ---
 
-## 13. Ograniczenia i najczęstsze błędy
+## 12. Ograniczenia i najczęstsze błędy
 
-Automatyczne analizy mają ograniczony zakres i wymagają świadomego wykorzystywania.
+Przed wykorzystaniem raportu warto sprawdzić, czy wniosek nie wykracza poza to, co potwierdzają wyniki.
 
-Należy unikać w szczególności:
+| Pochopny wniosek | Pytanie sprawdzające |
+|---|---|
+| „Skaner odwiedził wszystkie adresy, więc znamy stan całej usługi”. | Czy dotarł do właściwych treści, stanów po interakcji i kolejnych etapów zadania? |
+| „Nie wykryto błędów, więc wymaganie jest spełnione”. | Czy wykonane reguły rozstrzygają o wszystkich warunkach tego wymagania w ocenianym zakresie? |
+| „Każdy komunikat wymaga osobnej naprawy”. | Które komunikaty dotyczą wspólnej przyczyny, a które odrębnych przypadków? |
+| „Użytkownicy nie napotykają trudności, bo z ich wizyt nie ma ostrzeżeń”. | Czy osoby napotykające barierę mogły dotrzeć do miejsca objętego analizą? Czy reguły wykrywają tę trudność? |
+| „Wynik punktowy wzrósł, więc użytkownikom łatwiej wykonać zadanie”. | Co zmieniło się w obliczeniach, zakresie badania i samym przebiegu zadania? |
+| „Wskazanie zniknęło, więc sprawę można zamknąć”. | Czy ponowiono właściwe sprawdzenie i potwierdzono oczekiwany rezultat działania? |
 
-- utożsamiania braku wykrytych problemów z dostępnością rozwiązania;
-- traktowania wyników automatycznych jako pełnej oceny zgodności;
-- zastępowania testów manualnych i funkcjonalnych automatyczną analizą;
-- bezkrytycznego przyjmowania komunikatów narzędzia;
-- rejestrowania każdego komunikatu jako odrębnej niezgodności;
-- braku agregowania problemów powtarzalnych i systemowych;
-- wykonywania analiz bez określonego celu;
-- gromadzenia raportów bez podejmowania decyzji i działań;
-- niewykorzystywania wyników do planowania dalszych ocen;
-- nieustalania faktycznego zakresu monitorowania;
-- utożsamiania liczby przeanalizowanych obiektów z zakresem oceny zgodności;
-- porównywania wyników uzyskanych różnymi metodami lub w nieporównywalnych warunkach;
-- traktowania wyników punktowych jako miary dostępności rozwiązania;
-- angażowania pracy eksperckiej do ręcznego wyszukiwania problemów, które mogą być efektywnie wykrywane automatycznie;
-- ograniczania oceniania do problemów możliwych do wykrycia automatycznie;
-- pozostawiania wyników w systemie monitorującym bez powiązania ich z procesem oceniania, podejmowania decyzji i realizowania działań.
+Po analizie odbiorca wyników wie, co można wykorzystać bez dalszych sprawdzeń, co wymaga potwierdzenia i jakie istotne obszary pozostają poza zasięgiem narzędzia.
 
-Największą wartość narzędzia automatyczne zapewniają wtedy, gdy są częścią trwałego procesu, w którym informacje o problemach i zmianach stanu rozwiązania są wykorzystywane do podejmowania działań, sprawdzania ich skuteczności i systematycznego doskonalenia dostępności.
+---
