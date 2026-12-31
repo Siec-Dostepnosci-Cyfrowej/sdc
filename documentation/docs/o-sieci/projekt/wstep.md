@@ -29,6 +29,7 @@ To ogromne wyzwanie, zwłaszcza że uczestniczymy w Sieci jako **wolontariusze**
 ## Jak pracujemy
 
 ### Spotkania plenarne
+
 Raz w miesiącu organizujemy **spotkania całej Sieci**, na których:
 - przedstawiamy sposoby rozwiązania problemów wdrażania dostępności cyfrowej:
   - opisy praktyk stosowanych w różnych organizacjach w Polsce i na świecie

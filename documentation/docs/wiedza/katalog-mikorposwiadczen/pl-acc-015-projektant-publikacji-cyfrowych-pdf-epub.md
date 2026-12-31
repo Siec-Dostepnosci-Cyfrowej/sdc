@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady projektowania dostępnych publikacji cyfrowych,  
 - rozumie różnice między formatami PDF i ePUB oraz ich znaczenie dla dostępności,  
 - zna wymagania standardów PDF/UA, WCAG i EN 301 549,  
 - rozumie proces przygotowania publikacji od projektu do publikacji.  
 
 ### Umiejętności  
+
 - projektuje dostępne publikacje cyfrowe,  
 - stosuje strukturę i semantykę dokumentu,  
 - przygotowuje poprawne eksporty PDF/UA i ePUB,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - testuje i optymalizuje publikacje pod kątem dostępności.  
 
 ### Kompetencje społeczne  
+
 - dba o jakość i dostępność publikacji cyfrowych,  
 - współpracuje z zespołami redakcyjnymi i technicznymi,  
 - wspiera inne osoby w stosowaniu zasad dostępności,  

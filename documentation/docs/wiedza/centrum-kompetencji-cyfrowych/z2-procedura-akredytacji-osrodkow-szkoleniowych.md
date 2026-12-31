@@ -13,6 +13,7 @@ wersja_robocza: true
 ---
 
 ## Metryczka przykładowa
+
 **Data opracowania:** 2025-11-08  
 **Wersja:** 1.0  
 **Opracował:** Zespół ds. Mikropoświadczeń i Certyfikacji CKDC  

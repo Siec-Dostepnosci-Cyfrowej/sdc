@@ -296,7 +296,7 @@ Decyzje dotyczące dokumentów powinny być dokumentowane w rejestrze albo innym
 
 ## 6. Jak oceniać „niezbędność” dokumentów?
 
-### Dokument zwykle jest niezbędny, gdy:
+### Dokument zwykle jest niezbędny, gdy
 
 - użytkownicy potrzebują go do załatwienia sprawy;
 - zawiera aktualne formularze albo procedury;
@@ -307,7 +307,7 @@ Decyzje dotyczące dokumentów powinny być dokumentowane w rejestrze albo innym
 
 ---
 
-### Dokument może być zbędny, gdy:
+### Dokument może być zbędny, gdy
 
 - jest nieaktualny;
 - został zastąpiony nową wersją;

@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna przepisy krajowe i europejskie dotyczące dostępności cyfrowej,  
 - rozumie zasady organizacji systemu zapewniania dostępności,  
 - zna metody planowania, monitorowania i oceny dostępności,  
 - rozumie rolę kompetencji, procesów i odpowiedzialności w organizacji.  
 
 ### Umiejętności  
+
 - planuje i koordynuje działania w zakresie dostępności cyfrowej,  
 - organizuje współpracę między zespołami,  
 - monitoruje poziom dostępności i inicjuje działania naprawcze,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - wspiera wdrażanie polityki dostępności w organizacji.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie za funkcjonowanie systemu dostępności,  
 - współpracuje z różnymi interesariuszami,  
 - wspiera rozwój kompetencji w organizacji,  

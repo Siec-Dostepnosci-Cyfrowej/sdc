@@ -14,6 +14,7 @@ wersja_robocza: true
 
 
 ## Metryczka przykładowa
+
 - **Wersja:** 1.0  
 - **Data zatwierdzenia:** 2025-11-08  
 - **Opracował:** Zespół ds. Mikropoświadczeń i Certyfikacji CKDC  
@@ -72,12 +73,15 @@ Polityka certyfikacji CKDC została opracowana w oparciu o:
 ## 6. Procedura certyfikacji
 
 ### 6.1. Zgłoszenie kandydata
+
 Kandydat ubiegający się o mikropoświadczenie składa wniosek zawierający dane osobowe, wskazanie obszaru kompetencji oraz oświadczenie o zgodzie na przetwarzanie danych.
 
 ### 6.2. Uczestnictwo w szkoleniu lub walidacji
+
 Kandydat uczestniczy w szkoleniu akredytowanym przez CKDC lub przedstawia dowody nabytych kompetencji (portfolio, próbki pracy).
 
 ### 6.3. Ocena kompetencji
+
 Ocena prowadzona jest przez zespół egzaminatorów CKDC zgodnie z kryteriami efektów uczenia się.  
 Ocena obejmuje:
 - analizę dokumentacji,  
@@ -85,6 +89,7 @@ Ocena obejmuje:
 - rozmowę ewaluacyjną (jeśli dotyczy).
 
 ### 6.4. Wydanie mikropoświadczenia
+
 Po pozytywnej ocenie kandydatowi wydawane jest mikropoświadczenie w formacie **Europass Digital Credential (JSON-LD)**, które zawiera:
 - nazwę poświadczenia,  
 - opis efektów uczenia się,  
@@ -93,6 +98,7 @@ Po pozytywnej ocenie kandydatowi wydawane jest mikropoświadczenie w formacie **
 - identyfikator cyfrowy i dane wydawcy.
 
 ### 6.5. Rejestracja i archiwizacja
+
 Wszystkie wydane mikropoświadczenia są rejestrowane w systemie CKDC i archiwizowane przez okres co najmniej 10 lat.
 
 ---
@@ -147,6 +153,7 @@ Zmiany w polityce wprowadzane są w drodze decyzji Dyrektora CKDC po konsultacji
 ---
 
 ### Załączniki
+
 1. Opis koncepcyjny Centrum Kompetencji Dostępności Cyfrowej  
 2. Wykaz mikropoświadczeń CKDC  
 3. Procedura akredytacji ośrodków szkoleniowych  

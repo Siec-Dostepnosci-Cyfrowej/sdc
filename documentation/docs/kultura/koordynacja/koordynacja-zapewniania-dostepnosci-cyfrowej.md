@@ -25,6 +25,7 @@ Organizacja zapewnia koordynację działań służących projektowaniu, wprowadz
 ## 3. Rekomendacje
 
 ### 3.1. Cel i zakres koordynacji
+
 Celem koordynacji zapewniania dostępności cyfrowej jest projektowanie, wprowadzanie i utrwalanie w sposobie funkcjonowania organizacji zmian, które umożliwiają trwałe i skuteczne zapewnianie dostępności cyfrowej.
 
 Koordynacja obejmuje działania prowadzone w różnych procesach i obszarach organizacji, których współdziałanie jest potrzebne do osiągnięcia tego celu. Dotyczy zarówno zmian w sposobie funkcjonowania organizacji, jak i działań służących osiąganiu i utrzymywaniu dostępności treści, usług i rozwiązań cyfrowych.

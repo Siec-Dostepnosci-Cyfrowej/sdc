@@ -15,6 +15,7 @@ wersja_robocza: true
 
 
 ## ✅ Lista kontrolna dla grafik (w tym grafik animowanych, np. *.gif)
+
 - [ ] Każda grafika ma **opis alternatywny (alt)**, który jest zrozumiały i opisuje funkcję lub treść obrazu.
 - [ ] Grafiki dekoracyjne oznaczone jako `role="presentation"` lub z pustym alt (`alt=""`).
 - [ ] Tekst w grafice nie jest jedynym sposobem przekazania informacji (zapewniona wersja tekstowa).
@@ -24,6 +25,7 @@ wersja_robocza: true
 ---
 
 ## ✅ Lista kontrolna dla plików tekstowych (PDF, DOCX)
+
 - [ ] Dokument ma prawidłową **strukturę nagłówków** (H1, H2, H3), zgodną z hierarchią treści.
 - [ ] Tekst jest **czytelny i prosty**, bez zbędnych ozdobników.
 - [ ] Plik PDF zawiera **warstwę tekstową** (nie jest obrazem).
@@ -34,6 +36,7 @@ wersja_robocza: true
 ---
 
 ## ✅ Lista kontrolna dla multimediów (audio, wideo, podcasty) - transkrypcja
+
 - [ ] Transkrypcja przygotowana jest w języku oryginału.
 - [ ] Dźwięki opisane są w kolejności takiej, jak na nagraniu
 - [ ] Zamieszczenie w nawiasie kwadratowym nazwy mówcy, jeśli w nagraniu jest więcej niż jeden.
@@ -45,6 +48,7 @@ wersja_robocza: true
 ---
 
 ## ✅ Lista kontrolna dla multimediów (audio, wideo, podcasty) - napisy rozszerzone
+
 - [ ] Napisy przygotowane są w języku oryginału.
 - [ ] Napisy - najlepiej w oddzielnym pliku .srt - zawierającym kody czasowe, synchronizujące napis z dźwiękiem.
 - [ ] Pojedynczy wers napisu zawiera ok. 40 znaków.
@@ -63,6 +67,7 @@ wersja_robocza: true
 ---
 
 ## ✅ Lista kontrolna dla multimediów (audio, wideo, podcasty) - audiodeskrypcja
+
 - [ ] Istnieje audiodeskrypcja dla materiałów wideo, jeśli zawierają istotne elementy wizualne ważne dla kontekstu prezentowanej treści.
 - [ ] Audiodeskrypcja przygotowana jest w języku oryginału.
 - [ ] Audiodeskrypcja czytana jest przez lektora innego niż ten, który wypowiada się w oryginalnej ścieżce dźwiękowej.

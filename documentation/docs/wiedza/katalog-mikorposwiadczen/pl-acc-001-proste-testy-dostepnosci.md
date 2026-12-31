@@ -75,17 +75,20 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna podstawowe zasady dostępności treści internetowych,  
 - rozumie znaczenie kluczowych elementów strony (nagłówki, linki, alternatywy),  
 - zna cel i zakres prostych testów dostępności (Easy Check).  
 
 ### Umiejętności  
+
 - wykonuje prosty przegląd dostępności strony według listy kontrolnej,  
 - identyfikuje podstawowe błędy dostępności,  
 - korzysta z prostych narzędzi testowych,  
 - przygotowuje krótkie i zrozumiałe podsumowanie wyników.  
 
 ### Kompetencje społeczne  
+
 - działa zgodnie z ustaloną procedurą,  
 - zgłasza problemy w sposób jasny i uporządkowany,  
 - wspiera działania na rzecz poprawy dostępności,  
