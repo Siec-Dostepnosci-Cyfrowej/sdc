@@ -3,12 +3,16 @@ id: dostepnosc-cyfrowa-w-umowach-utrzymania-i-rozwoju
 title: Dostępność cyfrowa w umowach utrzymania i rozwoju
 sidebar_label: "Dostępność cyfrowa w umowach utrzymania i rozwoju"
 sidebar_position: 5
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Cezary Tomczyk
 data_zgloszenia: 30 marca 2026 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z3 do Opracowania zalecenia do Opracowania zalecenia 23: Rozwiązywanie problemów dostępności cyfrowej.
+:::
 
 ## 1. Wskazówki dla zamawiającego
 
@@ -36,4 +40,8 @@ Po wdrożeniu poprawki wykonawca przekazuje informację o zakresie i dacie zmian
 
 ---
 
-**Nota redakcyjna**: Materiał opracowano na podstawie projektów Cezarego Tomczyka. W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.
+## Informacja o opracowaniu
+
+Materiał opracowano na podstawie projektów źródłowych Cezarego Tomczyka.
+
+W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.

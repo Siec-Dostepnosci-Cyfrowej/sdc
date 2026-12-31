@@ -3,13 +3,16 @@ id: odpowiedzialnosc-i-zdolnosc-naprawcza
 title: Odpowiedzialność i zdolność naprawcza
 sidebar_label: Zdolność naprawcza
 sidebar_position: 4
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku
+Załącznik Z2 do Opracowania zalecenia do Opracowania zalecenia 23: Rozwiązywanie problemów dostępności cyfrowej.
+:::
 
 ## 1. Przegląd możliwości wykonania prac
 
@@ -43,4 +46,8 @@ Po zmianie wykonawcy, zakończeniu wsparcia lub zmianie personelu można przepro
 
 ---
 
-**Nota redakcyjna**: Materiał opracowano na podstawie projektów Cezarego Tomczyka. W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.
+## Informacja o opracowaniu
+
+Materiał opracowano na podstawie projektów źródłowych Cezarego Tomczyka.
+
+W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.

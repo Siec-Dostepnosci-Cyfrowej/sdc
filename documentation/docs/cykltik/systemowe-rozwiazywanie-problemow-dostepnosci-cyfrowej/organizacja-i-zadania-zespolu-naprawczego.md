@@ -3,13 +3,17 @@ id: organizacja-i-zadania-zespolu-naprawczego
 title: Organizacja i zadania zespołu odpowiedzialnego za rozwiązywanie problemów dostępności cyfrowej
 description: Załącznik pomaga organizacji ustalić, kto koordynuje naprawy, podejmuje decyzje, wykonuje prace i potwierdza ich skuteczność oraz jak zorganizować współdziałanie tych osób.
 sidebar_label: Zespół naprawczy
-sidebar_position: 5
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+sidebar_position: 6
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Cezary Tomczyk, Stefan Wajda
 data_zgloszenia: 30 marca 2026 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z4 do Opracowania zalecenia do Opracowania zalecenia 23: Rozwiązywanie problemów dostępności cyfrowej.
+:::
 
 ## 1. Cel i zastosowanie załącznika
 
@@ -229,5 +233,8 @@ Poniższą kartę można wykorzystać podczas uzgadniania współpracy lub przeg
 
 ---
 
+## Informacja o opracowaniu
 
-**Nota redakcyjna**: Pierwotne opracowanie „Organizacja i zadania zespołu odpowiedzialnego za naprawę problemów dostępności cyfrowej” – Cezary Tomczyk i Stefan Wajda. Nowe opracowanie przygotowano ze wsparciem sztucznej inteligencji.
+Materiał opracowano na podstawie projektu źródłowego autorstwa Cezarego Tomczyka i Stefana Wajdy.
+
+W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.

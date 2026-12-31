@@ -3,12 +3,16 @@ id: postepowanie-z-problemami-dostepnosci-cyfrowej
 title: Postępowanie z problemami dostępności cyfrowej
 sidebar_label: Postępowanie z problemami
 sidebar_position: 3
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
 ostatnia_aktualizacja: 24 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z1 do Opracowania zalecenia do Opracowania zalecenia 23: Rozwiązywanie problemów dostępności cyfrowej.
+:::
 
 ## 1. Prosty zapis pojedynczej naprawy
 
@@ -51,4 +55,8 @@ Jeśli termin upłynął 10 maja, a test przeprowadzono 12 maja, historia wdroż
 
 ---
 
-**Nota redakcyjna**: Materiał opracowano na podstawie projektów Cezarego Tomczyka. W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.
+## Informacja o opracowaniu
+
+Materiał opracowano na podstawie projektów źródłowych Cezarego Tomczyka.
+
+W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.

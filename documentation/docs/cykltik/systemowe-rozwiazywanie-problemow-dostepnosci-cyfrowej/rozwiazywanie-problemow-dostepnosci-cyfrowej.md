@@ -4,10 +4,10 @@ title: Rozwiązywanie problemów dostępności cyfrowej
 description: Organizacja rozwiązuje bieżące problemy dostępności cyfrowej, usuwa nagromadzone bariery i utrzymuje zdolność do skutecznego wykonywania napraw w odpowiednim czasie.
 sidebar_label: Opracowanie zalecenia 23
 sidebar_position: 0
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Cezary Tomczyk
 data_zgloszenia: 24 września 2025 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 

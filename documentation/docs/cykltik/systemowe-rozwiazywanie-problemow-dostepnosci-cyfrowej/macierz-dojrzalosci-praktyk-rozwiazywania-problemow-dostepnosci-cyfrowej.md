@@ -4,12 +4,19 @@ title: Macierz dojrzałości praktyk rozwiązywania problemów dostępności cyf
 description: Macierz pomaga ocenić, jak organizacja usuwa bariery, ogranicza zaległości, utrzymuje zdolność naprawczą i doskonali swoje działanie.
 sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
-tags: [dostępność cyfrowa, kompetencje, bariery, niezgodności, naprawy, prace naprawcze]
+tags: [kompetencje, bariery, niezgodności, naprawy, prace naprawcze, problemy dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
 ostatnia_aktualizacja: 24 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O Macierzy dojrzałości praktyk
+
+Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 23: Rozwiązywanie problemów dostępności cyfrowej.
+
+Macierz dojrzałości praktyk wspiera organizację w ocenie stopnia rozwoju praktyk zapewniania dostępności cyfrowej, rozpoznawaniu obszarów wymagających poprawy oraz planowaniu i ocenianiu skuteczności działań doskonalących.
+:::
 
 ## 1. Przeznaczenie i zakres oceny
 
@@ -48,7 +55,7 @@ Brak incydentów nie wyklucza poziomu 4. Podstawą oceny może być także anali
 
 **Pytanie przewodnie.** Czy organizacja potrafi prześledzić drogę od informacji o barierze do potwierdzenia, że użytkownik może wykonać zadanie?
 
-#### M01. Obejmowanie problemów postępowaniem (3.1–3.2, 3.10, 7)
+#### M01. Obejmowanie problemów postępowaniem (praktyki 3.1–3.2, 3.10, 7)
 
 **Oczekiwany rezultat.** Każdy rozpoznany problem trafia do osoby odpowiedzialnej za dalsze działanie. Organizacja potrafi ustalić, co stało się z informacjami z różnych źródeł.
 
@@ -61,7 +68,7 @@ Brak incydentów nie wyklucza poziomu 4. Podstawą oceny może być także anali
 
 **Przykłady dowodów.** Ustalenie z odbioru powiązane z zadaniem naprawczym. Historia dwóch zgłoszeń dotyczących tej samej bariery, z zachowaniem odrębnych spraw użytkowników.
 
-#### M02. Rozpoznawanie przyczyny i zasięgu (3.3, 3.10)
+#### M02. Rozpoznawanie przyczyny i zasięgu (praktyki 3.3, 3.10)
 
 **Oczekiwany rezultat.** Organizacja ustala, co powoduje barierę, gdzie ona występuje i jaki wynik ma przynieść naprawa.
 
@@ -74,7 +81,7 @@ Brak incydentów nie wyklucza poziomu 4. Podstawą oceny może być także anali
 
 **Przykłady dowodów.** Wykaz formularzy korzystających z wadliwego komponentu wyboru daty. Wynik sprawdzenia wskazujący, w których wersjach komponentu potwierdzono błąd, a które wymagają dalszej oceny.
 
-#### M03. Wykonanie i wdrożenie naprawy (3.3, 3.8–3.10)
+#### M03. Wykonanie i wdrożenie naprawy (praktyki 3.3, 3.8–3.10)
 
 **Oczekiwany rezultat.** Poprawka trafia do wszystkich ustalonych miejsc występowania problemu. Przy częściowym wdrożeniu wiadomo, co pozostało do wykonania, kto za to odpowiada i w jakim terminie.
 
@@ -87,7 +94,7 @@ Brak incydentów nie wyklucza poziomu 4. Podstawą oceny może być także anali
 
 **Przykłady dowodów.** Historia wdrożenia poprawionego menu na witrynie szkoły. Zapis o wcześniejszej wersji menu w BIP i późniejsze potwierdzenie jej aktualizacji.
 
-#### M04. Sprawdzanie skuteczności i zamykanie postępowania (3.8–3.9, 3.10)
+#### M04. Sprawdzanie skuteczności i zamykanie postępowania (praktyki 3.8–3.9, 3.10)
 
 **Oczekiwany rezultat.** Organizacja kończy postępowanie na podstawie sprawdzonego wyniku. Jeśli bariera nadal występuje lub powraca, organizacja podejmuje dalsze działania.
 
@@ -106,7 +113,7 @@ Przy drobnej poprawce jeden wpis może zawierać wszystkie informacje potrzebne 
 
 **Pytanie przewodnie.** Czy podczas obsługi nowych problemów organizacja systematycznie usuwa również wcześniej rozpoznane bariery?
 
-#### M05. Ustalanie, co pozostaje do rozwiązania (3.2, 3.5, 3.9, 3.10)
+#### M05. Ustalanie, co pozostaje do rozwiązania (praktyki 3.2, 3.5, 3.9, 3.10)
 
 **Oczekiwany rezultat.** Organizacja zna zakres, znaczenie i czas utrzymywania się nierozwiązanych problemów. Potrafi wskazać bariery, które nadal występują mimo zakończenia bieżących prac.
 
@@ -119,7 +126,7 @@ Przy drobnej poprawce jeden wpis może zawierać wszystkie informacje potrzebne 
 
 **Przykłady dowodów.** Zestawienie najdłużej utrzymujących się barier z kilku wykazów zadań. Wykaz dokumentów pozostających do poprawienia po zmianie wspólnego szablonu.
 
-#### M06. Ustalanie priorytetów i terminów (3.4, 3.10)
+#### M06. Ustalanie priorytetów i terminów (praktyki 3.4, 3.10)
 
 **Oczekiwany rezultat.** Znaczenie problemu dla użytkowników wpływa na pilność działania i termin rozwiązania. Osoby planujące prace potrafią uzasadnić ich kolejność.
 
@@ -132,7 +139,7 @@ Przy drobnej poprawce jeden wpis może zawierać wszystkie informacje potrzebne 
 
 **Przykłady dowodów.** Decyzja o pilnej naprawie formularza przed zakończeniem naboru. Zapis ustalonego terminu rozwiązania, prognozy dostawcy i daty kolejnej decyzji.
 
-#### M07. Bieżące naprawy i ograniczanie długu dostępności (3.5, 3.10)
+#### M07. Bieżące naprawy i ograniczanie długu dostępności (praktyki 3.5, 3.10)
 
 **Oczekiwany rezultat.** Organizacja usuwa wcześniej rozpoznane bariery i reaguje na bieżące problemy. Rozpoznaje sytuacje, w których napływ nowych zadań uniemożliwia realizację planu.
 
@@ -145,7 +152,7 @@ Przy drobnej poprawce jeden wpis może zawierać wszystkie informacje potrzebne 
 
 **Przykłady dowodów.** Plan poprawiania zaległych dokumentów z uwzględnieniem czasu na bieżące naprawy. Porównanie wyników kolejnych etapów dla tej samej grupy dokumentów i terminowości nowych napraw.
 
-#### M08. Reagowanie na opóźnienia i przeszkody (3.4, 3.7, 3.10)
+#### M08. Reagowanie na opóźnienia i przeszkody (praktyki 3.4, 3.7, 3.10)
 
 **Oczekiwany rezultat.** Zagrożenie terminu lub przeszkoda w wykonaniu naprawy prowadzi do decyzji osoby uprawnionej i sprawdzenia jej wykonania.
 
@@ -166,7 +173,7 @@ Zaległość powstaje po przekroczeniu terminu. Dług dostępności może narast
 
 Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrzne na podstawie umowy** lub **połączyć oba sposoby**. Każdy wariant pozwala osiągnąć każdy poziom dojrzałości. Przy ocenie liczy się możliwość skutecznego wykonania prac. W M10 stosuje się kryteria właściwe dla wybranego wariantu, a przy łączeniu zasobów sprawdza się również współpracę stron.
 
-#### M09. Podział zadań i uprawnień (3.6, 3.10)
+#### M09. Podział zadań i uprawnień (praktyki 3.6, 3.10)
 
 **Oczekiwany rezultat.** Dla każdego rodzaju zmiany wiadomo, kto ją wykona, wdroży i sprawdzi oraz kto podejmie decyzję wykraczającą poza uprawnienia wykonawcy zadania.
 
@@ -179,7 +186,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Uzgodniony podział odpowiedzialności za treści i szablon witryny. Przebieg sprawy pokazujący, jak redaktor uzyskał zgodę na zlecenie zmiany technicznej.
 
-#### M10. Organizacja wykonania napraw (3.6–3.7, 3.10)
+#### M10. Organizacja wykonania napraw (praktyki 3.6–3.7, 3.10)
 
 **Oczekiwany rezultat.** Organizacja skutecznie wykonuje naprawy własnymi zasobami, uzyskuje je na podstawie umowy lub łączy oba sposoby działania.
 
@@ -192,7 +199,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Historia samodzielnej poprawy treści i sprawdzenia jej po publikacji. Postanowienie umowy powiązane ze zleceniem i wynikiem odbioru. Zapis przekazania błędu przez redaktora dostawcy i sprawdzenia wdrożonej poprawki przez redakcję.
 
-#### M11. Dostosowanie możliwości do skali potrzeb (3.5–3.6, 3.10)
+#### M11. Dostosowanie możliwości do skali potrzeb (praktyki 3.5–3.6, 3.10)
 
 **Oczekiwany rezultat.** Organizacja dostosowuje czas pracy, kompetencje, środki i zakres usług do rodzaju oraz skali potrzebnych napraw.
 
@@ -205,7 +212,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Porównanie prac oczekujących na wykonanie z dostępnym czasem specjalistów. Wyniki przeglądu zaległości po zwiększeniu zakresu usług utrzymaniowych.
 
-#### M12. Ciągłość zdolności naprawczej (3.6, 3.10)
+#### M12. Ciągłość zdolności naprawczej (praktyki 3.6, 3.10)
 
 **Oczekiwany rezultat.** Organizacja zachowuje możliwość wykonywania napraw podczas nieobecności pracowników, zmian wykonawców i zmian technologii.
 
@@ -222,7 +229,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Pytanie przewodnie.** Jakie decyzje organizacja podjęła na podstawie wyników prac i po czym poznaje, że przyniosły poprawę?
 
-#### M13. Ocena skuteczności napraw (3.8–3.10)
+#### M13. Ocena skuteczności napraw (praktyki 3.8–3.10)
 
 **Oczekiwany rezultat.** Organizacja ustala, w jakim zakresie naprawy przyniosły oczekiwany i trwały rezultat. Odróżnia usunięcie bariery od innych podstaw zakończenia prac.
 
@@ -235,7 +242,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Zestawienie napraw skutecznych, częściowych i nieskutecznych wraz z wynikami sprawdzeń. Wynik ponownej oceny równoważności wersji alternatywnej po aktualizacji treści.
 
-#### M14. Ocena terminowości i postępu (3.4, 3.9–3.10)
+#### M14. Ocena terminowości i postępu (praktyki 3.4, 3.9–3.10)
 
 **Oczekiwany rezultat.** Organizacja potrafi ocenić, jak długo utrzymują się bariery i czy następuje postęp w ich usuwaniu, również po rozszerzeniu zakresu badań.
 
@@ -248,7 +255,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Porównanie dat rozpoznania, wdrożenia i weryfikacji z terminami rozwiązania. Zestawienie zmian w grupie wcześniej rozpoznanych problemów z oddzielnym wykazaniem nowych ustaleń. Gdy sprawdzenie odbyło się po terminie i brak dowodów wcześniejszej skuteczności, terminowość pozostaje niepotwierdzona.
 
-#### M15. Usuwanie przyczyn powtarzalności i regresji (3.3, 3.8, 3.10)
+#### M15. Usuwanie przyczyn powtarzalności i regresji (praktyki 3.3, 3.8, 3.10)
 
 **Oczekiwany rezultat.** Organizacja usuwa wspólne przyczyny problemów i sprawdza, czy podjęte działania ograniczyły powstawanie podobnych barier oraz pogorszenie dostępności po zmianach.
 
@@ -261,7 +268,7 @@ Organizacja może wykorzystać **własne zasoby**, zapewnić **usługi zewnętrz
 
 **Przykłady dowodów.** Analiza przyczyny ponownego wystąpienia błędu po aktualizacji. Wyniki sprawdzenia kolejnych publikacji po zmianie szablonu. Próba wykazująca, że uzupełniony test odbiorowy wykrywa wcześniej pomijany błąd.
 
-#### M16. Wykorzystywanie wyników do decyzji (3.6–3.7, 3.10)
+#### M16. Wykorzystywanie wyników do decyzji (praktyki 3.6–3.7, 3.10)
 
 **Oczekiwany rezultat.** Wyniki analizy napraw prowadzą do decyzji o zmianach w organizacji pracy. Osoby odpowiedzialne oceniają efekty decyzji i wykorzystują wnioski w kolejnych działaniach.
 
@@ -319,4 +326,8 @@ Kartę można powielić dla wybranych praktyk lub włączyć jej pola do wykorzy
 
 ---
 
-**Nota redakcyjna**: Materiał opracowano na podstawie projektów Cezarego Tomczyka, skonsolidowanych podstaw koncepcyjnych, ich weryfikacji i zalecenia 23 w wersji V07. Macierz opracowano ze wsparciem sztucznej inteligencji.
+## Informacja o opracowaniu
+
+Materiał opracowano na podstawie projektów źródłowych Cezarego Tomczyka, skonsolidowanych podstaw koncepcyjnych, ich weryfikacji i finalnej wersji zalecenia 23. 
+
+W analizie materiałów, weryfikacji koncepcji i redakcji tekstu korzystano ze wsparcia sztucznej inteligencji.
