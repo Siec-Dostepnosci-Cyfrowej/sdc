@@ -160,7 +160,8 @@ Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentat
 - **markdownlint** (`.markdownlint.json`) — to jedyne reguły formatowania MD:
   limit linii wyłączony (MD013 off), kod w blokach z językiem (MD040), tekst alternatywny
   przy obrazach (MD045), dozwolone tagi HTML to `a, img, br, sup, h1, p, details, summary, kbd`
-  (MD033), bez interpunkcji na końcu nagłówków (MD026).
+  (MD033), bez interpunkcji na końcu nagłówków (MD026; kropka dopuszczalna, m.in. przy
+  skrócie „r.”).
 
 ## Site config gotchas
 

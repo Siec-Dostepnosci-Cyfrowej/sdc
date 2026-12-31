@@ -53,6 +53,7 @@ Preferowana forma kontaktu:
 ---
 
 ## B. Opis trudności lub bariery
+
 *(Prosimy opisać, z czym występuje problem. Nie wymagamy informacji medycznych.)*
 
 ........................................................................  
@@ -80,6 +81,7 @@ Preferowana forma kontaktu:
 ## E. Rodzaj potrzebnego dostosowania
 
 ### E.1. Sprzęt i wyposażenie stanowiska
+
 - [ ] monitor większy / regulowany  
 - [ ] klawiatura ergonomiczna  
 - [ ] mysz alternatywna  
@@ -87,6 +89,7 @@ Preferowana forma kontaktu:
 - [ ] inne: ..................................................
 
 ### E.2. Oprogramowanie i technologie wspomagające
+
 - [ ] czytnik ekranu (NVDA / JAWS)  
 - [ ] oprogramowanie powiększające  
 - [ ] rozpoznawanie mowy  
@@ -94,6 +97,7 @@ Preferowana forma kontaktu:
 - [ ] inne: ..................................................
 
 ### E.3. Konfiguracja systemu lub aplikacji
+
 - [ ] większy rozmiar tekstu  
 - [ ] zmiana kontrastu / kolorystyki  
 - [ ] skróty klawiaturowe  
@@ -101,6 +105,7 @@ Preferowana forma kontaktu:
 - [ ] inne: ..................................................
 
 ### E.4. Treści cyfrowe i materiały
+
 - [ ] dostępne dokumenty (Word, PDF/UA)  
 - [ ] napisy / transkrypcje  
 - [ ] audiodeskrypcja  
@@ -108,6 +113,7 @@ Preferowana forma kontaktu:
 - [ ] inne: ..................................................
 
 ### E.5. Organizacja pracy
+
 - [ ] praca zdalna (jeśli możliwe)  
 - [ ] elastyczne godziny  
 - [ ] zmiana sposobu komunikacji  
@@ -127,6 +133,7 @@ Uzasadnienie pilności:
 ---
 
 ## G. Zgody i oświadczenia
+
 - [ ] Oświadczam, że informacje podane we wniosku są zgodne z prawdą.  
 - [ ] Wyrażam zgodę na kontakt w celu doprecyzowania potrzeb.  
 - [ ] (opcjonalnie) Wyrażam zgodę na udział w testach stanowiskowych.

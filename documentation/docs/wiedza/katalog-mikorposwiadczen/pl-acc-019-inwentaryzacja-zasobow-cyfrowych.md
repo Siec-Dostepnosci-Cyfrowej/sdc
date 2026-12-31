@@ -76,18 +76,21 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna podstawowe pojęcia związane z zasobami cyfrowymi i ich dostępnością,  
 - rozumie znaczenie inwentaryzacji dla zarządzania dostępnością,  
 - zna strukturę rejestru zasobów cyfrowych,  
 - zna podstawowe zasady klasyfikacji zasobów.  
 
 ### Umiejętności  
+
 - identyfikuje i ewidencjonuje zasoby cyfrowe,  
 - uzupełnia i aktualizuje dane w rejestrze,  
 - korzysta z narzędzi wspierających inwentaryzację,  
 - przygotowuje dane do dalszych procesów (audyt, monitoring).  
 
 ### Kompetencje społeczne  
+
 - działa systematycznie i dokładnie,  
 - współpracuje z innymi osobami w organizacji,  
 - dba o jakość i kompletność danych,  

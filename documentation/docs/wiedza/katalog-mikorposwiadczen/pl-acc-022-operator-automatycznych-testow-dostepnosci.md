@@ -76,12 +76,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady działania narzędzi do automatycznego testowania dostępności,  
 - zna podstawowe wymagania dostępności (np. WCAG) w kontekście raportów testowych,  
 - rozumie pojęcia związane z klasyfikacją błędów dostępności,  
 - zna ograniczenia automatycznych testów dostępności.  
 
 ### Umiejętności  
+
 - uruchamia testy automatyczne dla stron i serwisów,  
 - analizuje wyniki testów na poziomie ogólnym,  
 - identyfikuje powtarzające się problemy,  
@@ -89,6 +91,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - przekazuje wyniki do dalszej analizy i działań naprawczych.  
 
 ### Kompetencje społeczne  
+
 - działa rzetelnie w przygotowaniu wyników testów,  
 - współpracuje z testerami i zespołem technicznym,  
 - rozumie znaczenie swojej roli w procesie zapewniania dostępności,  

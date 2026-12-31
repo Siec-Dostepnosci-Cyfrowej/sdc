@@ -32,6 +32,7 @@ Model:
 AMM składa się z trzech kluczowych elementów:
 
 ### **Siedem wymiarów:**
+
 1. **Komunikacja**  
 2. **Zarządzanie i kultura organizacyjna**  
 3. **Cykl życia TIK**  
@@ -41,6 +42,7 @@ AMM składa się z trzech kluczowych elementów:
 7. **Wsparcie**
 
 ### **Cztery poziomy dojrzałości:**
+
 - **Reaktywny** – brak działań lub incydentalne działania ad hoc  
 - **Startowy** – dostrzeżono potrzebę, rozpoczęto planowanie  
 - **Integracji** – wdrożono plan działania i podstawowe procesy  
@@ -49,6 +51,7 @@ AMM składa się z trzech kluczowych elementów:
 Poziomy są **kumulatywne** — nie można osiągnąć poziomu wyższego bez spełnienia warunków poziomów niższych.
 
 ### **Punkty dowodowe**  
+
 Dla każdego wymiaru podano zestaw **konkretnych dowodów** świadczących o dojrzałości, np.:
 
 - polityki i procesy,
@@ -78,6 +81,7 @@ AMM to **narzędzie dialogu i planowania**, a nie narzędzie kontroli.
 ## 4. Siedem wymiarów AMM — skrót
 
 ### **1. Komunikacja**
+
 Obejmuje dostępność komunikacji wewnętrznej i zewnętrznej:
 - treści, multimedia, dokumenty,
 - procesy publikacji,
@@ -90,6 +94,7 @@ Dojrzałość oznacza pełną integrację dostępności w komunikacji całej org
 ---
 
 ### **2. Zarządzanie i kultura organizacyjna**
+
 Obejmuje:
 - świadomość dostępności na wszystkich poziomach,
 - rolę kierownictwa,
@@ -102,6 +107,7 @@ Dojrzałość oznacza, że dostępność jest integralną wartością organizacy
 ---
 
 ### **3. Cykl życia TIK**
+
 Dotyczy wszystkich faz procesu TIK:
 - planowanie i projektowanie,
 - badania i koncepcje dostępności,
@@ -115,6 +121,7 @@ Dojrzałość oznacza systemowe uwzględnianie dostępności na każdym etapie c
 ---
 
 ### **4. Wiedza i umiejętności**
+
 Obejmuje:
 - ocenę luk kompetencyjnych,
 - obowiązkowe szkolenia dla ról,
@@ -128,6 +135,7 @@ Dojrzałość oznacza, że kompetencje dostępnościowe są częścią wszystkic
 ---
 
 ### **5. Pracownicy**
+
 Skupia się na:
 - równoprawnym udziale pracowników z niepełnosprawnościami,
 - dostępnych procesach rekrutacji i awansu,
@@ -139,6 +147,7 @@ Dojrzałość oznacza, że ich doświadczenia stają się integralną częścią
 ---
 
 ### **6. Zaopatrzenie**
+
 Dotyczy:
 - dostępności w zamówieniach i kontraktach,
 - wymagania ACR (raportów zgodności z dostępnością),
@@ -150,6 +159,7 @@ Dojrzałość oznacza trwałe i konsekwentne wymaganie dostępności.
 ---
 
 ### **7. Wsparcie**
+
 Dotyczy:
 - dostępnego wsparcia technicznego i obsługi pracowników i odbiorców usług,
 - procedur racjonalnych usprawnień,

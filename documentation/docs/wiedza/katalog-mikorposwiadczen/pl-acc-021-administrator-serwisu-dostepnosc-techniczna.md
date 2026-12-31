@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - rozumie zasady dostępności technicznej serwisów internetowych,  
 - zna wymagania WCAG i EN 301 549 w zakresie implementacji technicznej,  
 - rozumie działanie CMS i jego wpływ na dostępność treści,  
 - zna metody testowania dostępności oraz procesy naprawcze.  
 
 ### Umiejętności  
+
 - publikuje i konfiguruje treści w sposób dostępny,  
 - identyfikuje i usuwa techniczne bariery dostępności,  
 - wykorzystuje narzędzia do testowania dostępności,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - monitoruje realizację działań naprawczych.  
 
 ### Kompetencje społeczne  
+
 - współpracuje z redaktorami, testerami i zespołem IT,  
 - działa odpowiedzialnie za jakość techniczną serwisu,  
 - reaguje na problemy zgłaszane przez użytkowników,  

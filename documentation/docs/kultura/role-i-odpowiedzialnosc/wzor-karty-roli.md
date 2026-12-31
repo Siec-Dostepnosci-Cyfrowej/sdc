@@ -60,22 +60,26 @@ Przykładowo:
 
 #### 3.2. Relacje organizacyjne
 
-##### Rola współpracuje z:
+##### Rola współpracuje z
+
 - 
 - 
 - 
 
-#### Rola wspiera:
+#### Rola wspiera
+
 - 
 - 
 - 
 
-##### Rola otrzymuje wsparcie od:
+##### Rola otrzymuje wsparcie od
+
 - 
 - 
 - 
 
-##### Rola raportuje do:
+##### Rola raportuje do
+
 - 
 
 ---
@@ -99,8 +103,9 @@ Przykład:
 
 Lista typowych działań realizowanych w ramach roli.
 
-Przykład:
+Przykład
 - 
+
 - 
 - 
 

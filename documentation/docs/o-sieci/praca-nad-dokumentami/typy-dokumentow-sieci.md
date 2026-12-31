@@ -18,42 +18,51 @@ Wersja robocza definicji
 ---
 
 ## 1. Projekty zaleceń  
+
 **Projekty zaleceń** to dokumenty przygotowywane przez Sieć Dostępności Cyfrowej z przeznaczeniem do wydania przez **Ministra Cyfryzacji**, **Ministerstwo Cyfryzacji** lub **Wydział Dostępności Cyfrowej**, które kierowane są **do podmiotów publicznych**.
 
 ### Charakterystyka  
+
 - mają charakter **normatywny i kierunkowy**,  
 - przedstawiają **ramowy, kompletny opis systemu zarządzania dostępnością cyfrową**,  
 - definiują **cele**, **zadania**, **procesy**, **procedury**, a w razie potrzeby również **minimalne standardy działania**,  
 - stanowią podstawę dla wdrażania spójnych, powtarzalnych i systemowych rozwiązań w administracji publicznej.
 
 ### Rola  
+
 Określają **co podmioty publiczne powinny wdrożyć**, aby skutecznie zarządzać dostępnością cyfrową i budować kulturę dostępności.
 
 ---
 
 ## 2. Rozwiązania systemowe  
+
 **Rozwiązania systemowe** to dokumenty i materiały opracowywane przez Sieć Dostępności Cyfrowej, które dostarczają podmiotom publicznym **praktycznych sposobów**, **narzędzi** i **instrukcji** wspierających wdrażanie zaleceń Ministra Cyfryzacji.
 
 ### Charakterystyka  
+
 - mają charakter **operacyjny i wdrożeniowy**,  
 - odpowiadają na pytanie **jak w praktyce wdrożyć** wymagania opisane w projektach zaleceń,  
 - obejmują m.in. wzory procedur, formularzy, rejestrów, polityk, testów samooceny, list kontrolnych, schematów procesów, modeli ról, zestawów mikropoświadczeń.
 
 ### Rola  
+
 Dostarczają **gotowych do użycia narzędzi**, które ułatwiają wdrożenie zaleceń i wspierają codzienne działania związane z zapewnianiem dostępności cyfrowej.
 
 ---
 
 ## 3. Opisy praktyk  
+
 **Opis praktyki** to dokumentacja rzeczywistego, sprawdzonego działania realizowanego w podmiocie publicznym, które przyniosło lub przynosi pozytywne efekty w obszarze dostępności cyfrowej i może zostać zakwalifikowane jako **kandydaci do Księgi dobrych praktyk**.
 
 ### Charakterystyka  
+
 - mają charakter **dowodowy i inspiracyjny**,  
 - prezentują rozwiązania wdrożone w praktyce konkretnej organizacji oraz efekty ich stosowania,  
 - pokazują konkretne przykłady organizacyjne, procesowe, kompetencyjne lub techniczne,  
 - podlegają ocenie ekspertów Sieci przed rekomendacją do Księgi dobrych praktyk.
 
 ### Rola  
+
 Ukazują **co rzeczywiście działa**, dostarczając inspiracji oraz potwierdzenia skuteczności rozwiązań systemowych.
 
 ---
@@ -61,12 +70,15 @@ Ukazują **co rzeczywiście działa**, dostarczając inspiracji oraz potwierdzen
 ## Relacje między typami dokumentów
 
 ### Poziom 1 — Projekty zaleceń (normatywny)  
+
 Ustalają ramy systemu, definiują wymagania, procesy, obowiązki i standardy.
 
 ### Poziom 2 — Rozwiązania systemowe (wdrożeniowy)  
+
 Pokazują, jak w praktyce wypełnić wymagania określone w projektach zaleceń.
 
 ### Poziom 3 — Opisy praktyk (dowodowy/inspiracyjny)  
+
 Dokumentują przykłady działań, które przynoszą efekty i mogą być powtarzane w innych podmiotach.
 
 

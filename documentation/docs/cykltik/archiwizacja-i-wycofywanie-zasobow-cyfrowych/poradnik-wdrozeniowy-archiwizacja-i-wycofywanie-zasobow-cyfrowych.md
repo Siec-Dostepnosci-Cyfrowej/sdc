@@ -482,9 +482,11 @@ Organizacja może rozpocząć od wdrożenia pięciu podstawowych elementów:
 ## Przykładowy uproszczony przebieg procesu
 
 ### Krok 1
+
 Identyfikacja treści lub systemu przeznaczonego do wycofania lub archiwizacji.
 
 ### Krok 2
+
 Ocena:
 
 - czy dane należy zachować,
@@ -493,15 +495,19 @@ Ocena:
 - czy istnieją obowiązki przechowywania.
 
 ### Krok 3
+
 Podjęcie i udokumentowanie decyzji.
 
 ### Krok 4
+
 Zabezpieczenie danych i archiwizacja.
 
 ### Krok 5
+
 Poinformowanie użytkowników - jeżeli jest wymagane.
 
 ### Krok 6
+
 Aktualizacja rejestrów i dokumentacji.
 
 ---

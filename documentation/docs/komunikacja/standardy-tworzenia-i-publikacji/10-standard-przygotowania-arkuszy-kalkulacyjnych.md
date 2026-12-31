@@ -208,6 +208,7 @@ Arkusz powinien mieć:
 W przypadku arkuszy wielojęzycznych należy oznaczać zmiany języka w treści arkusza.
 
 ---
+
 ## 12. Eksport i publikacja arkusza
 
 Arkusz powinien być przygotowany w sposób umożliwiający:

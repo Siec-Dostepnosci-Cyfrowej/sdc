@@ -77,12 +77,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania WCAG dotyczące treści internetowych,  
 - rozumie zasady redakcji treści dostępnych cyfrowo,  
 - zna standardy prostego języka i komunikacji włączającej,  
 - rozumie rolę redakcji w systemie zapewniania dostępności.  
 
 ### Umiejętności  
+
 - analizuje treści pod kątem dostępności i jakości,  
 - identyfikuje błędy i ich wpływ na użytkownika,  
 - stosuje listy kontrolne i dobre praktyki redakcyjne,  
@@ -90,6 +92,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - podejmuje decyzje o dopuszczeniu treści do publikacji.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie w procesie zatwierdzania treści,  
 - komunikuje uwagi w sposób jasny i konstruktywny,  
 - współpracuje z autorami i zespołami technicznymi,  

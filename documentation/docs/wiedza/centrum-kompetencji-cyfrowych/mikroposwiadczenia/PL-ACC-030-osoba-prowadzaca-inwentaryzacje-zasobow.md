@@ -58,6 +58,7 @@ Posiadacz poświadczenia potrafi identyfikować, klasyfikować i ewidencjonować
 ## 4. Efekty uczenia się
 
 ### Wiedza
+
 - zna podstawy prawne dotyczące dostępności cyfrowej (Dyrektywa (UE) 2016/2102, EAA, ustawa krajowa);  
 - rozumie znaczenie inwentaryzacji zasobów dla zapewnienia zgodności z przepisami;  
 - zna strukturę i zakres danych gromadzonych w rejestrze zasobów cyfrowych;  
@@ -66,6 +67,7 @@ Posiadacz poświadczenia potrafi identyfikować, klasyfikować i ewidencjonować
 - rozumie zależność między rejestrem zasobów a procesami audytu i raportowania dostępności.
 
 ### Umiejętności
+
 - potrafi samodzielnie wyszukać i zidentyfikować zasoby cyfrowe organizacji;  
 - potrafi poprawnie wypełnić arkusz rejestru, w tym opisać status dostępności i technologię zasobu;  
 - potrafi korzystać z prostych narzędzi automatycznych wspierających inwentaryzację;  
@@ -73,6 +75,7 @@ Posiadacz poświadczenia potrafi identyfikować, klasyfikować i ewidencjonować
 - potrafi przekazać dane z rejestru osobom odpowiedzialnym za audyt, monitoring lub deklaracje dostępności.
 
 ### Kompetencje społeczne
+
 - jest świadoma znaczenia rzetelnego prowadzenia rejestru dla zapewnienia dostępności cyfrowej;  
 - działa zgodnie z zasadami przejrzystości i odpowiedzialności za dane;  
 - współpracuje z innymi pracownikami przy zbieraniu i aktualizacji informacji o zasobach;  
