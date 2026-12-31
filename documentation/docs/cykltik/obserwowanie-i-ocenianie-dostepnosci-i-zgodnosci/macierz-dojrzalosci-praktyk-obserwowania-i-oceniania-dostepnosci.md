@@ -1,98 +1,118 @@
 ---
 id: macierz-dojrzalosci-praktyk-obserwowania-i-oceniania-dostepnosci
 title: Macierz dojrzałości praktyk obserwowania i oceniania stanu dostępności i zgodności rozwiązań cyfrowych
-description:  Macierz pomaga ustalić, które praktyki organizacja potrafi powtarzać, gdzie wyniki zależą od indywidualnej inicjatywy i co warto usprawnić w pierwszej kolejności. Wynikiem oceny jest profil dwunastu praktyk. Każdą ocenia się osobno w granicach dostępnych dowodów. 
+description:  Macierz pomaga organizacji ocenić 12 praktyk obserwowania i oceniania stanu dostępności i zgodności rozwiązań cyfrowych oraz zaplanować ich doskonalenie.
 sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
 tags: [dostępność cyfrowa, ocena dostępności, ocena zgodności, obserwowanie stanu, testowanie dostępności, macierz dojrzałości praktyk]
 opracowanie: Stefan Wajda
 data_zgloszenia: 23 grudnia 2026 r.
-ostatnia_aktualizacja: 23 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
+:::info O Macierzy dojrzałości praktyk
+Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 21. [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](./obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
-## 1. Praktyki i oczekiwane rezultaty
+## 1. Przeznaczenie i zakres macierzy
+
+Macierz dojrzałości praktyk wspiera organizację w ocenie stopnia rozwoju praktyk zapewniania dostępności cyfrowej, rozpoznawaniu obszarów wymagających poprawy oraz planowaniu i ocenianiu skuteczności działań doskonalących.
+
+Macierz pomaga ustalić, które praktyki organizacja potrafi powtarzać, gdzie wyniki zależą od indywidualnej inicjatywy i co warto usprawnić w pierwszej kolejności. Wynikiem oceny jest profil dwunastu praktyk uporządkowanych w czterech grupach. Każdą praktykę ocenia się osobno w granicach dostępnych dowodów.
 
 Punktem wyjścia jest sytuacja, w której organizacja ma wyniki ocen, a w chwili decyzji wciąż nie wie, czy użytkownik może wykonać zadanie, co wymaga reakcji i czy wcześniejsze działania przyniosły skutek. Praktyki wyodrębniono według rezultatów, które można rozpoznać w przebiegu konkretnej sprawy lub serii spraw. Oddzielono czynności, które mogą się udać lub zawieść niezależnie od siebie.
 
-### A. Rozpoznanie potrzeb i dobór zakresu
+Przedmiotem oceny jest sposób działania organizacji, a nie stopień dostępności lub zgodności ocenianego rozwiązania.
 
-|   ID   | Obserwowalna praktyka | Oczekiwany rezultat | Rekomendacje i załączniki |
-| ------- | --- | --- | --- |
-| OO-01 | Rozpoznawanie potrzeb informacyjnych i terminów uzyskania informacji | Organizacja wie, jakich informacji i kiedy potrzebuje do utrzymania dostępności oraz do podjęcia konkretnych decyzji. | 3.2 · Z1, Z6 |
-| OO-02 | Pozyskiwanie i wykorzystywanie informacji o stanie i zmianach rozwiązania | Do organizacji docierają istotne informacje o zmianach i doświadczeniach użytkowników. Organizacja łączy je z wcześniejszymi ustaleniami i rozpoznaje potrzebę ponownej oceny. | 3.3, 3.5 · Z1, Z3, Z7 |
-| OO-03 | Dobieranie zakresu do potrzeb użytkowników i decyzji | Zakres pozwala odpowiedzieć na postawione pytanie z uwzględnieniem osób, które mogły nie rozpocząć lub nie ukończyć zadania. | 3.4 · Z2, Z6 |
+## 2. Zasady korzystania z macierzy
 
-### B. Ustalenie stanu i granic wnioskowania
+### 2.1. Poziomy dojrzałości praktyk przyjęte w macierzy
 
-|   ID   | Obserwowalna praktyka | Oczekiwany rezultat | Rekomendacje i załączniki |
-| ------- | --- | --- | --- |
-| OO-04 | Ustalanie dostępności, zgodności i wpływu na użytkowników | Wiadomo, co można wykonać, w jakich warunkach, które wymagania są spełnione i jakie znaczenie mają ustalenia dla ludzi. | 3.5–3.6 · Z3, Z7 |
-| OO-05 | Syntetyzowanie ustaleń i określanie granic oceny stanu | Odbiorca otrzymuje uzasadnioną ocenę stanu w potrzebnym zakresie i zna ograniczenia jej wykorzystania. | 3.6 · Z3, Z4 |
+Czteropoziomowa skala dojrzałości praktyk nawiązuje do [Modelu dojrzałości dostępności W3C (Accessibility Maturity Model, AMM)](https://www.w3.org/TR/2025/NOTE-maturity-model-20251104/). Korzystając z przewidzianej w AMM możliwości dostosowania modelu, nazwy i opisy poziomów dostosowano do koncepcji Sieci Dostępności Cyfrowej, zachowując zasadniczą logikę rozwoju dojrzałości. Ocena dojrzałości konkretnych praktyk nie jest tożsama z oceną dojrzałości organizacyjnej w wymiarach AMM.
 
-### C. Wykorzystanie ustaleń i rozpoznanie skutków
+| Poziom dojrzałości | Ogólna charakterystyka |
+|---|---|
+| 1. Początkowy | Organizacja podejmuje działania doraźne. Sposób działania i uzyskiwane rezultaty zależą od okoliczności i indywidualnej inicjatywy. |
+| 2. Porządkowania | Organizacja rozpoznaje niedostatki, ustala sposób działania i zaczyna go stosować. Praktyka nie jest jeszcze stosowana konsekwentnie w całym przyjętym zakresie. |
+| 3. Wdrażania | Organizacja systematycznie i skutecznie stosuje praktykę w ocenianym zakresie. Potrafi wykazać osiąganie oczekiwanych rezultatów. |
+| 4. Utrwalania i doskonalenia | Organizacja utrzymuje skuteczną praktykę mimo zmian, ocenia jej rezultaty, wprowadza usprawnienia i sprawdza ich skuteczność. |
 
-| ID | Obserwowalna praktyka | Oczekiwany rezultat | Rekomendacje i załączniki |
-| ------- | --- | --- | --- |
-| OO-06 | Rozpoznawanie potrzeby i pilności działania | Organizacja ustala, co już uzasadnia reakcję, co wymaga dalszego sprawdzenia i jakie skutki może mieć zwłoka. | 3.7 · Z1, Z4 |
-| OO-07 | Zapewnianie wykorzystania ustaleń w decyzjach i działaniach | Właściwa osoba może zareagować na czas, a organizacja potrafi ustalić, jak wykorzystano informację. | 3.7 · Z1, Z4, Z5 |
-| OO-08 | Rozpoznawanie zmian i rezultatów działań | Można ustalić, co zmieniło się dla użytkowników, czy osiągnięto cel działania i czego nadal nie wiadomo. | 3.8 · Z3–Z5 |
+Szczegółowe charakterystyki poszczególnych praktyk rozwijają wspólną logikę poziomów odpowiednio do ich oczekiwanych rezultatów.
 
-### D. Odpowiedzialność, ciągłość wiedzy i doskonalenie działania
+### 2.2. Ustalanie zakresu i poziomu dojrzałości praktyk
 
-| ID | Obserwowalna praktyka | Oczekiwany rezultat | Rekomendacje i załączniki |
-| ------- | --- | --- | --- |
-| OO-09 | Utrzymywanie i odtwarzanie użytecznej wiedzy | Osoba odpowiedzialna potrafi odnaleźć aktualne ustalenia, odtworzyć ich podstawę i kontynuować pracę po zmianie osób, wersji lub dostawcy. | 3.9 · Z1, Z5 |
-| OO-10 | Kierowanie rozwojem i aktualizacją rozpoznania | Organizacja osiąga i utrzymuje potrzebny zakres wiedzy w uzasadnionym czasie oraz reaguje na zaległości i utratę aktualności. | 3.10 · Z2, Z5, Z6 |
-| OO-11 | Ocenianie i doskonalenie sposobu obserwowania i oceniania | Organizacja rozpoznaje, dlaczego jej praktyki nie dostarczają na czas użytecznych wyników, i potrafi poprawić sposób pracy przy dostępnych zasobach. | 3.11 · Z1, Z6 |
-| OO-12 | Organizowanie odpowiedzialności i zapewnianie warunków obserwowania i oceniania | Zadania mają wykonawców, czas, dostęp do informacji i wsparcie. Organizacja potrafi kontynuować lub przywrócić działanie po zmianie warunków. | 3.1 · Z1, Z5 |
+Przedmiotem oceny jest konkretna praktyka w określonym zakresie, np. przy zmianach usługi składania wniosków w danym okresie. Organizacja określa zakres, okres, rozwiązania, zadania oraz istotne sytuacje. Wynik można odnieść do większej części organizacji po sprawdzeniu, czy podobnie działa ona w innych istotnych sytuacjach.
 
-Grupy porządkują pytania analityczne. W sprawie pilnej działanie może rozpocząć się już po pierwszym wiarygodnym ustaleniu. Pozostałe informacje organizacja uzupełnia równolegle. Jeden przebieg sprawy może dostarczyć dowodów wielu praktyk. Powiązania wskazują, gdzie szukać wskazówek do pracy.
+Organizacja rozpoznaje stosowalność praktyki i ustala najwyższy poziom, którego istotne cechy potwierdzają dowody. Na każdym poziomie organizacja może skutecznie rozwiązać pojedynczą sprawę. O różnicy świadczy to, w jakich sytuacjach uzyskuje potrzebny wynik, czy potrafi go powtórzyć i jak reaguje na nieskuteczność. Poziom 4 może potwierdzić także uzasadnione zachowanie praktyki po sprawdzeniu jej skuteczności w zmienionych warunkach. Nie wymaga ciągłego wprowadzania zmian.
 
----
-
-## 2. Jak czytać macierz
-
-Przedmiotem oceny jest konkretna praktyka w określonym zakresie, np. przy zmianach usługi składania wniosków w danym okresie. Wynik można odnieść do większej części organizacji po sprawdzeniu, czy podobnie działa ona w innych istotnych sytuacjach. Wielkość podmiotu, profil oceny, liczba raportów i zgodność samego rozwiązania nie przesądzają o dojrzałości praktyki.
-
-| Poziom SDC | Co zmienia się w skuteczności | Co zmienia się w trwałości |
-| ------- | --- | --- |
-| 1. Początkowy | Organizacja uzyskuje użyteczny wynik w pojedynczej sprawie. Sukces może zależeć od przypadku lub inicjatywy osoby. | W podobnej sytuacji trzeba ponownie ustalić sposób działania. |
-| 2. Porządkowania | Organizacja rozpoznaje typowe potrzeby, uzgadnia sposób pracy i zaczyna go stosować w wybranym zakresie. | Są pierwsze powtarzalne działania. W innych istotnych sytuacjach nadal występują przerwy. |
-| 3. Wdrażania | Oczekiwany rezultat jest regularnie osiągany w istotnych sytuacjach, także po zmianach. Organizacja rozpoznaje wyjątki i reaguje. | Praktyka jest częścią zwykłej pracy. Można ją kontynuować, a podstawy działania odtworzyć. |
-| 4. Utrwalania i doskonalenia | Organizacja bada trafność i użyteczność rezultatów, sprawdza skutki usprawnień i świadomie utrzymuje rozwiązania skuteczne. | Potrafi rozpoznać pogorszenie praktyki, przywrócić jej skuteczność i utrzymać ją po zmianie warunków. |
-
-Na każdym poziomie organizacja może skutecznie rozwiązać pojedynczą sprawę. O różnicy świadczy to, w jakich sytuacjach uzyskuje potrzebny wynik, czy potrafi go powtórzyć i jak reaguje na nieskuteczność. Poziom 4 może potwierdzić także uzasadnione zachowanie praktyki po sprawdzeniu jej skuteczności w zmienionych warunkach. Nie wymaga ciągłego wprowadzania zmian.
-
-### Reguły korzystania z dowodów
-
-- Odtworzyć rzeczywistą sprawę od potrzeby do wyniku. W miarę dostępności porównać ją ze sprawą typową, trudną, zakończoną niepowodzeniem lub prowadzoną po zmianie osób. Przy rzadkich zdarzeniach pomocna jest obserwacja wykonania zadania w kontrolowanej próbie. Wskazać, co potwierdza próba, a co potwierdziła codzienna praktyka.
-- Korzystać z rezultatów pracy, obserwacji wykonania zadania, relacji uczestników możliwych do sprawdzenia i istniejących zapisów. Sam wzór formularza, zakup narzędzia, przydział roli lub zapis procedury potwierdza przygotowanie. Do oceny stosowania potrzebny jest przykład wykonania.
-- Opis poziomu stosować w granicach dowodów. Pojedynczy sukces potwierdza wykonanie czynności. Bez informacji o powtarzalności może nie wystarczyć nawet do rozstrzygnięcia, czy działanie było doraźne. Gdy wiadomo, że praktyka działa systematycznie tylko w części organizacji, przedstawić osobno rozpoznane zakresy.
-- **BD – brak wystarczających danych.** Nie da się ocenić sposobu działania. Wskazać brakującą informację i możliwe źródło jej uzupełnienia. Utrata dokumentów sama w sobie nie dowodzi niskiej dojrzałości wszystkich praktyk.
-- **Potwierdzony brak praktyki** odnotować opisowo poza skalą, jeżeli w sytuacjach wymagających działania stwierdzono jego zaniechanie. Poziom 1 oznacza rzeczywiste działania doraźne. **Brak okazji** odnotować osobno, gdy w danym okresie nie wystąpiła sytuacja wymagająca działania. Gotowość można sprawdzić w próbie. Wniosek o gotowości ograniczyć do warunków próby.
-- Przy dowodach sprzecznych opisać rozbieżność i jej znaczenie. Nie nadawać całej organizacji poziomu na podstawie najlepszego zespołu. Wyniki tworzą profil praktyk bez średniej, sumy punktów i zbiorczej oceny.
-- Przy utracie zdolności oddzielić potwierdzony stan historyczny od obecnego. Przy współdzielonej usłudze oceniać działania w granicach wpływu podmiotu, w tym uzyskiwanie informacji, współpracę i reakcję na brak odpowiedzi. Osobno opisać faktyczny skutek dla użytkownika.
-
-### Co rozstrzygają dowody na kolejnych poziomach
+**Co rozstrzygają dowody na kolejnych poziomach:**
 
 1. **Początkowy.** Czy zadanie wykonano doraźnie i jaki był wynik?
 2. **Porządkowania.** Czy sposób działania świadomie zorganizowano, zastosowano i można go powtórzyć?
 3. **Wdrażania.** Czy w istotnym zakresie praktyka regularnie przynosi potrzebne wyniki, także gdy pojawiają się wyjątki?
 4. **Utrwalania i doskonalenia.** Czy sprawdzono skuteczność praktyki i można uzasadnić jej utrzymanie lub wykazać skutki zmiany?
 
----
+### 2.3. Podstawy oceny i przykłady dowodów
 
-## 3. Macierz praktyk
+- Organizacja odtwarza rzeczywistą sprawę od potrzeby do wyniku. W miarę dostępności porównuje ją ze sprawą typową, trudną, zakończoną niepowodzeniem lub prowadzoną po zmianie osób.
+- Korzysta z rezultatów pracy, obserwacji wykonania zadania, relacji uczestników możliwych do sprawdzenia i istniejących zapisów. Sam wzór formularza, zakup narzędzia, przydział roli lub zapis procedury potwierdza przygotowanie. Do oceny stosowania potrzebny jest przykład wykonania.
+- Opis poziomu stosuje w granicach dowodów. Pojedynczy sukces potwierdza wykonanie czynności. Bez informacji o powtarzalności może nie wystarczyć nawet do rozstrzygnięcia, czy działanie było doraźne. Gdy wiadomo, że praktyka działa systematycznie tylko w części organizacji, wyniki rozpoznanych zakresów przedstawia osobno.
+- Przy dowodach sprzecznych opisuje rozbieżność i jej znaczenie. Nie nadaje całej organizacji poziomu na podstawie najlepszego zespołu.
 
-Przykłady dowodów można zastąpić innymi, jeżeli pozwalają odtworzyć wykonanie i rezultat.
+Przykłady dowodów zamieszczone przy praktykach nie tworzą obowiązkowego katalogu dokumentów. Można je zastąpić innymi, jeżeli pozwalają odtworzyć wykonanie i rezultat. Utrata dokumentów sama w sobie nie dowodzi niskiej dojrzałości wszystkich praktyk.
 
-### OO-01. Rozpoznawanie potrzeb informacyjnych i terminów uzyskania informacji
+### 2.4. Oznaczenia pomocnicze
+
+| Oznaczenie | Znaczenie |
+|---|---|
+| Brak praktyki | Potwierdzono brak działania, mimo że praktyka ma zastosowanie w ocenianym zakresie. |
+| Brak podstaw do oceny | Dostępne informacje nie pozwalają wiarygodnie ustalić poziomu dojrzałości praktyki. |
+| Nie dotyczy | Praktyka nie ma zastosowania w rozpatrywanych warunkach; jej niestosowalność ma uzasadnienie. |
+| Poza zakresem oceny | Praktyki nie objęto prowadzoną oceną. |
+
+Oznaczenia te nie stanowią dodatkowych poziomów dojrzałości. Potwierdzony brak praktyki odnotowuje się odrębnie od poziomu początkowego, który dotyczy rzeczywiście podejmowanych działań, choćby doraźnych. Uzasadnienie oznaczenia i ewentualne ograniczenia oceny zapisuje się przy wyniku. Nie przelicza się oznaczeń pomocniczych na wartości liczbowe.
+
+Jeżeli brakuje podstaw do oceny, organizacja wskazuje brakującą informację i możliwe źródło jej uzupełnienia. Brak okazji do wykonania zadania odnotowuje się jako informację o warunkach oceny, a nie jako dodatkowy poziom dojrzałości lub oznaczenie niestosowalności.
+
+### 2.5. Proporcjonalność i szczególne uwarunkowania oceny
+
+Wielkość podmiotu, profil oceny, liczba raportów i zgodność samego rozwiązania nie przesądzają o dojrzałości praktyki. Organizacja dostosowuje zakres dowodów do potrzeb, znaczenia rozwiązania i warunków działania; może wykorzystywać dokumentację oraz współpracę z innymi jednostkami i dostawcami.
+
+Przy rzadkich zdarzeniach pomocna jest obserwacja wykonania zadania w kontrolowanej próbie. Jeżeli w danym okresie nie wystąpiła sytuacja wymagająca działania, można odwołać się do wcześniejszych przypadków oraz sprawdzić gotowość. Organizacja wskazuje, co potwierdza próba, a co potwierdziła codzienna praktyka. Wniosek o gotowości ogranicza do warunków próby.
+
+Przy utracie zdolności rozróżnia potwierdzony stan historyczny i aktualny. Przy współdzielonej usłudze ocenia działania w granicach wpływu podmiotu, w tym uzyskiwanie informacji, współpracę i reakcję na brak odpowiedzi. Osobno opisuje faktyczny skutek dla użytkownika.
+
+**Zakres rozpoznania w OO-03 i OO-10.** Pięć wymiarów rozpoznania obejmuje wymagania, funkcje i procesy, strukturę rozwiązania, znaczenie użytkowe oraz środowiska użytkowania. Docelowe rozpoznanie dotyczy wszystkich mających zastosowanie obowiązkowych wymagań, istotnych funkcji i procesów, reprezentatywnych części rozwiązania, uzasadnionych potrzeb użytkowników i istotnych środowisk. Organizacja może dojść do niego różnymi drogami. Ocena pojedynczej sprawy może mieć wąski zakres.
+
+## 3. Macierz dojrzałości praktyk
+
+Praktyki uporządkowano w czterech grupach, odpowiadających różnym rezultatom sposobu działania. Grupy porządkują pytania analityczne, nie wyznaczają obowiązkowych kolejnych etapów. W sprawie pilnej działanie może rozpocząć się już po pierwszym wiarygodnym ustaleniu. Pozostałe informacje organizacja uzupełnia równolegle. Jeden przebieg sprawy może dostarczyć dowodów wielu praktyk.
+
+Zestawienie wskazuje, gdzie w zaleceniu i materiałach wspierających można znaleźć wskazówki do rozwijania ocenianych praktyk. Oznaczenia Z1–Z7 odpowiadają załącznikom wymienionym w zaleceniu.
+
+| Praktyka oceniana w macierzy | Proponowane praktyki realizacji zalecenia | Materiały wspierające |
+|---|---|---|
+| OO-01 | 3.2 | Z1, Z6 |
+| OO-02 | 3.3, 3.5 | Z1, Z3, Z7 |
+| OO-03 | 3.4 | Z2, Z6 |
+| OO-04 | 3.5–3.6 | Z3, Z7 |
+| OO-05 | 3.6 | Z3, Z4 |
+| OO-06 | 3.7 | Z1, Z4 |
+| OO-07 | 3.7 | Z1, Z4, Z5 |
+| OO-08 | 3.8 | Z3–Z5 |
+| OO-09 | 3.9 | Z1, Z5 |
+| OO-10 | 3.10 | Z2, Z5, Z6 |
+| OO-11 | 3.11 | Z1, Z6 |
+| OO-12 | 3.1 | Z1, Z5 |
+
+### A. Rozpoznanie potrzeb i dobór zakresu
+
+#### OO-01. Rozpoznawanie potrzeb informacyjnych i terminów uzyskania informacji
 
 **Oczekiwany rezultat.** Organizacja wie, jakich informacji i kiedy potrzebuje do utrzymania dostępności oraz do podjęcia konkretnych decyzji.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Po pojawieniu się trudności pracownik ustala, co trzeba sprawdzić w tej sprawie. |
 | 2. Porządkowania | Dla wybranej usługi organizacja ustala, co trzeba wiedzieć w toku utrzymania i przed zmianą. Korzysta z tych ustaleń w pierwszych sprawach i zachowuje je do ponownego użycia. |
@@ -101,11 +121,11 @@ Przykłady dowodów można zastąpić innymi, jeżeli pozwalają odtworzyć wyko
 
 **Przykłady dowodów.** Pytanie o możliwość podpisania wniosku w zleceniu zmiany i odpowiedź przed dopuszczeniem wersji. Relacja osoby podejmującej decyzję potwierdzona przebiegiem odbioru.
 
-### OO-02. Pozyskiwanie i wykorzystywanie informacji o stanie i zmianach rozwiązania
+#### OO-02. Pozyskiwanie i wykorzystywanie informacji o stanie i zmianach rozwiązania
 
 **Oczekiwany rezultat.** Do organizacji docierają istotne informacje o zmianach i doświadczeniach użytkowników. Organizacja łączy je z wcześniejszymi ustaleniami i rozpoznaje potrzebę ponownej oceny.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Przy konkretnej sprawie pracownik sięga do znanego mu raportu lub sprawdza zgłoszenie. |
 | 2. Porządkowania | Osoby obsługujące wybrane rozwiązanie odnajdują rozproszone materiały, uzgadniają źródła i zaczynają przekazywać informacje o zmianach. Po pierwszym zastosowaniu wiadomo, jak uzyskać kolejną informację, także od dostawcy. |
@@ -114,11 +134,11 @@ Przykłady dowodów można zastąpić innymi, jeżeli pozwalają odtworzyć wyko
 
 **Przykłady dowodów.** Zgłoszenie ze wsparcia wykorzystane do sprawdzenia powtarzalnej bariery. Historia wydania pokazująca, które wyniki zachowano, a które ponownie sprawdzono.
 
-### OO-03. Dobieranie zakresu do potrzeb użytkowników i decyzji
+#### OO-03. Dobieranie zakresu do potrzeb użytkowników i decyzji
 
 **Oczekiwany rezultat.** Zakres pozwala odpowiedzieć na postawione pytanie z uwzględnieniem osób, które mogły nie rozpocząć lub nie ukończyć zadania.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Pracownik dobiera przypadek do zgłoszonej trudności i odtwarza sposób korzystania konkretnej osoby. |
 | 2. Porządkowania | Dla wybranej usługi organizacja rozpoznaje ważne funkcje, sposoby korzystania i ograniczenia dotychczasowych ocen. Wykorzystuje je przy doborze przypadków i zachowuje podstawy doboru na przyszłość. |
@@ -127,11 +147,13 @@ Przykłady dowodów można zastąpić innymi, jeżeli pozwalają odtworzyć wyko
 
 **Przykłady dowodów.** Przebieg sprawdzenia logowania, złożenia i potwierdzenia wniosku. Zbadanie rzadkiej procedury odwoławczej po informacji od osób wspierających użytkowników mimo braku zgłoszeń w systemie.
 
-### OO-04. Ustalanie dostępności, zgodności i wpływu na użytkowników
+### B. Ustalenie stanu i granic wnioskowania
+
+#### OO-04. Ustalanie dostępności, zgodności i wpływu na użytkowników
 
 **Oczekiwany rezultat.** Wiadomo, co można wykonać, w jakich warunkach, które wymagania są spełnione i jakie znaczenie mają ustalenia dla ludzi.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | W konkretnej sprawie pracownik potwierdza trudność lub możliwość ukończenia zadania. Doraźnie dobiera sposób sprawdzenia lub korzysta z dostępnej pomocy. Pozostałe aspekty rozpoznaje okazjonalnie. |
 | 2. Porządkowania | Dla wybranych zadań organizacja ustala, jak je sprawdzić, jakie narzędzia są przydatne i kiedy potrzebuje wsparcia osoby o odpowiednich kompetencjach. Osoby badające odróżniają przebieg zadania, wynik odniesiony do wymagania i konsekwencje dla użytkownika. Wskazują, czego nie ustalono. |
@@ -142,11 +164,11 @@ Przykłady dowodów można zastąpić innymi, jeżeli pozwalają odtworzyć wyko
 
 Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie, opisać każdy aspekt oddzielnie w ramach OO-04. Nie uśredniać wyników.
 
-### OO-05. Syntetyzowanie ustaleń i określanie granic oceny stanu
+#### OO-05. Syntetyzowanie ustaleń i określanie granic oceny stanu
 
 **Oczekiwany rezultat.** Odbiorca otrzymuje uzasadnioną ocenę stanu w potrzebnym zakresie i zna ograniczenia jej wykorzystania.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Pracownik zestawia dostępne wyniki na potrzeby jednej sprawy. Zakres wniosku zależy od jego doświadczenia. |
 | 2. Porządkowania | W wybranych przypadkach osoby oceniające sprawdzają wersję, źródło, zakres i warunki oceny. Wyjaśniają pierwsze rozbieżności lub zaznaczają niepewność. |
@@ -155,11 +177,13 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Porównanie raportu dostawcy z lokalną konfiguracją przed decyzją. Ustalenie, że dwa raporty powtarzają jeden skan. Ograniczenie wniosku do sprawdzonego procesu.
 
-### OO-06. Rozpoznawanie potrzeby i pilności działania
+### C. Wykorzystanie ustaleń i rozpoznanie skutków
+
+#### OO-06. Rozpoznawanie potrzeby i pilności działania
 
 **Oczekiwany rezultat.** Organizacja ustala, co już uzasadnia reakcję, co wymaga dalszego sprawdzenia i jakie skutki może mieć zwłoka.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Osoba, która dostrzegła barierę, ocenia jej znaczenie i w pojedynczej sprawie inicjuje reakcję. |
 | 2. Porządkowania | Dla wybranych sytuacji organizacja rozpatruje konsekwencje zwłoki i wystarczalność wiedzy. W pierwszych sprawach oddziela potrzebę działania od potrzeby dalszej oceny. |
@@ -168,11 +192,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Rozpoczęcie wsparcia przed terminem składania wniosków przy równoległym badaniu zasięgu bariery. Uzasadnienie, dlaczego na podstawie jednego wyniku wstrzymano tylko część wdrożenia.
 
-### OO-07. Zapewnianie wykorzystania ustaleń w decyzjach i działaniach
+#### OO-07. Zapewnianie wykorzystania ustaleń w decyzjach i działaniach
 
 **Oczekiwany rezultat.** Właściwa osoba może zareagować na czas, a organizacja potrafi ustalić, jak wykorzystano informację.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Pracownik dociera do znanej mu osoby i w konkretnej sprawie ustala, co zrobiono. |
 | 2. Porządkowania | Uzgodniono odbiorców i sposób pilnego kontaktu dla wybranych usług. W pierwszych sprawach sprawdzono odbiór i dalszy bieg informacji. |
@@ -181,11 +205,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Porównanie czasu zgłoszenia i reakcji z terminem usługi. Zmiana decyzji o wydaniu lub uzasadniona decyzja o utrzymaniu wersji. W małym podmiocie bezpośrednia obserwacja decyzji tej samej osoby, która wykonała ocenę.
 
-### OO-08. Rozpoznawanie zmian i rezultatów działań
+#### OO-08. Rozpoznawanie zmian i rezultatów działań
 
 **Oczekiwany rezultat.** Można ustalić, co zmieniło się dla użytkowników, czy osiągnięto cel działania i czego nadal nie wiadomo.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | W pojedynczej sprawie pracownik wraca do wyniku po zmianie i sprawdza, co wiadomo o efekcie. |
 | 2. Porządkowania | Dla wybranych zmian, np. aktualizacji lub migracji, organizacja ustala, co ma zostać zachowane lub poprawione. Zestawia sytuację przed zmianą i po niej, korzystając z wyników weryfikacji. |
@@ -194,11 +218,13 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Po poprawie wyboru pliku użytkownik wciąż nie może zatwierdzić załącznika. Sprawa wraca do osoby prowadzącej naprawę. Wzrost liczby problemów wyjaśniony rozszerzeniem próby. Po migracji ponownie wykonano zadanie w porównywalnych warunkach i potwierdzono zachowanie dostępnego sposobu obsługi.
 
-### OO-09. Utrzymywanie i odtwarzanie użytecznej wiedzy
+### D. Odpowiedzialność, ciągłość wiedzy i doskonalenie działania
+
+#### OO-09. Utrzymywanie i odtwarzanie użytecznej wiedzy
 
 **Oczekiwany rezultat.** Osoba odpowiedzialna potrafi odnaleźć aktualne ustalenia, odtworzyć ich podstawę i kontynuować pracę po zmianie osób, wersji lub dostawcy.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Potrzebne ustalenie udaje się odtworzyć dzięki pamięci pracownika lub indywidualnie zachowanym materiałom. |
 | 2. Porządkowania | Dla ważnych obszarów organizacja porządkuje rozproszone źródła, sprawdza dostęp i oznacza informacje aktualne, niepewne lub utracone. Odtwarza pierwsze potrzebne podstawy decyzji. |
@@ -207,11 +233,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Następca samodzielnie odnajduje wynik i rozstrzyga, co ponownie zbadać. Po utracie dostępu do systemu odtworzono podstawę decyzji z innych źródeł i wskazano pozostałe niewiadome. Po przerwie ta sama osoba odtworzyła podstawę oceny i wykorzystała ją przy następnym wydaniu.
 
-### OO-10. Kierowanie rozwojem i aktualizacją rozpoznania
+#### OO-10. Kierowanie rozwojem i aktualizacją rozpoznania
 
 **Oczekiwany rezultat.** Organizacja osiąga i utrzymuje potrzebny zakres wiedzy w uzasadnionym czasie oraz reaguje na zaległości i utratę aktualności.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Dalszą ocenę podejmuje się po zauważeniu braku wiedzy w konkretnej sprawie. |
 | 2. Porządkowania | Organizacja rozpoznaje najważniejsze luki, wyznacza pierwsze cele i podejmuje zaplanowane oceny. W miarę poznawania rozwiązania i dostępnych wyników określa potrzebny zakres rozpoznania i horyzont jego osiągnięcia. |
@@ -220,11 +246,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Porównanie dwóch stanów rozpoznania, w którym uwzględniono dezaktualizację po zmianie systemu. Wynik oceny obszaru wcześniej stale odkładanego po zmianie planu.
 
-### OO-11. Ocenianie i doskonalenie sposobu obserwowania i oceniania
+#### OO-11. Ocenianie i doskonalenie sposobu obserwowania i oceniania
 
 **Oczekiwany rezultat.** Organizacja rozpoznaje, dlaczego jej praktyki nie dostarczają na czas użytecznych wyników, i potrafi poprawić sposób pracy przy dostępnych zasobach.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | Po nieudanej sprawie pracownik doraźnie zmienia własny sposób postępowania. |
 | 2. Porządkowania | Organizacja przegląda wybrane sprawy, rozpoznaje pierwsze powtarzalne przyczyny przeoczeń lub zbędnej pracy i próbuje zmian. |
@@ -233,11 +259,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Po przeoczeniu bariery na etapie podpisu zmieniono dobór zadań i sprawdzono kolejne wydania. Po ograniczeniu ręcznego przepisywania wyników potwierdzono, że nadal można odtworzyć podstawy ocen.
 
-### OO-12. Organizowanie odpowiedzialności i zapewnianie warunków obserwowania i oceniania
+#### OO-12. Organizowanie odpowiedzialności i zapewnianie warunków obserwowania i oceniania
 
 **Oczekiwany rezultat.** Zadania mają wykonawców, czas, dostęp do informacji i wsparcie. Organizacja potrafi kontynuować lub przywrócić działanie po zmianie warunków.
 
-| Poziom SDC | Charakterystyka praktyki |
+| Poziom dojrzałości | Charakterystyka praktyki |
 | --- | --- |
 | 1. Początkowy | W konkretnej sprawie ktoś z własnej inicjatywy podejmuje zadanie, uzyskuje potrzebny dostęp lub pomoc. Przy kolejnej sprawie sposób działania trzeba ustalać od nowa. |
 | 2. Porządkowania | Dla wybranego rozwiązania organizacja ustala, kto podejmuje zadania, kiedy może je wykonać i jak uzyska potrzebne informacje lub pomoc. Sprawdza te ustalenia w pierwszych sprawach i usuwa ujawnione przeszkody. |
@@ -246,41 +272,11 @@ Jeżeli ocena dostępności, zgodności i wpływu rozwija się nierównomiernie,
 
 **Przykłady dowodów.** Po zmianie wykonawcy pracownik odzyskał dostęp do środowiska, uzyskał wsparcie jednostki współpracującej i przeprowadził ocenę przed wydaniem. Podczas próby utraty dostępu do raportów organizacja uruchomiła uzgodnioną pomoc i wykonała potrzebne sprawdzenie.
 
-### Zakres rozpoznania w OO-03 i OO-10
+## 4. Interpretowanie i wykorzystywanie wyników
 
-W OO-03 i OO-10 pięć wymiarów obejmuje wymagania, funkcje i procesy, strukturę rozwiązania, znaczenie użytkowe oraz środowiska użytkowania. Docelowe rozpoznanie dotyczy wszystkich mających zastosowanie obowiązkowych wymagań, istotnych funkcji i procesów, reprezentatywnych części rozwiązania, uzasadnionych potrzeb użytkowników i istotnych środowisk. Organizacja może dojść do niego różnymi drogami. Ocena pojedynczej sprawy może mieć wąski zakres.
+### 4.1. Rozróżnianie poziomów: skuteczność i trwałość
 
----
-
-## 4. Przykłady zastosowania w trzech sytuacjach wyjściowych
-
-Poniższe przypadki są hipotetyczne. Sprawdzają działanie macierzy, a nie dojrzałość konkretnych podmiotów.
-
-### Organizacja rozpoczyna pracę
-
-Pracownica gminy po telefonie mieszkańca potwierdza, że nie może on wysłać formularza bez myszy. Z własnej inicjatywy uzyskuje pomoc przed terminem. W rozmowie i podczas odtworzenia sprawy potwierdza się, że nie było utrwalonego sposobu reagowania. To dowód poziomu 1 w OO-06 i OO-07. Gdy brak informacji o wcześniejszym planowaniu rozpoznania, OO-10 otrzymuje BD.
-
-Pierwszy krok rozwojowy polega na uzgodnieniu, komu i kiedy przekazać podobne ustalenia, oraz zastosowaniu tego uzgodnienia przy kolejnej sprawie. Można zacząć od jednej ważnej usługi i istniejącego sposobu obsługi zgłoszeń.
-
-### Organizacja posiada rozproszone informacje
-
-Raporty znajdują się u dostawcy, zgłoszenia w systemie wsparcia, a wyniki odbiorów w dokumentacji zamówień. Przy kolejnych wydaniach pracownicy regularnie odnajdują aktualne wyniki i potrafią odtworzyć ich podstawy także podczas zastępstwa. OO-09 może odpowiadać poziomowi 3. Dopiero w jednej usłudze zaczęli jednak sprawdzać, czy zestawiane raporty dotyczą tej samej konfiguracji i czy nie powtarzają jednego źródła. OO-05 odpowiada w tym zakresie poziomowi 2.
-
-Pierwszy krok rozwojowy polega na sprawdzeniu, czy inne decyzje także oparto na pozornie niezależnych wynikach. Założenie wspólnego rejestru nie przesądzi o poprawie jakości syntezy.
-
-### Organizacja odtwarza utraconą zdolność
-
-Po zmianie wykonawcy podmiot utracił dostęp do części materiałów i osoby umiejącej interpretować wyniki. Zachowane sprawy sprzed zmiany opisują dawną praktykę. Obecnie nowa osoba odzyskuje wybrane podstawy ocen, oznacza niewiadome i wykorzystuje odtworzone wyniki przy pierwszych decyzjach według uzgodnionego sposobu. OO-09 odpowiada w tym zakresie poziomowi 2. Jeśli brak nowych spraw pozwalających sprawdzić ocenianie rezultatów, bieżące OO-08 pozostaje BD. Działające bez przerwy przekazywanie pilnych zgłoszeń można oceniać odrębnie.
-
-Pierwszy krok rozwojowy polega na ustaleniu, które decyzje utraciły wiarygodną podstawę. Organizacja uzupełnia najpilniejsze braki, uruchamia potrzebne wsparcie i sprawdza możliwość samodzielnego przejęcia kolejnej sprawy. Odtworzenie dokumentacji nie przesądza o OO-12. Potrzebny jest przykład ponownego zapewnienia wykonawcy zadania, czasu, dostępu i wsparcia oraz wykorzystania ich w pracy. Utrata zdolności może dotyczyć tylko niektórych praktyk. Nie tworzy odrębnego poziomu dojrzałości.
-
----
-
-## 5. Interpretacja wyników
-
-### Czy poziomy rozróżniają skuteczność i trwałość?
-
-Tak, pod warunkiem sprawdzania rezultatów i powtarzalności. Najbardziej podatne na błędną ocenę są trzy granice.
+Poziomy rozróżnia się na podstawie rezultatów i powtarzalności. Najbardziej podatne na błędną ocenę są trzy granice.
 
 | Granica | Przypadek mylący | Co rozstrzyga |
 | --- | --- | --- |
@@ -290,7 +286,7 @@ Tak, pod warunkiem sprawdzania rezultatów i powtarzalności. Najbardziej podatn
 
 Nawet dojrzała praktyka OO-08 może ujawnić, że naprawa nie osiągnęła celu. Skuteczność tej praktyki potwierdza trafne rozpoznanie wyniku i wykorzystanie tej informacji. Dla użytkownika sprawa pozostaje nierozwiązana. Obie informacje trzeba zachować.
 
-### Nakładanie się praktyk i granice odpowiedzialności
+### 4.2. Rozróżnienia między powiązanymi praktykami i granice odpowiedzialności
 
 | Praktyki | Granica oceny |
 | --- | --- |
@@ -304,13 +300,47 @@ Nawet dojrzała praktyka OO-08 może ujawnić, że naprawa nie osiągnęła celu
 
 Pojedyncze usprawnienie doboru próby może potwierdzić poziom 4 w OO-03. Do takiej oceny OO-11 potrzebne są podstawy do stwierdzenia, że organizacja sprawdza również działanie całego procesu od pytania do wykorzystania rezultatu. Nie wystarczy ponowne przywołanie tego samego usprawnienia.
 
----
+### 4.3. Profil dojrzałości praktyk
 
-## 6. Od oceny praktyki do usprawnienia
+Przy każdej ocenianej praktyce organizacja podaje zakres i okres obserwacji, wynik z uzasadnieniem, dowody oraz ograniczenia wniosku. Jeśli potrzebna jest zmiana, wskazuje osobę odpowiedzialną, oczekiwany efekt i moment jego sprawdzenia. Różnice między jednostkami, rozwiązaniami i rodzajami spraw pozostają widoczne. Wyniki tworzą profil praktyk bez średniej, sumy punktów i zbiorczej oceny.
+
+W podsumowaniu warto odpowiedzieć osobno na trzy pytania.
+
+1. Czy organizacja uzyskuje na czas wiarygodną wiedzę i zna jej granice?
+2. Czy ustalenia wpływają na decyzje i działania?
+3. Czy organizacja rozpoznaje, co te działania zmieniły dla użytkowników?
+
+### 4.4. Od oceny praktyki do usprawnienia
 
 Organizacja wybiera do usprawnienia tę praktykę, której zawodność ma istotne skutki dla użytkowników lub utrudnia podjęcie decyzji. Przy braku danych najpierw ustala, jak poznać rzeczywisty przebieg pracy. Wynik może zapisać w dokumentacji prowadzonej sprawy.
 
-### Przykład wykorzystania wyniku
+Samo uzgodnienie usprawnienia nie podnosi poziomu praktyki. O zmianie oceny decydują dowody, że w rozpatrywanym zakresie organizacja potrafi osiągać oczekiwany rezultat także w trudniejszych sytuacjach. Organizacja określa oczekiwany rezultat i moment jego sprawdzenia, a po sprawdzeniu aktualizuje ocenę lub koryguje działanie.
+
+## 5. Materiały pomocnicze
+
+### 5.1. Przykłady zastosowania w trzech sytuacjach wyjściowych
+
+Poniższe przypadki są hipotetyczne. Ilustrują korzystanie z macierzy, a nie dojrzałość konkretnych podmiotów.
+
+#### Organizacja rozpoczyna pracę
+
+Pracownica gminy po telefonie mieszkańca potwierdza, że nie może on wysłać formularza bez myszy. Z własnej inicjatywy uzyskuje pomoc przed terminem. W rozmowie i podczas odtworzenia sprawy potwierdza się, że nie było utrwalonego sposobu reagowania. To dowód poziomu 1 w OO-06 i OO-07. Gdy brak informacji o wcześniejszym planowaniu rozpoznania, OO-10 otrzymuje oznaczenie „brak podstaw do oceny”.
+
+Pierwszy krok rozwojowy polega na uzgodnieniu, komu i kiedy przekazać podobne ustalenia, oraz zastosowaniu tego uzgodnienia przy kolejnej sprawie. Można zacząć od jednej ważnej usługi i istniejącego sposobu obsługi zgłoszeń.
+
+#### Organizacja posiada rozproszone informacje
+
+Raporty znajdują się u dostawcy, zgłoszenia w systemie wsparcia, a wyniki odbiorów w dokumentacji zamówień. Przy kolejnych wydaniach pracownicy regularnie odnajdują aktualne wyniki i potrafią odtworzyć ich podstawy także podczas zastępstwa. OO-09 może odpowiadać poziomowi 3. Dopiero w jednej usłudze zaczęli jednak sprawdzać, czy zestawiane raporty dotyczą tej samej konfiguracji i czy nie powtarzają jednego źródła. OO-05 odpowiada w tym zakresie poziomowi 2.
+
+Pierwszy krok rozwojowy polega na sprawdzeniu, czy inne decyzje także oparto na pozornie niezależnych wynikach. Założenie wspólnego rejestru nie przesądzi o poprawie jakości syntezy.
+
+#### Organizacja odtwarza utraconą zdolność
+
+Po zmianie wykonawcy podmiot utracił dostęp do części materiałów i osoby umiejącej interpretować wyniki. Zachowane sprawy sprzed zmiany opisują dawną praktykę. Obecnie nowa osoba odzyskuje wybrane podstawy ocen, oznacza niewiadome i wykorzystuje odtworzone wyniki przy pierwszych decyzjach według uzgodnionego sposobu. OO-09 odpowiada w tym zakresie poziomowi 2. Jeśli brak nowych spraw pozwalających sprawdzić ocenianie rezultatów, w bieżącej ocenie OO-08 odnotowuje się „brak podstaw do oceny”. Działające bez przerwy przekazywanie pilnych zgłoszeń można oceniać odrębnie.
+
+Pierwszy krok rozwojowy polega na ustaleniu, które decyzje utraciły wiarygodną podstawę. Organizacja uzupełnia najpilniejsze braki, uruchamia potrzebne wsparcie i sprawdza możliwość samodzielnego przejęcia kolejnej sprawy. Odtworzenie dokumentacji nie przesądza o OO-12. Potrzebny jest przykład ponownego zapewnienia wykonawcy zadania, czasu, dostępu i wsparcia oraz wykorzystania ich w pracy. Utrata zdolności może dotyczyć tylko niektórych praktyk. Nie tworzy odrębnego poziomu dojrzałości.
+
+### 5.2. Przykład wykorzystania wyniku
 
 W urzędzie przy dwóch kolejnych naborach pracownicy stosowali uzgodniony sposób zgłaszania barier dostawcy. Przy pierwszym naborze uzyskali odpowiedź w terminie. Przy drugim dostawca zapowiedział naprawę po zamknięciu naboru. Pracownicy poprzestali na potwierdzeniu przyjęcia zgłoszenia. Osoba kierująca naborem dowiedziała się o przeszkodzie po terminie.
 
@@ -323,21 +353,8 @@ W urzędzie przy dwóch kolejnych naborach pracownicy stosowali uzgodniony spos�
 | Usprawnienie | Osoba prowadząca sprawę ustala, do kiedy można czekać na odpowiedź. Gdy termin naprawy zagraża udziałowi w naborze, od razu powiadamia osobę kierującą naborem i uzgadnia dalszą reakcję. |
 | Ponowna ocena | Po kolejnym naborze osoba kierująca sprawdza, czy informacja dotarła w czasie umożliwiającym pomoc i jak ją wykorzystano. Jeśli zwłoka nie wystąpiła, można osobno sprawdzić gotowość w próbie. |
 
-Samo uzgodnienie usprawnienia nie podnosi poziomu praktyki. O zmianie oceny decydują dowody, że w rozpatrywanym zakresie organizacja potrafi osiągać oczekiwany rezultat także w trudniejszych sytuacjach.
+## 6. Informacja o opracowaniu
 
-### Jak przedstawić profil praktyk
+Materiał przygotowano ze wsparciem sztucznej inteligencji w oparciu o rekonstrukcję i weryfikację podstaw koncepcyjnych zalecenia. Materiał pozostaje przedmiotem końcowej oceny i uzgodnienia merytorycznego.
 
-Przy każdej ocenianej praktyce organizacja podaje zakres i okres obserwacji, wynik z uzasadnieniem, dowody oraz ograniczenia wniosku. Jeśli potrzebna jest zmiana, wskazuje osobę odpowiedzialną, oczekiwany efekt i moment jego sprawdzenia. Różnice między jednostkami, rozwiązaniami i rodzajami spraw pozostają widoczne.
-
-W podsumowaniu warto odpowiedzieć osobno na trzy pytania.
-
-1. Czy organizacja uzyskuje na czas wiarygodną wiedzę i zna jej granice?
-2. Czy ustalenia wpływają na decyzje i działania?
-3. Czy organizacja rozpoznaje, co te działania zmieniły dla użytkowników?
-
----
-
-## 7. Podstawa i granice stosowania
-
-Macierz opracowano na podstawie uzgodnionej koncepcji zalecenia 21 i trzeciej wersji macierzy, z uwzględnieniem rozstrzygnięć autora. Powiązania odnoszą się do wersji 5 zalecenia i załączników Z1–Z7 po łącznej weryfikacji. Przykłady są ilustracyjne. Granice poziomów sprawdzono analitycznie i scenariuszowo. Ich przydatność w różnych podmiotach wymaga oceny na podstawie rzeczywistych wdrożeń.
-
+W opracowaniu wykorzystano wsparcie sztucznej inteligencji.

@@ -4,12 +4,16 @@ title: Przetwarzanie wyników obserwowania i oceniania stanu dostępności i zgo
 description: Zasady przekształcania informacji uzyskanych podczas obserwowania i oceniania w udokumentowaną wiedzę o stanie dostępności i zgodności rozwiązania cyfrowego.
 sidebar_label: Przetwarzanie wyników
 sidebar_position: 5
-tags: [dostępność cyfrowa, obserwacja, ocena dostępności, ocena zgodności, ocena wpływu, materiały dowodowe, wiedza o stanie]
+tags: [obserwacja, ocena dostępności, ocena zgodności, ocena wpływu, materiały dowodowe, wiedza o stanie]
 opracowanie: Stefan Wajda
 data_zgloszenia: 12 lipca 2026 r.
-ostatnia_aktualizacja: 21 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z3 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel dokumentu
 

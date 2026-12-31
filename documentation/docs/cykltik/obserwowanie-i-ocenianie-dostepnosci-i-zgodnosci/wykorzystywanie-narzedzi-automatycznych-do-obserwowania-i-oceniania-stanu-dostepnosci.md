@@ -7,9 +7,13 @@ sidebar_position: 9
 tags: [obserwacja, ocena dostępności, ocena zgodności, narzędzia automatyczne, automatyczna analiza]
 opracowanie: Stefan Wajda
 data_zgloszenia: 13 lipca 2026 r.
-ostatnia_aktualizacja: 21 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z7 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel dokumentu
 

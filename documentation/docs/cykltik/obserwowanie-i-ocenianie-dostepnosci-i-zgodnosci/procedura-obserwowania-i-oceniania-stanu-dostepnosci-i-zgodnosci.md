@@ -4,12 +4,16 @@ title: Procedura obserwowania i oceniania stanu dostępności i zgodności
 description: Przykładowa procedura pozyskiwania i oceniania informacji o dostępności i zgodności rozwiązania cyfrowego, wykorzystywania ustaleń w decyzjach oraz sprawdzania rezultatów działań dla użytkowników.
 sidebar_label: Procedura obserwowania i oceniania
 sidebar_position: 3
-tags: [dostępność cyfrowa, ocena dostępności, ocena zgodności, obserwowanie stanu, testowanie dostępności, wiedza o stanie dostępności, zakres rozpoznania]
+tags: [ocena dostępności, ocena zgodności, obserwowanie stanu, testowanie dostępności, wiedza o stanie dostępności, zakres rozpoznania]
 opracowanie: Stefan Wajda
 data_zgloszenia: 12 lipca 2026 r.
-ostatnia_aktualizacja: 21 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z1 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel procedury
 

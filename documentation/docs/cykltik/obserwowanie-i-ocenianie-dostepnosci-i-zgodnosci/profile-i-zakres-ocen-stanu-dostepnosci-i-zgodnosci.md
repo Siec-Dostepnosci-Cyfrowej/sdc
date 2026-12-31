@@ -4,12 +4,16 @@ title: Profile i zakres ocen stanu dostępności i zgodności
 description: Zasady rozróżniania ocen planowych i doraźnych, określania zakresu ocen oraz stosowania profilu wstępnego, rozszerzonego i pogłębionego podczas oceniania stanu dostępności i zgodności rozwiązań cyfrowych.
 sidebar_label: Profile i zakres ocen
 sidebar_position: 4
-tags: [oceny planowe, oceny doraźne, profile oceny, profil wstępny, profil rozszerzony, profil pogłębiony, zakres rozpoznania]
+tags: [ocena dostępności, ocena zgodności, obserwowanie stanu, oceny planowe, oceny doraźne, profile oceny, profil wstępny, profil rozszerzony, profil pogłębiony, wiedza o stanie dostępności, zakres rozpoznania]
 opracowanie: Stefan Wajda
 data_zgloszenia: 12 lipca 2026 r.
-ostatnia_aktualizacja: 21 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z2 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel dokumentu
 

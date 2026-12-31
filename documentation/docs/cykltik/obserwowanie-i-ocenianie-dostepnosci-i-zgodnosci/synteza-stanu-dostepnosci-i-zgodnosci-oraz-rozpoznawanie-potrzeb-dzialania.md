@@ -7,9 +7,13 @@ sidebar_position: 6
 tags: [obserwacja, ocena dostępności, ocena zgodności, ocena wpływu, podejmowanie decyzji]
 opracowanie: Stefan Wajda
 data_zgloszenia: 21 grudnia 2026 r.
-ostatnia_aktualizacja: 21 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku
+Załącznik Z4 do Opracowania zalecenia 21: [Obserwowanie i ocenianie stanu dostępności i zgodności rozwiązań cyfrowych](obserwowanie-i-ocenianie-stanu-dostepnosci-i-zgodnosci-rozwiazan-cyfrowych.md).
+:::
 
 ## 1. Cel dokumentu
 
