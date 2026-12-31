@@ -14,9 +14,11 @@ wersja_robocza: true
 
 
 ## 1. Cel procedury
+
 Celem niniejszej procedury jest określenie zasad i sposobu wnioskowania, oceny oraz wdrażania dostosowań i racjonalnych usprawnień w zakresie korzystania z technologii i treści cyfrowych, tak aby każdy pracownik miał równy dostęp do narzędzi, informacji i systemów niezbędnych do wykonywania pracy.
 
 ## 2. Zakres stosowania
+
 Procedura dotyczy wszystkich pracowników organizacji, w tym osób zatrudnionych na umowę o pracę, współpracowników oraz stażystów, którzy:
 - doświadczają trudności w korzystaniu z technologii lub treści cyfrowych z powodu indywidualnych potrzeb (np. niepełnosprawności, ograniczeń wzroku, słuchu, ruchu),
 - lub zgłaszają potrzebę dostosowania środowiska cyfrowego do efektywnego wykonywania obowiązków.
@@ -40,6 +42,7 @@ Procedura dotyczy wszystkich pracowników organizacji, w tym osób zatrudnionych
 ## 5. Etapy procesu
 
 ### Etap 1. Zgłoszenie wniosku
+
 1. Pracownik składa wniosek o dostosowanie poprzez:
    - formularz elektroniczny w intranecie,  
    - wiadomość e-mail na adres: **dostosowania@firma.pl**,  
@@ -50,6 +53,7 @@ Procedura dotyczy wszystkich pracowników organizacji, w tym osób zatrudnionych
    - ewentualne załączniki lub przykłady błędów.
 
 ### Etap 2. Analiza wniosku
+
 1. Dział kadr przekazuje wniosek do odpowiednich działów (np. IT, BHP, dostępność cyfrowa).
 2. Dokonywana jest ocena:
    - czy zgłoszenie dotyczy rzeczywistej bariery cyfrowej,
@@ -58,29 +62,35 @@ Procedura dotyczy wszystkich pracowników organizacji, w tym osób zatrudnionych
 3. W razie potrzeby prowadzone są konsultacje z pracownikiem lub specjalistą ds. dostępności.
 
 ### Etap 3. Decyzja i wdrożenie
+
 1. Dział kadr informuje pracownika o decyzji i planie wdrożenia.  
 2. Dział IT lub inny odpowiedzialny dział realizuje dostosowanie (np. instalacja oprogramowania, zmiana ustawień systemu, udostępnienie alternatywnego formatu treści).  
 3. Czas realizacji nie powinien przekroczyć **30 dni roboczych** od przyjęcia wniosku, chyba że wymaga to zakupów lub modyfikacji systemu.
 
 ### Etap 4. Ocena skuteczności
+
 1. Po wdrożeniu usprawnienia Dział kadr lub przełożony kontaktuje się z pracownikiem w celu oceny skuteczności rozwiązania.  
 2. W razie potrzeby dokonuje się dalszych korekt.  
 
 ### Etap 5. Dokumentacja
+
 1. Dział kadr prowadzi rejestr wniosków i wdrożonych dostosowań.  
 2. Dane te są przetwarzane z zachowaniem zasad poufności i ochrony danych osobowych.
 
 ## 6. Zasady poufności i równego traktowania
+
 - Wszelkie wnioski i informacje o potrzebach pracownika są **traktowane poufnie**.  
 - Złożenie wniosku **nie może powodować żadnych negatywnych konsekwencji** dla pracownika.  
 - Organizacja zapewnia, że wszyscy pracownicy mają **równy dostęp do informacji i systemów cyfrowych**.
 
 ## 7. Monitorowanie i doskonalenie
+
 - Dział kadr wraz z działem IT i pełnomocnikiem ds. dostępności przeprowadzają **coroczną ocenę skuteczności** procesu.  
 - Wyniki oceny mogą prowadzić do aktualizacji procedury, polityki dostępności cyfrowej lub wdrożenia nowych narzędzi.  
 - Organizacja zapewnia **regularne szkolenia** dla pracowników i kadry kierowniczej z zasad dostępności cyfrowej i racjonalnych usprawnień.
 
 ## 8. Postanowienia końcowe
+
 - Procedura wchodzi w życie z dniem ………….  
 - Nadzór nad realizacją i aktualizacją dokumentu sprawuje Dział kadr.  
 - Załączniki:
@@ -88,6 +98,6 @@ Procedura dotyczy wszystkich pracowników organizacji, w tym osób zatrudnionych
   - Lista przykładowych narzędzi wspomagających (np. czytniki ekranu, powiększalniki, oprogramowanie rozpoznawania mowy)
   
   
-## Uwaga dotycząca wdrożenia:
+## Uwaga dotycząca wdrożenia
 
 Dokument wprowadzający i określający procedurę oraz wszystkie załączniki należy przygotować zarówno w formie dokumentów papierowych, jak i w formach dostępnych dokumentów cyfrowych do publikacji na stronach internetowych i w sieci wewnętrznej.   

@@ -127,5 +127,6 @@ Dokument przedstawia **rekomendowane rozwiązanie** opracowane w ramach prac Sie
 
 
 ## Źródła, opracowania
+
 1. [Procurement accessibility guidance](https://www.makethingsaccessible.com/guides/procurement-accessibility-guidance/)
 2. [Procurement scoring and maturity](https://www.makethingsaccessible.com/guides/procurement-scoring-and-maturity/)

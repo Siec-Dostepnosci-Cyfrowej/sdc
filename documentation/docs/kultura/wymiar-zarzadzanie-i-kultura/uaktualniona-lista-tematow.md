@@ -15,120 +15,138 @@ Zestaw tematów został opracowany na podstawie analizy braków w wymiarze **Zar
 
 ## 1. Zalecenie: Polityka dostępności cyfrowej organizacji (dokument nadrzędny)
 
-### Zakres:
+### Zakres
+
 - Cele strategiczne w obszarze dostępności
 - Powiązanie z misją i strategią organizacji
 - Zakres odpowiedzialności kierownictwa
 - Powiązanie z pozostałymi wymiarami
 - Mechanizm aktualizacji dokumentu
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak nadrzędnego dokumentu integrującego wszystkie działania w zakresie dostępności cyfrowej.
 
 ---
 
 ## 2. Zalecenie: Model zarządzania dostępnością cyfrową (struktura i role)
 
-### Zakres:
+### Zakres
+
 - Wyznaczenie koordynatora ds. dostępności
 - Określenie ról dostępnościowych w różnych działach
 - Model współpracy między działami
 - Schemat raportowania do kierownictwa
 - Wersja dla organizacji wielopoziomowych
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Istnieją projekty cząstkowe, lecz brak spójnej struktury zarządzania dostępnością.
 
 ---
 
 ## 3. Zalecenie: System monitorowania i raportowania stanu dostępności
 
-### Zakres:
+### Zakres
+
 - Wskaźniki (KPI) dla wszystkich wymiarów
 - Cykliczne raporty (np. kwartalne, roczne)
 - Włączenie wyników audytów i zgłoszeń
 - Raportowanie do kierownictwa i organu nadzorującego
 - Publikacja wybranych informacji
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Monitoring funkcjonuje operacyjnie, ale brak jednolitego systemu raportowania strategicznego.
 
 ---
 
 ## 4. Zalecenie: Integracja dostępności z zarządzaniem ryzykiem organizacji
 
-### Zakres:
+### Zakres
+
 - Identyfikacja ryzyk prawnych i reputacyjnych
 - Ocena wpływu braku dostępności na realizację zadań publicznych
 - Włączenie dostępności do rejestru ryzyk
 - Procedura eskalacji ryzyk krytycznych
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak formalnego powiązania dostępności z systemem zarządzania ryzykiem.
 
 ---
 
 ## 5. Zalecenie: Włączenie dostępności do planowania strategicznego i budżetowego
 
-### Zakres:
+### Zakres
+
 - Plan finansowania działań dostępnościowych
 - Uwzględnienie dostępności w planach inwestycyjnych
 - Plan wieloletni działań naprawczych
 - Powiązanie z zamówieniami publicznymi
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Dostępność nie zawsze jest uwzględniana na etapie planowania budżetu i inwestycji.
 
 ---
 
 ## 6. Zalecenie: Kultura organizacyjna sprzyjająca dostępności
 
-### Zakres:
+### Zakres
+
 - Regularne komunikaty kierownictwa o znaczeniu dostępności
 - Działania promujące świadomość (kampanie, wydarzenia)
 - Uznanie i docenianie dobrych praktyk
 - Mechanizmy zgłaszania innowacji
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brakuje systemowych działań wzmacniających kulturę dostępności.
 
 ---
 
 ## 7. Zalecenie: Samoocena dojrzałości organizacji w zakresie dostępności
 
-### Zakres:
+### Zakres
+
 - Narzędzie samooceny (np. na bazie W3C Accessibility Maturity Model)
 - Okresowa ewaluacja poziomu dojrzałości
 - Plan działań naprawczych
 - Publikacja podsumowania wyników
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brakuje cyklicznej samooceny poziomu dojrzałości organizacji.
 
 ---
 
 ## 8. Zalecenie: Nadzór nad dostępnością w jednostkach podległych i projektach zewnętrznych
 
-### Zakres:
+### Zakres
+
 - Minimalne standardy dla jednostek podległych
 - Model raportowania do jednostki nadrzędnej
 - Kontrola projektów finansowanych zewnętrznie
 - Ujednolicone wytyczne dla całej struktury
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak systemowego nadzoru w strukturach rozproszonych.
 
 ---
 
 ## 9. Zalecenie: Procedura przeglądu i aktualizacji regulacji wewnętrznych
 
-### Zakres:
+### Zakres
+
 - Harmonogram przeglądów polityk i procedur
 - Aktualizacja przy zmianie norm (WCAG, EN 301 549, EAA)
 - Mechanizm konsultacji międzydziałowych
 - Dokumentowanie zmian
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brakuje formalnego mechanizmu utrzymania spójności regulacyjnej w czasie.
 
 ---

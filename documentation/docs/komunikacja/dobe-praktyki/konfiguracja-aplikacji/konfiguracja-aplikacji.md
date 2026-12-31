@@ -12,15 +12,19 @@ ostatnia_aktualizacja: 20 lutego 2026 r.
 
 
 ## Nazwa dobrej praktyki
+
 Wprowadzenie domyślnych ustawień dostępności dla aplikacji cyfrowych w organizacji wykorzystywanych do komunikacji
 
-## Wymiar dostępności:
+## Wymiar dostępności
+
 Komunikacja
 
 ## Podmiot realizujący dobrą praktykę
+
 Instytucja publiczna (np. urząd centralny, muzeum, biblioteka)
 
 ## Powód realizacji dobrej praktyki
+
 Jedną z przeszkód w skutecznym wprowadzaniu dostępności cyfrowej w instytucji publicznej jest wielość obowiązków pracowników. Konieczność dbania o dostępność cyfrową zwiększa tę listę. Przygotowanie szablonów wykorzystywanych dokumentów oraz skonfigurowania ustawień aplikacji z pakietu MS Office (aplikacji biurowych) i innych wykorzystywanych do komunikacji tak, żeby od razu miały odpowiednie cechy zmniejsza ilość zadań, które trzeba wypełniać. To sprzyja wprowadzaniu dostępności cyfrowej w organizacji.
 
 ---
@@ -28,12 +32,14 @@ Jedną z przeszkód w skutecznym wprowadzaniu dostępności cyfrowej w instytucj
 ## Charakterystyka dobrej praktyki
 
 ### Zakres dobrej praktyki
+
 - Ujednolicenie szablonów dokumentów (.dotm, .docx, .pptx, szablony umów, szablony prezentacji firmowych itp.) z domyślnymi ustawieniami dostępności.
 - Konfiguracja narzędzi do publikacji treści (CMS, intranet) zgodnie z WCAG 2.1 AA.
 - Wprowadzenie standardów dla spotkań online (Teams, Zoom) – np. napisy na żywo, kontrast interfejsu.
 - Szkolenia dla pracowników w zakresie korzystania z ustawień dostępności.
 
 ### Cel dobrej praktyki
+
 Zapewnienie spójnych, dostępnych i zgodnych z prawem ustawień dla narzędzi cyfrowych wykorzystywanych w komunikacji organizacyjnej – zarówno w procesie tworzenia dokumentów (np. szablony Word, PowerPoint), publikacji treści, jak i prowadzenia spotkań online (np. Microsoft Teams). Wprowadzenie domyślnych ustawień dostępności:
 - **Zapewnia zgodność z prawem** i minimalizuje ryzyko sankcji.
 - **Zwiększa inkluzywność** – umożliwia korzystanie z narzędzi osobom z niepełnosprawnościami.
@@ -41,6 +47,7 @@ Zapewnienie spójnych, dostępnych i zgodnych z prawem ustawień dla narzędzi c
 - **Buduje wizerunek organizacji** jako odpowiedzialnej społecznie.
 
 ### Grupa docelowa
+
 Wszyscy pracownicy organizacji.
 
 ---
@@ -68,9 +75,11 @@ Wszyscy pracownicy organizacji.
 - Zbierane są opinie pracowników i użytkowników w celu dalszego usuwania błędów oraz ulepszania ustawień.
 
 ## Listy kontrolne ustawień dostępności dla podstawowych edytorów treści i aplikacji do komunikacji
+
 ::: do weryfikacji lub uzupełnienia :::
 
 ### Word (szablony dokumentów)
+
 - [ ] Ustaw domyślny wygląd nagłówków (H1, H2, H3) oraz innych styli w szablonie .dotm, style niezalecane dla organizacji wyłącz.
 - [ ] Ustaw czcionkę bezszeryfową (np. Arial) jako domyślną.
 - [ ] W ustawieniach styli zapewnij kontrast kolorów min. 4.5:1 między kolorem tła dokumentu a kolorem fontu.
@@ -79,6 +88,7 @@ Wszyscy pracownicy organizacji.
 - [ ] Włącz automatyczne sprawdzanie dostępności w Word.
 
 ### Microsoft Teams (spotkania online)
+
 - [ ] Włącz napisy na żywo w ustawieniach spotkań.
 - [ ] Ustaw domyślną opcję nagrywania z napisami.
 - [ ] Włącz możliwość tłumaczenia na język migowy (jeśli dostępne).
@@ -87,6 +97,7 @@ Wszyscy pracownicy organizacji.
 - [ ] Przygotuj instrukcje obsługi z wykorzystaniem klawiatury. 
 
 ### CMS / Publikacja treści
+
 - [ ] Włącz automatyczne generowanie atrybutów ALT dla obrazów (wymaga manualnej weryfikacji osoby zatwierdzającej publikację).
 - [ ] Zapewnij możliwość dodawania tekstowej alternatywy dla publikowanych treści multimedialnych (transkrypcje, napisy rozszerzone, audiodeskrypcje, opisy alternatywne).
 - [ ] Ustaw domyślny szablon publikacji zgodny z WCAG 2.1 dla wykorzystywanych edytorów treści.
@@ -98,6 +109,7 @@ Wszyscy pracownicy organizacji.
 ---
 
 ## Zasoby / koszty
+
 1. **Zasoby ludzkie:** Zespół IT (konfiguracja aplikacji), zespół ds. dostępności, dział komunikacji.
 2. **Koszty:**
 - Licencje na oprogramowanie (np. Microsoft 365, narzędzia do napisów).
@@ -108,6 +120,7 @@ Wszyscy pracownicy organizacji.
 ---
 
 ## Opis osiągniętych rezultatów
+
 1. Wszystkie dokumenty tworzone w organizacji spełniają minimalne wymagania dostępności (np. poprawna struktura nagłówków, kontrast).
 2. Spotkania online są dostępne dzięki napisom na żywo i materiałom w formatach dostępnych.
 3. Publikowane treści w intranecie i na stronie www są zgodne z WCAG 2.1 AA i dobrymi praktykami.
@@ -116,6 +129,7 @@ Wszyscy pracownicy organizacji.
 ---
 
 ## Sposób pomiaru rezultatów
+
 1. Audyt dostępności dokumentów oraz treści przed i po wdrożeniu (np. narzędzia Microsoft Accessibility Checker, WAVE).
 2. Statystyki użycia funkcji dostępności (np. napisy w Teams).
 3. Ankieta wśród pracowników – ocena łatwości korzystania z nowych ustawień (przed zmiana i po zmianie).
@@ -124,6 +138,7 @@ Wszyscy pracownicy organizacji.
 ---
 
 ## Diagram procesu wdrożenia i doskonalenia
+
 ```mermaid
 flowchart TD
     A[Analiza potrzeb] --> B[Projekt szablonów]

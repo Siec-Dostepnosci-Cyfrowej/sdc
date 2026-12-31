@@ -75,12 +75,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna podstawowe zasady dostępności treści internetowych,  
 - rozumie znaczenie struktury i semantyki treści,  
 - zna typowe błędy dostępności w treściach WWW,  
 - rozumie wpływ sposobu publikacji treści na ich dostępność.  
 
 ### Umiejętności  
+
 - tworzy dostępne treści w systemie CMS,  
 - stosuje strukturę i hierarchię informacji,  
 - przygotowuje dostępne elementy graficzne i linki,  
@@ -88,6 +90,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - weryfikuje podstawowe aspekty dostępności treści przed publikacją.  
 
 ### Kompetencje społeczne  
+
 - uwzględnia potrzeby różnych użytkowników,  
 - dba o jakość i dostępność publikowanych treści,  
 - współpracuje z zespołem redakcyjnym i technicznym,  

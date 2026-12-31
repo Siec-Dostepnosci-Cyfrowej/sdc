@@ -39,19 +39,23 @@ Nie wymagamy podawania informacji medycznych — wystarczy opisać problem i jeg
 W dużej instytucji dostępne są **formalnie określone kanały**:
 
 ### System ticketowy / ServiceDesk
+
 - wybierz kategorię „Dostępność cyfrowa / Dostosowania stanowiska pracy”,
 - opisz problem w kilku zdaniach.
 
 ### Formularz elektroniczny
+
 - dostępny w Intranecie / Portalu Pracownika,
 - w pełni zgodny z WCAG 2.1.
 
 ### E-mail
+
 - dział HR: …………………………………
 - koordynator dostępności: …………………………………
 - dział IT / Helpdesk: ………………………………… 
 
 ### Przez przełożonego
+
 Przełożony rejestruje zgłoszenie zgodnie z procedurą.
 
 ---
@@ -68,9 +72,11 @@ Przełożony rejestruje zgłoszenie zgodnie z procedurą.
 ## 4. Jak wygląda proces po zgłoszeniu?
 
 ### Krok 1 – Rejestracja
+
 Zgłoszenie otrzymuje numer sprawy. Pracownik otrzymuje potwierdzenie.
 
 ### Krok 2 – Analiza
+
 Analizę prowadzą odpowiednie zespoły:
 - IT – ocena techniczna,
 - HR – sprawy organizacyjne,
@@ -78,18 +84,22 @@ Analizę prowadzą odpowiednie zespoły:
 - BHP – ergonomia (jeśli dotyczy).
 
 ### Krok 3 – Ustalenie rozwiązania
+
 Dobierane jest rozwiązanie zgodnie z zasadą indywidualizacji i racjonalnych usprawnień.
 
 ### Krok 4 – Decyzja
+
 Decyzję podejmuje kierownik działu lub osoba wskazana w procedurze. Pracownik otrzymuje decyzję w systemie lub e-mailem.
 
 ### Krok 5 – Wdrożenie
+
 Wdrażaniem zajmują się:
 - dział IT – instalacja, konfiguracja, sprzęt,
 - administracja – wyposażenie stanowiska,
 - dział szkoleń – materiały i instruktaże.
 
 ### Krok 6 – Zamknięcie sprawy
+
 Pracownik potwierdza skuteczność usprawnienia. Sprawa zostaje zamknięta.
 
 ---
@@ -97,22 +107,26 @@ Pracownik potwierdza skuteczność usprawnienia. Sprawa zostaje zamknięta.
 ## 5. Najczęstsze usprawnienia w dużych instytucjach
 
 ### Sprzęt i stanowisko pracy
+
 - monitory wysokiej rozdzielczości,
 - urządzenia ergonomiczne,
 - alternatywne urządzenia wskazujące.
 
 ### Oprogramowanie i technologie wspomagające
+
 - czytniki ekranu (NVDA, JAWS),
 - powiększalniki,
 - narzędzia rozpoznawania mowy,
 - profile dostępności.
 
 ### Treści cyfrowe
+
 - dokumenty zgodne z WCAG 2.1 i PDF/UA,
 - prezentacje dostępne,
 - napisy, transkrypcje, audiodeskrypcja.
 
 ### Organizacja pracy
+
 - elastyczne godziny,
 - praca zdalna (zgodnie z regulaminem),
 - alternatywna forma komunikacji.

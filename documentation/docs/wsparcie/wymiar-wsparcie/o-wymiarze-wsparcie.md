@@ -40,23 +40,29 @@ Dojrzałe wsparcie zapewnia:
 ### Podstawowe elementy wymiaru Wsparcie
 
 #### 1. Dostępne kanały kontaktu i pomocy
+
 Organizacja zapewnia różnorodne, dostępne kanały zgłaszania problemów: formularze online, adresy e-mail, numery telefonów, punkty obsługi oraz alternatywne formaty kontaktu dla osób, które nie mogą korzystać z typowych form komunikacji.  
 Ważna jest **ich dostępność**, zarówno techniczna (WCAG 2.1/2.2, dostępność telefoniczna), jak i organizacyjna (jasne instrukcje, widoczność na stronie, zrozumiałość komunikatów).
 
 #### 2. Dostępne instrukcje i materiały pomocnicze
+
 Organizacja udostępnia pomoc w formie instrukcji, przewodników, filmów, FAQ i innych materiałów dotyczących korzystania z systemów i usług cyfrowych — we wszystkich formach przyjaznych użytkownikom, w tym osobom z niepełnosprawnościami (napisy, audiodeskrypcja, prosta struktura, tekst łatwy do czytania, dostępne PDF/UA, alternatywy dla multimediów).
 
 #### 3. Udzielanie pomocy w korzystaniu z usług cyfrowych
+
 Wsparcie obejmuje zarówno pomoc techniczną, jak i pomoc w „załatwieniu sprawy” za pomocą narzędzi cyfrowych. W razie potrzeby pomoc ta może polegać na udzieleniu wsparcia zastępczego (np. asysty), przy zachowaniu zasad bezpieczeństwa oraz poszanowania prywatności użytkownika.
 
 #### 4. Analiza zgłoszeń i doskonalenie usług
+
 Wymiar „Wsparcie” nie ogranicza się do przyjmowania zgłoszeń — obejmuje również analizę ich treści i przyczyn, identyfikowanie powtarzających się problemów, a następnie współpracę z innymi komórkami organizacyjnymi w celu ich eliminowania.  
 Zgłoszenia są traktowane jako **informacja zwrotna od użytkowników**, a ich analiza wspiera stałe doskonalenie dostępności cyfrowej.
 
 #### 5. Wsparcie dla pracowników
+
 Organizacja wspiera pracowników w korzystaniu z narzędzi cyfrowych, zwłaszcza jeśli mają indywidualne potrzeby związane z niepełnosprawnością. Obejmuje to m.in. zapewnienie dostępnych narzędzi pracy, procedur zgłaszania potrzeb, szybkich mechanizmów organizacyjnych oraz udzielanie pomocy w czasie rzeczywistym.
 
 #### 6. Wsparcie organizacyjne
+
 Wsparcie jest osadzone w strukturach organizacyjnych i objęte stosownymi procedurami, KPI oraz nadzorem.  
 W modelu dojrzałości organizacja rozwija:  
 - **standardy i instrukcje postępowania**,  
@@ -100,6 +106,7 @@ Dojrzała organizacja potrzebuje obu wymiarów — ale są to różne procesy i 
 ### 2. Zakres wymiaru *Wsparcie*
 
 #### 2.1. Wsparcie dla pracowników (użytkowników wewnętrznych)
+
 - pomoc w obsłudze narzędzi i usług cyfrowych,
 - dostępne instrukcje, podręczniki i przewodniki użytkownika,
 - procedury zgłaszania problemów,
@@ -108,23 +115,27 @@ Dojrzała organizacja potrzebuje obu wymiarów — ale są to różne procesy i 
 - pomoc oferowana przez pierwszą linię wsparcia (helpdesk).
 
 #### 2.2. Wsparcie dla użytkowników zewnętrznych
+
 - dostępne i alternatywne kanały kontaktu,
 - dostępne instrukcje korzystania z usług,
 - możliwość zgłaszania problemów z dostępnością,
 - realizacja racjonalnych usprawnień w kontaktach z instytucją.
 
 #### 2.3. Wsparcie techniczne i operacyjne
+
 - dostępne narzędzia współpracy (wideokonferencje, webinary, formularze),
 - dostępność procesów logowania, rejestracji i obsługi kont,
 - testowanie dostępności nowych rozwiązań.
 
 #### 2.4. Wsparcie systemowe (zarządzanie wsparciem)
+
 - monitoring zgłoszeń,
 - analiza barier,
 - raportowanie stanu dostępności,
 - planowanie działań naprawczych i prewencyjnych.
 
 #### 2.5. Wsparcie edukacyjne
+
 - szkolenia pracowników obsługi i wsparcia,
 - szkolenia specjalistyczne,
 - dostępne materiały szkoleniowe.
@@ -134,6 +145,7 @@ Dojrzała organizacja potrzebuje obu wymiarów — ale są to różne procesy i 
 ### 3. Poziomy dojrzałości
 
 #### 3.1. Poziom Integracji
+
 Organizacja:
 
 - posiada podstawowe procedury wsparcia,
@@ -144,6 +156,7 @@ Organizacja:
 - realizuje racjonalne usprawnienia.
 
 #### 3.2. Poziom Optymalizacji
+
 Organizacja:
 
 - działa systemowo i monitoruje jakość wsparcia,
@@ -163,21 +176,25 @@ Organizacja:
 #### A. Wsparcie dla pracowników (użytkowników wewnętrznych)
 
 #### A1. Polityki i procedury
+
 - Udokumentowana polityka wsparcia pracowników w zakresie dostępności cyfrowej.  
 - Procedura udzielania racjonalnych usprawnień.  
 - Procedura zgłaszania problemów technicznych i barier.  
 - Dostępność i przejrzystość wszystkich procedur.
 
 #### A2. Kanały wsparcia
+
 - Funkcjonujący helpdesk zapewniający dostępne formy kontaktu.  
 - Alternatywne formy komunikacji (tekst, wideo, kontakt asystowany).  
 - Dostępny cyfrowo rejestr zgłoszeń.
 
 ####  A3. Równy dostęp do narzędzi pracy
+
 - Narzędzia cyfrowe spełniają standardy dostępności.  
 - Pracownicy mają dostęp do technologii wspomagających.
 
 #### A4. Dokumenty i materiały wewnętrzne
+
 - Dostępne instrukcje i przewodniki użytkownika.  
 - Dostępne materiały szkoleniowe (napisy, alternatywy tekstowe).
 
@@ -186,15 +203,18 @@ Organizacja:
 ### B. Wsparcie dla użytkowników zewnętrznych
 
 #### B1. Dostępne kanały komunikacji
+
 - Co najmniej dwa dostępne kanały kontaktu.  
 - Możliwość kontaktu tekstowego i głosowego.  
 - Formularze kontaktowe zgodne z WCAG.
 
 #### B2. Polityka udzielania usprawnień klientom
+
 - Opublikowana polityka racjonalnych usprawnień.  
 - Jasny proces zgłaszania potrzeby usprawnienia.
 
 #### B3. Pomoc cyfrowa
+
 - Dostępne instrukcje i FAQ.  
 - Publikowane obejścia (fallback) w przypadku niedostępności usług.
 
@@ -203,11 +223,13 @@ Organizacja:
 ### C. Wsparcie operacyjne i techniczne
 
 #### C1. Narzędzia i systemy
+
 - Dostępny system zgłoszeń.  
 - Dostępne narzędzia wideokonferencyjne.  
 - Zgodność usług cyfrowych z WCAG.
 
 #### C2. Procesy operacyjne
+
 - Testy dostępności po wdrożeniu nowych usług.  
 - Nadawanie priorytetów usterkom dostępności.  
 - System przydzielania odpowiedzialności za usunięcie barier.
@@ -217,10 +239,12 @@ Organizacja:
 ### D. Informacja zwrotna i doskonalenie usług
 
 #### D1. Informacja zwrotna
+
 - Możliwość zgłaszania problemów z dostępnością.  
 - Analiza danych o zgłoszeniach.
 
 #### D2. Raportowanie i planowanie
+
 - Coroczne lub kwartalne raporty o dostępności.  
 - Działania naprawcze oparte na analizach.  
 - Przeglądy usług.
@@ -230,10 +254,12 @@ Organizacja:
 ### E. Wsparcie szkoleniowe
 
 #### E1. Szkolenia specjalistyczne
+
 - Szkolenia dla helpdesku i obsługi klienta.  
 - Szkolenia IT dotyczące dostępności TIK.
 
 #### E2. Materiały szkoleniowe
+
 - Materiały szkoleniowe w formach dostępnych cyfrowo.  
 - Cykliczne szkolenia przypominające.
 
@@ -242,10 +268,12 @@ Organizacja:
 ### F. Zarządzanie, nadzór i współpraca
 
 #### F1. Koordynacja
+
 - Wyznaczona osoba lub jednostka odpowiedzialna za wsparcie.  
 - Integracja działań wsparcia między działami.
 
 #### F2. Standardy i dokumenty
+
 - Wsparcie jako element polityki dostępności cyfrowej.  
 - Zestaw standardów obsługi użytkowników z niepełnosprawnościami.
 
@@ -288,11 +316,13 @@ W małych podmiotach może to obejmować nawet jedną osobę pełniącą rolę p
 Choć oba wymiary dotyczą pracowników i osób z niepełnosprawnościami, koncentrują się na różnych obszarach:
 
 #### **Personel**
+
 - dotyczy pracowników jako osób zatrudnionych,
 - obejmuje rekrutację, rozwój, dostępność narzędzi pracy, polityki HR,
 - kładzie nacisk na role zawodowe i włączające środowisko pracy.
 
 #### **Wsparcie**
+
 - dotyczy korzystania z technologii i usług cyfrowych,
 - obejmuje pomoc techniczną, obsługę klienta, racjonalne usprawnienia,
 - skupia się na dostępności narzędzi, informacji i procesów wsparcia.
@@ -309,11 +339,13 @@ Choć oba wymiary dotyczą pracowników i osób z niepełnosprawnościami, konce
 Oba wymiary dotyczą uczenia i działania, ale z innych perspektyw:
 
 #### **Wiedza i umiejętności**
+
 - dotyczy kompetencji pracowników,
 - obejmuje szkolenia, certyfikacje, rozwój wiedzy i ocenę kwalifikacji,
 - koncentruje się na tym, co pracownicy *potrafią zrobić*.
 
 #### **Wsparcie**
+
 - dotyczy pomocy w korzystaniu z technologii i usług,
 - obejmuje narzędzia, instrukcje, punkty kontaktu, zgłoszenia problemów,
 - koncentruje się na *ułatwianiu dostępu* i rozwiązywaniu barier.
@@ -408,11 +440,13 @@ Duże organizacje potrzebują również **jednolitej polityki wsparcia**, jasnyc
 Choć oba wymiary dotyczą pracowników i osób z niepełnosprawnościami, ich zakresy są odmienne:
 
 #### **Personel**
+
 - koncentruje się na organizacji pracy pracowników,
 - obejmuje równe traktowanie, dostępne procesy HR, rekrutację, rozwój i awans,
 - akcentuje obecność doświadczenia niepełnosprawności w codziennej pracy.
 
 #### **Wsparcie**
+
 - dotyczy pomocy w korzystaniu z narzędzi oraz usług cyfrowych,
 - obejmuje obsługę klienta, helpdesk, procedury racjonalnych usprawnień,
 - skupia się na likwidowaniu bieżących barier użytkownika.
@@ -428,11 +462,13 @@ Choć oba wymiary dotyczą pracowników i osób z niepełnosprawnościami, ich z
 Różnica sprowadza się do tego, *kto od kogo czego potrzebuje* oraz *w jakim celu*:
 
 #### **Wiedza i umiejętności**
+
 - dotyczy kompetencji pracowników,
 - obejmuje szkolenia, rozwój umiejętności, ciągłe doskonalenie,
 - celem jest to, by pracownicy **umieli** działać zgodnie z zasadami dostępności.
 
 #### **Wsparcie**
+
 - dotyczy dostarczania pomocy, instrukcji, usprawnień, narzędzi,
 - obejmuje udzielanie wsparcia klientom i pracownikom,
 - celem jest to, by użytkownicy mogli **bez przeszkód korzystać** z technologii i usług.

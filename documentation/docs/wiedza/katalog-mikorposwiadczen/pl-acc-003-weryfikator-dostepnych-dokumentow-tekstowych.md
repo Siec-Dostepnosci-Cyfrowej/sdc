@@ -75,12 +75,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - rozumie znaczenie dostępności dokumentów w kontekście działania organizacji,  
 - zna podstawowe wymagania dostępności dotyczące dokumentów tekstowych,  
 - zna najczęstsze błędy dostępności i ich wpływ na użytkowników,  
 - rozumie rolę weryfikacji jako elementu kontroli jakości.  
 
 ### Umiejętności  
+
 - przeprowadza szybką ocenę dostępności dokumentu,  
 - identyfikuje podstawowe błędy dostępności,  
 - korzysta z narzędzi i list kontrolnych wspierających weryfikację,  
@@ -88,6 +90,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - podejmuje decyzję o dopuszczeniu dokumentu lub konieczności poprawy.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie w procesie zatwierdzania treści,  
 - komunikuje uwagi w sposób jasny i konstruktywny,  
 - wspiera autorów dokumentów w poprawie jakości treści,  

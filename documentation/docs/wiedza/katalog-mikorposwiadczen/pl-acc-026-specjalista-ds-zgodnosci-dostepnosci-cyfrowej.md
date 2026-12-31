@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna przepisy krajowe i unijne dotyczące dostępności cyfrowej,  
 - rozumie relację między przepisami prawa a standardami (WCAG, EN 301 549),  
 - zna zasady raportowania i obowiązki informacyjne organizacji,  
 - rozumie procesy kontroli i nadzoru nad dostępnością.  
 
 ### Umiejętności  
+
 - analizuje i interpretuje przepisy prawa,  
 - stosuje wymagania prawne w praktyce organizacyjnej,  
 - opracowuje procedury i dokumenty wewnętrzne,  
@@ -92,6 +94,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - wspiera procesy raportowania i postępowań.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie w zakresie zapewnienia zgodności,  
 - wspiera kierownictwo w podejmowaniu decyzji,  
 - komunikuje wymagania prawne w sposób zrozumiały,  
