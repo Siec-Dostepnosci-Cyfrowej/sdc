@@ -18,6 +18,11 @@ permissions:
   pull-requests: read
   contents: read
 
+# Kolejne commity w PR anulują nieaktualne przebiegi, zamiast je kolejkować
+concurrency:
+  group: require-one-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
   require-one-review:
     runs-on: ubuntu-latest
@@ -47,6 +52,13 @@ jobs:
             if (prAuthor === "dependabot[bot]") {
               core.notice("🤖 Dependabot PR – skipping review requirement ✅");
               core.setOutput("status", "approved");
+              return;
+            }
+
+            // 🚧 Draft PR – praca w toku (commity poprawek), bez wymogu akceptacji
+            if (pr.draft === true) {
+              core.notice("🚧 Draft PR – skipping review requirement ✅");
+              core.setOutput("status", "pending");
               return;
             }
 
@@ -88,6 +100,9 @@ jobs:
               core.notice(`✅ ${approvalCount} required reviewers approved: ${approvers.join(", ")}`);
               core.setOutput("status", "approved");
             } else {
+              // Non-blocking by design: ruleset dla main wymaga 2 akceptacji do merge'a;
+              // czerwony check tu tylko ukrywa prawdziwe błędy (np. builda) podczas pracy nad PR
               const remaining = requiredApprovals - approvalCount;
-              core.setFailed(`🛑 Waiting for ${remaining} more approval(s) from: ${reviewers.join(", ")} (approved so far: ${approvers.join(", ") || "none"})`);
+              core.warning(`🕒 Waiting for ${remaining} more approval(s) from: ${reviewers.join(", ")} (approved so far: ${approvers.join(", ") || "none"})`);
+              core.setOutput("status", "pending");
             }
