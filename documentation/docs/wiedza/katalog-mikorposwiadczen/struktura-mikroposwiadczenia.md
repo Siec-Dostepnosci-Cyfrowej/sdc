@@ -72,12 +72,15 @@ Kompetencje powinny być opisane jako zdolność do działania, a nie tylko wied
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - [co osoba rozumie]
 
 ### Umiejętności  
+
 - [co osoba potrafi zrobić]
 
 ### Kompetencje społeczne  
+
 - [jak działa w organizacji / zespole]
 
 ---

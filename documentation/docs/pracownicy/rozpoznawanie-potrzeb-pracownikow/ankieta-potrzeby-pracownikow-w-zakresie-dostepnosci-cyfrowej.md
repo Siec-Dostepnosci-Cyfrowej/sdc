@@ -32,7 +32,7 @@ Udział w ankiecie jest dobrowolny.
 * słabo
 * bardzo słabo
 
-### A2. Czy podczas wykonywania pracy napotykasz problemy związane z korzystaniem z:
+### A2. Czy podczas wykonywania pracy napotykasz problemy związane z korzystaniem z
 
 | Obszar                                       | Tak | Nie |
 | -------------------------------------------- | :-: | :-: |
@@ -100,7 +100,7 @@ Jakie?
 * rzadko
 * nigdy
 
-### C2. Czy występują problemy związane z:
+### C2. Czy występują problemy związane z
 
 | Rodzaj dokumentów           | Tak | Nie |
 | --------------------------- | :-: | :-: |

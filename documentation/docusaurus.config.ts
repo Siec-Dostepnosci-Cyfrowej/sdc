@@ -48,7 +48,6 @@ const config: Config = {
     },
 
 
-
     future: {
         v4: false,
     },
@@ -60,35 +59,43 @@ const config: Config = {
     //  PLUGINS
     // =====================================
 
-    plugins: [
+plugins: [
 
-        // Podmienia GlossaryPage z pluginu na naszą wersję (NormalModuleReplacementPlugin)
-        glossaryPageOverride,
+    // Podmienia GlossaryPage z pluginu na naszą wersję
+    // (NormalModuleReplacementPlugin)
+    glossaryPageOverride,
 
-        [
-            '@barrierenlos/docusaurus-prerender-mermaid',
-            {
-                contentPaths: ['docs'],
-                outputDir: 'img/diagrams',
-                outputFormat: 'svg',
-                mmdcArgs: [
-                    '-b',
-                    'transparent',
-                    '--puppeteerConfigFile',
-                    './puppeteer.config.json',
-                ],
-            },
-        ],
-
-        // Plugin nadal potrzebny — generuje stronę /slownik i komponent GlossaryTerm
-        [
-            'docusaurus-plugin-glossary',
-            {
-                glossaryPath: 'slownik/slownik.json',
-                routePath: '/sdc/slownik',
-            },
-        ],
+    [
+        '@barrierenlos/docusaurus-prerender-mermaid',
+        {
+            contentPaths: ['docs'],
+            outputDir: 'img/diagrams',
+            outputFormat: 'svg',
+            // Gotowe diagramy zapisujemy w repozytorium (poza static/, żeby nie trafiły na stronę)
+            // i używamy ich ponownie zamiast rysować od nowa.
+            cacheDir: '.mermaid-cache',
+            mmdcArgs: [
+                '-b',
+                'transparent',
+                '--puppeteerConfigFile',
+                './puppeteer.config.json',
+            ],
+        },
     ],
+
+    // Obsługuje załączniki HTML jako zasoby statyczne
+    './src/plugins/attachment-assets.js',
+
+    // Plugin nadal potrzebny — generuje stronę /slownik
+    // i komponent GlossaryTerm
+    [
+        'docusaurus-plugin-glossary',
+        {
+            glossaryPath: 'slownik/slownik.json',
+            routePath: '/sdc/slownik',
+        },
+    ],
+],
 
     // =====================================
     //  PRESETS

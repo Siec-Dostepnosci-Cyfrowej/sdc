@@ -13,18 +13,23 @@ wersja_robocza: true
 ---
 
 ## Nazwa dobrej praktyki
+
 Stworzenie kalendarza publikacji dotyczących dostępności cyfrowej
 
-## Wymiar dostępności:
+## Wymiar dostępności
+
 Komunikacja
 
 ## Podmiot realizujący dobrą praktykę
+
 Muzeum POLIN, osoba do kontaktu: Aleksandra Cybulska
 
 ## Powód realizacji dobrej praktyki
+
 Zauważono w Muzeum, gdy instytucja jasno informuje o dostępnych udogodnieniach, więcej osób ze szczególnymi potrzebami decyduje się na udział w organizowanych przez nią wydarzeniach. Informowanie o udogodnieniach oraz o otwartym i wspierającym podejściu instytucji jest ważną częścią komunikacji. Dlatego uznano, że sposób mówienia o dostępności - cyfrowej, architektonicznej i związanej z wydarzeniami - wymaga uporządkowania. Zaproponowano stworzenie kalendarza publikacji, który zbierze informacje z różnych obszarów działalności i pokaże, jakie są możliwości udziału w działaniach instytucji.
 
 ## Charakterystyka dobrej praktyki
+
 - **Zakres** 
 - Opracowanie rocznego kalendarza publikacji.
 - Określenie tematów publikacji w logicznej kolejności.
@@ -36,6 +41,7 @@ Zauważono w Muzeum, gdy instytucja jasno informuje o dostępnych udogodnieniach
 - **Grupa docelowa** – Autorzy treści, redaktorzy, weryfikatorzy, twórcy działań związanych z dostępnością (wydarzenia, dostosowania architektoniczne, zamówienia itp.), nowi pracownicy instytucji.
 
 ## Proces realizacji
+
 1. **Analiza potrzeb informacyjnych** – identyfikacja kluczowych obszarów dostępności cyfrowej.
 2. **Tworzenie kalendarza** – ustalenie harmonogramu publikacji (np. miesięcznego lub kwartalnego).
 3. **Stworzenie treści** – przygotowanie materiałów zgodnych z zasadami dostępności.
@@ -50,6 +56,7 @@ Zauważono w Muzeum, gdy instytucja jasno informuje o dostępnych udogodnieniach
 ---
 
 ## Zasoby / koszty
+
 - Pracownicy instytucji - koordynator_ka działań i zespół wykonawczy (specjaliści ds. dostępności, pracownicy_czki działów: promocji i marketingu, edukacji itp.)
 - Wykonawcy usług zewnętrznych (grafik, filmowiec/realizator audio i wideo, tłumacz_ka PJM) - w ramach posiadanego budżetu
 - Materiały informacyjne (tekst, zdjęcia, filmy) - przygotowywane wewnętrznie i na zamówienie
@@ -58,6 +65,7 @@ Zauważono w Muzeum, gdy instytucja jasno informuje o dostępnych udogodnieniach
 ---
 
 ## Opis osiągniętych rezultatów
+
 - Wzrost liczby i zasięgu dotarcia publikacji dotyczących dostępności w instytucji
 - Zmniejszenie liczby zgłoszeń dotyczących niedostępności
 - Spójna polityka komunikacyjna w zakresie dostępności w skali całej instytucji
@@ -67,18 +75,21 @@ Zauważono w Muzeum, gdy instytucja jasno informuje o dostępnych udogodnieniach
 ## Sposób pomiaru rezultatów - przykładowe działania lub wskaźniki pomiarowe
 
 ### Analiza podjętych działań
+
 - Ustalenie wskaźników (liczba publikacji, zasięg odbiorców, liczba wizyt osób z grupy docelowej - 1. pomiar przed wdrożeniem kalendarza i 2. pomiar na koniec okresu realizacji kalendarza).
 - Informacja zwrotna od pracowników i gości / klientów (ankiety, spotkania).
 - Comiesięczne raporty z realizacji zadania (wyrażone w przyjętych wskaźnikach) na potrzeby komórki organizacyjnej.
 - Aktualizacja kalendarza na podstawie wyników ewaluacji.
 
 ### Raportowanie / Rodzaje działań wykonywane w komórce organizacyjnej
+
 - Raporty dla kierownictwa o realizacji harmonogramu.
 - Komunikacja z zespołem pracowników nt. osiągniętych efektów i planowanych dalszych działań - newsletter wewnętrzny.
 
 ---
 
 ## Rekomendowane dobre praktyki
+
 - Stworzenie i implementacja w organizacji „Polityki dostępności cyfrowej”, której ww. harmonogram jest elementem
 
 ![Kalendarz publikacji - przepływ pracy](/komunikacja/dobre-praktyki/kalendarz-publikacji/kalendarz-publikacji.png)

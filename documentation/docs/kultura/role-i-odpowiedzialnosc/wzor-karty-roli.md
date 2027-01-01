@@ -8,7 +8,7 @@ keywords: [wiedza, umiejętności, kompetencje, kwalifikacje, role, odpowiedzial
 tags:  [wiedza, umiejętności, kompetencje, kwalifikacje, role, odpowiedzialności, pracownicy]
 opracowanie: Stefan Wajda 
 data_zgloszenia: 17 maja 2026 r.
-data_aktualizacji:  17 maja 2026 r.
+ostatnia_aktualizacja: 17 maja 2026 r.
 wersja_robocza: true
 ---
 
@@ -60,22 +60,26 @@ Przykładowo:
 
 #### 3.2. Relacje organizacyjne
 
-##### Rola współpracuje z:
+##### Rola współpracuje z
+
 - 
 - 
 - 
 
-#### Rola wspiera:
+#### Rola wspiera
+
 - 
 - 
 - 
 
-##### Rola otrzymuje wsparcie od:
+##### Rola otrzymuje wsparcie od
+
 - 
 - 
 - 
 
-##### Rola raportuje do:
+##### Rola raportuje do
+
 - 
 
 ---
@@ -99,8 +103,9 @@ Przykład:
 
 Lista typowych działań realizowanych w ramach roli.
 
-Przykład:
+Przykład
 - 
+
 - 
 - 
 

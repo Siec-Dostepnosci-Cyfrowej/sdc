@@ -140,7 +140,7 @@ Przetwarzanie zgłoszeń jest ważnym elementem systemowego zarządzania dostęp
 
 **Status**: przyjąć z uwagami
 
--  należy zredagować zalecenie i usunąć słowa „niniejszym”. 
+- należy zredagować zalecenie i usunąć słowa „niniejszym”. 
 
 ---
 

@@ -5,7 +5,7 @@ sidebar_label: O wymiarze Cykl życia TIK
 sidebar_position: 0
 opracowanie: Stefan Wajda
 data_zgloszenia: 28 lipca 2025 r.
-ostatnia_aktualizacja: 19 listopada 2025
+ostatnia_aktualizacja: 19 listopada 2025 r.
 wersja_robocza: true
 
 ---
@@ -63,38 +63,45 @@ Różnica:
 ### 5. Zakres wymiaru
 
 #### Planowanie i wymagania
+
 - uwzględnianie norm dostępności na etapie analizy potrzeb,
 - określanie wymagań dostępności w specyfikacjach i dokumentach projektowych,
 - analiza ryzyka braku dostępności.
 
 #### Projektowanie
+
 - stosowanie dostępnych komponentów i systemów projektowych,
 - adnotacje dostępności w makietach i dokumentacji UX,
 - przeglądy dostępności w procesie projektowym.
 
 #### Wytwarzanie, konfiguracja i integracja
+
 - dostępność narzędzi developerskich i redakcyjnych,
 - spójne zasady projektowania i implementacji elementów UI,
 - system klasyfikacji, priorytetyzacji i obsługi błędów dostępności,
 - kryteria akceptacji obejmujące wymagania dostępności.
 
 #### Testowanie
+
 - testy automatyczne, ręczne i z technologiami wspomagającymi,
 - testy włączone w CI/CD,
 - dokumentowanie wyników testów.
 
 #### Utrzymanie i rozwój
+
 - cykliczne przeglądy dostępności,
 - testowanie aktualizacji,
 - reagowanie na zgłoszenia użytkowników,
 - aktualizowanie ACR/VPAT.
 
 #### Wycofanie
+
 - planowanie migracji,
 - zapewnienie dostępności rozwiązań przejściowych,
 - archiwizacja danych w dostępnych formach.
 
 #### Szkolenia i podnoszenie kompetencji
+
 - specjalistyczne szkolenia dla projektantów, testerów, administratorów, redaktorów,
 - udostępnianie zasobów edukacyjnych.
 
@@ -103,6 +110,7 @@ Różnica:
 ### 6. Pełna lista punktów dowodowych
 
 #### A. Badania użytkowników
+
 - uwzględnienie niepełnosprawności w badaniach,
 - prowadzenie badań ukierunkowanych na dostępność,
 - dostępne formularze, zgody i materiały,
@@ -110,6 +118,7 @@ Różnica:
 - persony i scenariusze uwzględniają osoby z niepełnosprawnościami.
 
 #### B. Planowanie i projektowanie
+
 - normy dostępności w dokumentach projektowych,
 - listy kontrolne i wytyczne dla projektantów,
 - przeglądy dostępności w fazie projektowania,
@@ -119,6 +128,7 @@ Różnica:
 ![Planowanie i projektowanie](/img/cykl-zycia-tik-01.svg)
 
 #### C. Wytwarzanie / konfiguracja
+
 - dostęp do zasobów i instrukcji,
 - listy kontrolne dla programistów i administratorów,
 - spójne podejście do implementacji dostępności,
@@ -128,6 +138,7 @@ Różnica:
 ![Wytwarzanie i testowanie](/img/cykl-zycia-tik-02.svg)
 
 #### D. Testowanie dostępności
+
 - testy ręczne, automatyczne i z AT,
 - powtarzalny proces testowania,
 - integracja testów z CI/CD,
@@ -135,11 +146,13 @@ Różnica:
 - system zgłoszeń uwzględnia błędy dostępności.
 
 #### E. Doświadczenie użytkownika
+
 - dostępne formularze i procesy,
 - dostępne materiały użytkowe,
 - testy UX z uwzględnieniem dostępności.
 
 #### F. Przegląd jakości przed wydaniem
+
 - bramki jakości dla dostępności,
 - analiza ryzyka,
 - testowanie aktualizacji,
@@ -148,12 +161,14 @@ Różnica:
 ![Przegląd jakości przed wydaniem](/img/cykl-zycia-tik-03.svg)
 
 #### G. Utrzymanie i rozwój
+
 - system obsługi błędów dostępności,
 - testowanie integracji,
 - polityka aktualizacji uwzględniająca dostępność,
 - nadzór nad zgodnością w czasie.
 
 #### H. Dokumentacja i zgodność
+
 - aktualne ACR/VPAT dla produktów,
 - dokumentacja techniczna uwzględnia dostępność,
 - rejestry błędów i działań naprawczych.
@@ -162,6 +177,7 @@ Różnica:
 
 
 #### I. Szkolenia
+
 - szkolenia dostępnościowe dla zespołów projektowych, IT i redakcyjnych,
 - monitorowanie kompetencji,
 - dostępne zasoby szkoleniowe.
@@ -206,31 +222,37 @@ Zapewnienie, że technologie i usługi cyfrowe pozostają dostępne przez cały 
 ### 6. Punkty dowodowe (wersja uproszczona)
 
 #### A. Planowanie i projektowanie
+
 - Dokumenty projektowe zawierają wymagania dostępności.
 - Stosowane są listy kontrolne / wytyczne UX/UI dotyczące dostępności.
 - Przeglądy dostępności odbywają się przed fazą wytwarzania.
 
 #### B. Wytwarzanie i konfiguracja
+
 - Systemy projektowe i narzędzia redakcyjne umożliwiają tworzenie dostępnych treści.
 - Zespół IT korzysta z jednolitych procedur implementacji dostępności.
 - Błędy dostępności mają ustalone priorytety i sposób obsługi.
 
 #### C. Testowanie
+
 - Regularne testy automatyczne i ręczne.
 - Testy z technologiami wspomagającymi są częścią procesu odbioru.
 - Wyniki testów są dokumentowane i archiwizowane.
 
 #### D. Utrzymanie i rozwój
+
 - Aktualizacje systemów są każdorazowo testowane pod kątem dostępności.
 - Organizacja monitoruje zgłoszenia użytkowników i usuwa bariery dostępności.
 - Dostępność jest weryfikowana cyklicznie (np. raz w roku).
 
 #### E. Zgodność i dokumentacja
+
 - Organizacja posiada aktualne ACR/VPAT lub równoważne dowody zgodności.
 - Prowadzony jest rejestr błędów dostępności i działań naprawczych.
 - Projekty i systemy posiadają dokumentację uwzględniającą aspekty dostępności.
 
 #### F. Kompetencje zespołów TIK
+
 - Regularne szkolenia z zakresu dostępności dla projektantów, programistów, administratorów i redaktorów.
 - Dostępne materiały instruktażowe wspierające zespoły w realizacji wymogów dostępności.
 
@@ -271,22 +293,27 @@ Zapewnienie, że używane technologie i treści cyfrowe **nie tworzą barier** d
 ### 6. Uproszczone punkty dowodowe (małe podmioty)
 
 #### A. Narzędzia i systemy
+
 - Organizacja korzysta z prostych narzędzi umożliwiających tworzenie treści zgodnych z zasadami dostępności (np. Word z poprawnymi stylami, CMS z szablonami dostępności).
 - Strona internetowa i platformy są utrzymywane w aktualnej wersji.
 
 #### B. Podstawowe testy dostępności
+
 - Przed publikacją treści stosowane są podstawowe testy: nagłówki, teksty alternatywne, kontrast, prawidłowe linki.
 - W razie potrzeby korzysta się z bezpłatnych narzędzi automatycznych (np. WAVE, Lighthouse).
 
 #### C. Utrzymanie i monitorowanie
+
 - Aktualizacje systemów wykonywane są zgodnie z instrukcjami dostawcy.
 - Organizacja reaguje na zgłoszenia użytkowników (np. gdy ktoś informuje, że link nie działa albo dokument jest niedostępny).
 
 #### D. Dokumentowanie i poprawa
+
 - Organizacja prowadzi prostą listę problemów i działań usprawniających (np. w arkuszu lub zeszycie).
 - Raz do roku przeglądana jest strona internetowa i najważniejsze dokumenty.
 
 #### E. Kompetencje pracowników
+
 - Pracownicy znają podstawowe zasady tworzenia dostępnych treści.
 - Organizacja ma krótką instrukcję „Jak tworzyć dostępne dokumenty i posty”.
 

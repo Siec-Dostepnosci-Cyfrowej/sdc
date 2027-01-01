@@ -51,14 +51,17 @@ Osoba:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania WCAG dla multimediów (np. 1.2.x),  
 
 ### Umiejętności  
+
 - testuje multimedia,  
 - identyfikuje problemy,  
 - przygotowuje raporty.  
 
 ### Kompetencje społeczne  
+
 - działa rzetelnie i obiektywnie,  
 - współpracuje z twórcami i zespołem.  
 
@@ -67,6 +70,7 @@ Osoba:
 ## 7. Poziom
 
 **Poziom 3**
+
 ## 8. Dowody osiągnięcia kompetencji
 
 Mikropoświadczenie jest przyznawane na podstawie dowodów, takich jak:

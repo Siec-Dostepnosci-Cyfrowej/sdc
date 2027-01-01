@@ -29,6 +29,7 @@ wersja_robocza: true
 **Forma walidacji:** ☐ Szkolenie ☐ Egzamin praktyczny ☐ Portfolio / Projekt ☐ Inna ..............  
 
 ### Dane kandydata
+
 | Pole | Wartość |
 |------|----------|
 | Imię i nazwisko | ...................................................... |
@@ -38,6 +39,7 @@ wersja_robocza: true
 | Data złożenia wniosku | ...................................................... |
 
 ### Oświadczenia kandydata
+
 ☐ Oświadczam, że zapoznałem/-am się z warunkami uzyskania mikropoświadczenia CKDC.  
 ☐ Wyrażam zgodę na przetwarzanie danych osobowych na potrzeby procesu walidacji i certyfikacji.  
 ☐ Potwierdzam, że przedstawione prace i materiały są wynikiem mojej własnej działalności.  
@@ -68,6 +70,7 @@ wersja_robocza: true
 **Minimalny próg zaliczenia:** 3,5 / 5  
 
 ### Decyzja komisji / egzaminatora
+
 ☐ Pozytywna – kandydat spełnia wymagania  
 ☐ Negatywna – kandydat nie spełnia wymagań  
 
@@ -84,6 +87,7 @@ wersja_robocza: true
 **Forma walidacji:** ☐ Szkolenie ☐ Egzamin ☐ Portfolio  
 
 ### 3.1. Opis procesu walidacji
+
 ...............................................................................................................  
 ...............................................................................................................  
 ...............................................................................................................
@@ -99,6 +103,7 @@ wersja_robocza: true
 **Średni wynik końcowy:** ............ / 5  
 
 ### 3.3. Rekomendacja
+
 ☐ Rekomenduje się wydanie mikropoświadczenia  
 ☐ Rekomenduje się powtórną walidację / szkolenie uzupełniające  
 

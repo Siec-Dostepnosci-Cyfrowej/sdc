@@ -77,12 +77,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania WCAG dotyczące treści multimedialnych i interaktywnych,  
 - rozumie zasady projektowania dostępnych materiałów edukacyjnych,  
 - zna funkcje dostępności systemów LMS,  
 - rozumie znaczenie napisów, transkrypcji i alternatywnych form przekazu.  
 
 ### Umiejętności  
+
 - redaguje dostępne treści dydaktyczne,  
 - przygotowuje dostępne multimedia i elementy interaktywne,  
 - stosuje strukturę i nawigację wspierającą dostępność,  
@@ -90,6 +92,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - współpracuje przy tworzeniu i doskonaleniu kursów.  
 
 ### Kompetencje społeczne  
+
 - dba o dostępność materiałów edukacyjnych dla różnych grup użytkowników,  
 - współpracuje z zespołem dydaktycznym i technicznym,  
 - działa odpowiedzialnie w procesie publikacji treści edukacyjnych,  
