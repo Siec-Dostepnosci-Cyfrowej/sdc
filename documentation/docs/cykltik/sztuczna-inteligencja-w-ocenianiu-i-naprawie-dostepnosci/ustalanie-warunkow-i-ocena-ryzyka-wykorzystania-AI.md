@@ -23,7 +23,7 @@ Materiał wspiera osoby planujące, organizujące, wykonujące i zlecające prac
 
 Jednostką analizy jest **konkretne zastosowanie AI w zadaniu lub powtarzalnym rodzaju prac**, a nie system AI rozpatrywany w oderwaniu od sposobu jego wykorzystania. To samo narzędzie może być używane do czynności pomocniczych, ale również do samodzielnego modyfikowania rozwiązania cyfrowego. Każde z tych zastosowań może wymagać innego sposobu kontroli.
 
-Rozpoznanie ryzyka w rozumieniu tego materiału dotyczy jakości prac i skutków błędów dla użytkowników. Nie zastępuje ocen i klasyfikacji wymaganych przez przepisy prawa ani stosowanych w organizacji zasad zarządzania ryzykiem i bezpieczeństwem informacji.
+Rozpoznanie ryzyka w rozumieniu tego materiału dotyczy jakości prac i skutków błędów dla użytkowników. Przed podjęciem decyzji o wykorzystaniu AI organizacja ustala dopuszczalność danego zastosowania, swoją rolę oraz mające zastosowanie obowiązki prawne. Rozpoznanie ryzyka nie zastępuje ocen i klasyfikacji wymaganych przez przepisy prawa, w szczególności przez akt w sprawie sztucznej inteligencji i RODO, ani stosowanych w organizacji zasad zarządzania ryzykiem i bezpieczeństwem informacji.
 
 ---
 

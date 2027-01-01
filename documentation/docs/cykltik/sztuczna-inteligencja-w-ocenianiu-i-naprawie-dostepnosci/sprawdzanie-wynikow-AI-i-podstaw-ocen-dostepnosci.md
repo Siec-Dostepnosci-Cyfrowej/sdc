@@ -83,7 +83,7 @@ Pomocny sposób sprawdzenia:
 
 **Przykład:** skrypt wygenerowany przez AI wykrywa obrazy bez atrybutu alt. Przypadek prawidłowo opisanego obrazu, obraz informacyjny bez odpowiednika i obraz dekoracyjny z pustym atrybutem alt pomagają sprawdzić sposób działania skryptu. Dodatkowe przypadki obejmują niewłaściwy tekst alternatywny mimo obecnego atrybutu oraz inne sposoby zapewnienia odpowiednika. Próba pozwala określić, czego skrypt nie dowodzi: sama obecność atrybutu nie potwierdza spełnienia całego kryterium WCAG 1.1.1.
 
-Prawidłowo zweryfikowany test można wielokrotnie wykorzystywać w rozpoznanych warunkach. Kontrola konkretnego wyniku obejmuje wówczas przede wszystkim ustalenie, czy test miał zastosowanie, został rzeczywiście i poprawnie wykonany, a dowód jest adekwatny do formułowanego ustalenia. Jeżeli zmiana testu albo badanej technologii istotnie wpływa na jego działanie, organizacja ponownie sprawdza przydatność metody.
+Prawidłowo zweryfikowany test można wielokrotnie wykorzystywać w rozpoznanych warunkach. Jeżeli dostępny jest odpowiedni, zweryfikowany scenariusz z Biblioteki testów dostępności cyfrowej, organizacja może wykorzystać go zamiast opracowywania nowego testu z udziałem AI. Kontrola konkretnego wyniku obejmuje ustalenie, czy test miał zastosowanie, został rzeczywiście i poprawnie wykonany, a dowód jest adekwatny do formułowanego ustalenia. Jeżeli zmiana testu albo badanej technologii istotnie wpływa na jego działanie, organizacja ponownie sprawdza przydatność metody.
 
 ---
 

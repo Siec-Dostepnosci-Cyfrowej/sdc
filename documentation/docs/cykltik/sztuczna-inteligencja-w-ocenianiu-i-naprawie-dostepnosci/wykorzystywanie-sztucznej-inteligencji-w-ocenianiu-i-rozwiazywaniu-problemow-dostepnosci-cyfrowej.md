@@ -107,9 +107,15 @@ Organizacja dostosowuje zakres powierzanych zadań do posiadanych kompetencji i 
 
 ### 3.6. Ochrona informacji i kontrolowanie operacji
 
-Organizacja wykorzystuje AI zgodnie z obowiązującymi zasadami ochrony informacji, danych osobowych i bezpieczeństwa systemów. Rozpatruje dopuszczalność wykorzystania informacji i zasobów w danym systemie, uwzględniając ich rodzaj, warunki przetwarzania, przechowywania i ewentualnego dalszego wykorzystania.
+Organizacja wykorzystuje AI zgodnie z obowiązującymi przepisami dotyczącymi ochrony danych osobowych, sztucznej inteligencji i bezpieczeństwa informacji.
+
+Przed wykorzystaniem AI do przetwarzania danych osobowych organizacja ustala podstawę prawną, cel i niezbędny zakres przetwarzania. W przypadku szczególnych kategorii danych osobowych ustala również, czy zachodzą przesłanki dopuszczające ich przetwarzanie.
+
+Organizacja uwzględnia warunki przechowywania danych, ich dalszego wykorzystania przez dostawcę, przekazywania do państw trzecich oraz zasady powierzania przetwarzania. Jeżeli spełnione są przesłanki określone w art. 35 RODO, przeprowadza ocenę skutków dla ochrony danych przed rozpoczęciem przetwarzania.
 
 Udostępnia systemowi dane i zasoby oraz nadaje uprawnienia w zakresie potrzebnym do wykonania zadania, dopuszczalnym i odpowiednio zabezpieczonym.
+
+Hasła, klucze API, tokeny i inne dane uwierzytelniające nie są przekazywane w treści poleceń kierowanych do AI. Jeżeli wykonanie zadania wymaga dostępu do chronionych zasobów, organizacja zapewnia go za pomocą odpowiednio zabezpieczonych mechanizmów uwierzytelniania i autoryzacji.
 
 Jeżeli system samodzielnie wykonuje operacje, organizacja ustala granice jego działania oraz określa czynności wymagające uprzedniej akceptacji kompetentnej osoby. Zapewnia, stosownie do ryzyka, możliwość rozpoznania wykonanych operacji i zmian, sprawdzenia ich skutków, zatrzymania działania systemu oraz skorygowania lub wycofania nieprawidłowych zmian.
 
@@ -192,7 +198,9 @@ Zachowuje odpowiednio informacje o:
 
 Dokumentacja umożliwia rozpoznanie i ponowne sprawdzenie podstaw istotnych ustaleń i decyzji. Może być częścią dokumentacji badań, napraw i odbiorów. Nie wymaga zachowywania pełnego zapisu każdej interakcji ani uzyskiwania identycznej odpowiedzi AI przy ponownym wykonaniu zadania.
 
-Jeżeli rezultat prac jest przekazywany innemu podmiotowi, odbiorca otrzymuje informacje o istotnym wykorzystaniu AI potrzebne do zrozumienia podstaw i ograniczeń rezultatu oraz sposobu sprawdzenia jego prawidłowości. Organizacja uwzględnia odrębnie obowiązki informacyjne wynikające z właściwych przepisów prawa i ustaleń umownych.
+Jeżeli rezultat prac jest przekazywany innemu podmiotowi, odbiorca otrzymuje informacje o istotnym wykorzystaniu AI potrzebne do zrozumienia podstaw i ograniczeń rezultatu oraz sposobu sprawdzenia jego prawidłowości.
+
+Organizacja niezależnie ustala i realizuje mające zastosowanie obowiązki informacyjne wynikające z art. 50 aktu w sprawie sztucznej inteligencji, przepisów dotyczących ochrony danych osobowych oraz ustaleń umownych. Informacje przeznaczone dla użytkowników udostępnia w sposób dostępny cyfrowo.
 
 ---
 
