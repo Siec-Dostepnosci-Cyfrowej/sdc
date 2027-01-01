@@ -47,29 +47,29 @@ poniższe elementy:
 
 Proponowany podział struktury preambuły:
 
-1.  **Nasza idea**\
+1. **Nasza idea**\
     fundament naszych działań -- wskazuje, dlaczego zajmujemy się
     dostępnością i jakie wartości nam przyświecają.
-2.  **Nasza wizja**\
+2. **Nasza wizja**\
     kierunek, w którym zmierzamy. Opisuje obraz przyszłości, w której
     dostępność jest naturalnym standardem i codzienną praktyką.
-3.  **Dlaczego dostępność jest dla nas ważna**\
+3. **Dlaczego dostępność jest dla nas ważna**\
     uzasadniamy, że nie jest to jedynie obowiązek prawny, ale także
     kwestia etyki, włączania społecznego, rozwoju technologii i ekonomii
     oraz osobistego doświadczenia wielu osób. Dostępność łączy wymiar
     moralny z praktycznym, prawnym i biznesowym, wpływając realnie na
     życie jednostek i całych społeczności.
-4.  **Zasady działania**\
+4. **Zasady działania**\
     określają, w jaki sposób podchodzimy do wdrażania dostępności.
     Akcentują odpowiedzialność liderów i kadr zarządzających oraz
     potrzebę tworzenia struktur i procesów, które wspierają systemowe
     podejście do tego obszaru.
-5.  **Obszary dostępności**\
+5. **Obszary dostępności**\
     wskazują, gdzie koncentrujemy nasze wysiłki. Dotyczy to przede
     wszystkim usług cyfrowych, dokumentów, procesów zakupowych i
     zamówień publicznych, a także zasad zatrudniania i równego
     traktowania w pracy.
-6.  **Reagowanie na bariery i zgłoszenia**\
+6. **Reagowanie na bariery i zgłoszenia**\
     opisuje mechanizmy pozwalające sprawnie wychwytywać problemy i
     usuwać je w taki sposób, aby dostępność nie była deklaracją, lecz
     realnym doświadczeniem osób, które korzystają z naszych usług i

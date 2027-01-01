@@ -59,40 +59,47 @@ Celem wymiaru **Zaopatrzenie** jest:
 ### 4. Zakres wymiaru
 
 #### 4.1. Polityka zakupowa
+
 - opracowanie i publikacja polityki zakupów obejmującej dostępność,
 - stosowanie wymogów dostępności we wszystkich postępowaniach,
 - komunikowanie polityki dostępnych zakupów dostawcom.
 
 #### 4.2. Wymagania w dokumentacji zakupowej
+
 - spójne klauzule dostępności w zapytaniach, przetargach, SIWZ oraz umowach,
 - wskazywanie norm (WCAG 2.1/2.2 AA, EN 301 549),
 - wymaganie dokumentów potwierdzających zgodność (ACR/VPAT, wyniki testów).
 
 #### 4.3. Ocena ofert i dowodów
+
 - metodologia oceny dostępności,
 - system punktacji uwzględniający kryteria dostępności,
 - analiza ACR/VPAT i testów dostawcy,
 - ocena demonstracji produktów.
 
 #### 4.4. Zapisy w umowach
+
 - obowiązek utrzymania zgodności przez cały okres użytkowania produktu,
 - zapisy gwarancyjne dot. dostępności,
 - wymaganie planów naprawczych w przypadku niezgodności,
 - wymagania dotyczące testów dostępności przy aktualizacjach.
 
 #### 4.5. Zarządzanie realizacją zamówień
+
 - odbiór z oceną dostępności,
 - monitorowanie zgodności w trakcie obowiązywania umowy,
 - rejestrowanie incydentów dotyczących dostępności,
 - okresowe przeglądy polityki i praktyk zakupowych.
 
 #### 4.6. Udział specjalistów ds. dostępności
+
 - udział eksperta ds. dostępności na etapach:
   - definiowania wymagań,
   - oceny ofert,
   - odbioru produktu.
 
 #### 4.7. Szkolenia
+
 - szkolenia dla pracowników działu zakupów,
 - kompetencje w zakresie interpretacji ACR/VPAT i norm dostępności,
 - instrukcje wewnętrzne dotyczące oceny dostępności.
@@ -102,6 +109,7 @@ Celem wymiaru **Zaopatrzenie** jest:
 ### 5. Lista punktów dowodowych
 
 #### A. Dokumentacja polityki dostępnych zakupów
+
 - polityka zakupowa obejmuje wymogi dostępności cyfrowej,
 - procedury zakupowe zawierają zapisy dotyczące dostępności,
 - komunikaty dla dostawców określają wymogi dostępności.
@@ -109,6 +117,7 @@ Celem wymiaru **Zaopatrzenie** jest:
 ![Dokumentacja polityki dostępnych zakupów](/img/zaopatrzenie-01.svg)
 
 #### B. Wymagania w dokumentach zakupowych
+
 - spójne klauzule dostępności we wszystkich typach zamówień,
 - wskazane normy WCAG 2.1/2.2 AA lub EN 301 549,
 - wymagany ACR/VPAT lub równoważne dokumenty,
@@ -117,6 +126,7 @@ Celem wymiaru **Zaopatrzenie** jest:
 ![Spójne stosowanie zapisów zakupowych](/img/zaopatrzenie-02.svg)
 
 #### C. Ocena ofert i dowodów
+
 - stosowana metodologia oceny dostępności,
 - arkusze oceny dostępności dla usług i produktów,
 - analiza ACR/VPAT,
@@ -126,6 +136,7 @@ Celem wymiaru **Zaopatrzenie** jest:
 ![Proces oceny dostępności](/img/zaopatrzenie-03.svg)
 
 #### D. Zapisy w umowach
+
 - umowy zawierają obowiązki dot. dostępności,
 - dostawca zobowiązany do utrzymania zgodności przez cały cykl życia,
 - procedury reagowania na niezgodności,
@@ -134,17 +145,20 @@ Celem wymiaru **Zaopatrzenie** jest:
 ![Zapisy umowne o dostępności](/img/zaopatrzenie-04.svg)
 
 #### E. Zarządzanie realizacją zamówień
+
 - protokoły odbioru zawierają weryfikację dostępności,
 - rejestr incydentów związanych z niedostępnością,
 - dokumenty przeglądów okresowych polityki zakupowej,
 - raporty monitorowania zgodności.
 
 #### F. Szkolenia pracowników
+
 - dokumentacja szkoleń w zakresie dostępnych zakupów,
 - instrukcje interpretacji norm i dokumentów zgodności,
 - potwierdzenia wsparcia merytorycznego dla pracowników.
 
 #### G. Współpraca międzydziałowa
+
 - udział specjalisty ds. dostępności w procesach zakupowych,
 - współpraca działów: zakupy, IT, prawnicy, komunikacja, merytoryczni.
 
@@ -193,22 +207,27 @@ W skrócie:
 ### 4. Zakres wymiaru
 
 #### 4.1. Wymagania w zakupach
+
 - określanie podstawowych wymagań dostępności (np. zgodność z WCAG 2.1 AA),  
 - używanie prostych, gotowych klauzul w zapytaniach i umowach.
 
 #### 4.2. Ocena ofert
+
 - proste sprawdzenie, czy dostawca deklaruje zgodność z wymaganiami,  
 - wymaganie dokumentu ACR/VPAT lub innego potwierdzenia dostępności.
 
 #### 4.3. Zapisy umowne
+
 - jednoznaczny zapis, że produkt ma być dostępny,  
 - obowiązek usunięcia problemów dostępności przez dostawcę.
 
 #### 4.4. Odbiór i kontrola
+
 - podstawowe sprawdzenie, czy zamówiony produkt działa i nie ma oczywistych barier,  
 - możliwość zgłoszenia problemu i żądania poprawy.
 
 #### 4.5. Kompetencje
+
 - minimum wiedzy wśród pracowników dokonujących zakupów (krótkie szkolenie lub instrukcja).
 
 ---
@@ -216,28 +235,34 @@ W skrócie:
 ### 5. Lista punktów dowodowych
 
 #### A. Wymagania w zakupach
+
 - stosowanie krótkich wymagań dostępności w zapytaniach ofertowych,  
 - informowanie dostawców, że jednostka wymaga zgodności z prawem w zakresie dostępności.
 
 #### B. Dokumentacja ofertowa
+
 - dostawca przedstawia ACR/VPAT lub oświadczenie o dostępności,  
 - oferta zawiera wskazanie zgodności z WCAG lub EN 301 549.
 
 #### C. Ocena ofert
+
 - pracownicy potrafią sprawdzić, czy oferta zawiera informacje o dostępności,  
 - w przypadku braku takich informacji — oferta jest odrzucana lub wyjaśniana.
 
 #### D. Zapisy w umowach
+
 - umowa zawiera minimum:  
   - *produkt musi być dostępny*,  
   - *dostawca usunie wykryte problemy*,  
   - *aktualizacje nie mogą pogorszyć dostępności*.
 
 #### E. Odbiór zamówionych produktów
+
 - podstawowa kontrola funkcjonalna (np. czy strona ma tekst alternatywny, czy formularz da się wypełnić),  
 - zgłaszanie dostawcy problemów do poprawy.
 
 #### F. Kompetencje pracowników
+
 - osoby dokonujące zakupów przeszły krótkie szkolenie lub zapoznały się z instrukcją,  
 - wiedzą, kiedy wezwać wsparcie specjalisty ds. dostępności (jeśli jest dostępny).
 
@@ -288,30 +313,36 @@ Cykl życia TIK dba o to, żeby pozostały dostępne podczas użytkowania.**
 ### 4. Zakres wymiaru
 
 #### 4.1. Polityka zakupowa
+
 - polityka dostępnych zakupów obejmująca TIK i treści cyfrowe,  
 - zasady komunikowane dostawcom.
 
 #### 4.2. Wymagania i dokumentacja zakupowa
+
 - klauzule dostępności w zapytaniach, SIWZ, RFP, umowach,  
 - wymóg zgodności z normami (EN 301 549, WCAG 2.1/2.2),  
 - wymaganie dostarczenia ACR/VPAT lub równoważnych dowodów.
 
 #### 4.3. Ocena ofert
+
 - ustalona metodologia oceny dostępności,  
 - analiza ACR/VPAT, wyników testów i demonstracji,  
 - stosowanie arkuszy oceny dostępności.
 
 #### 4.4. Zapisy w umowach
+
 - obowiązek utrzymania dostępności,  
 - wymagania serwisowe i naprawcze,  
 - sankcje za brak zgodności.
 
 #### 4.5. Zarządzanie realizacją dostaw
+
 - odbiór z kontrolą dostępności,  
 - monitorowanie zgodności i rejestrowanie problemów,  
 - okresowe przeglądy polityki zakupowej.
 
 #### 4.6. Kompetencje i szkolenia
+
 - szkolenia dla pracowników działu zamówień publicznych,  
 - wsparcie specjalisty ds. dostępności.
 
@@ -320,30 +351,36 @@ Cykl życia TIK dba o to, żeby pozostały dostępne podczas użytkowania.**
 ### 5. Lista punktów dowodowych
 
 #### A. Polityka zakupowa
+
 - opublikowana polityka zakupowa obejmująca dostępność,  
 - procedury zakupowe uwzględniające wymogi dostępności.
 
 #### B. Dokumentacja zakupowa
+
 - spójne klauzule dostępności w zapytaniach i umowach,  
 - wskazane standardy dostępności,  
 - wymagane dokumenty zgodności (ACR/VPAT, testy).
 
 #### C. Ocena ofert
+
 - metodologia oceny i arkusze punktowe,  
 - analiza dowodów zgodności,  
 - dokumentacja wyników oceny.
 
 #### D. Zapisy w umowach
+
 - obowiązek utrzymania dostępności,  
 - plan naprawczy w razie niezgodności,  
 - wymagania dotyczące testów dostępności w aktualizacjach.
 
 #### E. Zarządzanie realizacją
+
 - protokoły odbioru z oceną dostępności,  
 - monitoring realizacji umowy,  
 - rejestr incydentów dotyczących niedostępności.
 
 #### F. Kompetencje personelu
+
 - szkolenia z zakresu dostępnych zakupów,  
 - udział specjalisty ds. dostępności w procesach zakupowych.
 

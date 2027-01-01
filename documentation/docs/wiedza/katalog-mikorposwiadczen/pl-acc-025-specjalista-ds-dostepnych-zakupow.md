@@ -76,12 +76,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania dostępności cyfrowej wynikające z przepisów i standardów,  
 - rozumie rolę dostępności w procesie zakupu produktów i usług,  
 - zna zasady formułowania wymagań i oceny zgodności,  
 - rozumie ryzyka związane z zakupem niedostępnych rozwiązań.  
 
 ### Umiejętności  
+
 - formułuje wymagania dostępności w dokumentach zakupowych,  
 - analizuje oferty i dokumentację dostawców,  
 - ocenia zgodność rozwiązań z wymaganiami dostępności,  
@@ -89,6 +91,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - wspiera działania naprawcze w przypadku niezgodności.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie w procesie podejmowania decyzji zakupowych,  
 - współpracuje z różnymi interesariuszami procesu zakupowego,  
 - dba o jakość i zgodność nabywanych rozwiązań,  

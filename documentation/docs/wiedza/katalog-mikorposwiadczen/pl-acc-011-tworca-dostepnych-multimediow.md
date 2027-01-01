@@ -62,15 +62,18 @@ Osoba:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna podstawowe zasady dostępności multimediów,  
 - rozumie potrzeby użytkowników (np. niesłyszących, słabowidzących).  
 
 ### Umiejętności  
+
 - tworzy dostępne materiały multimedialne,  
 - przygotowuje napisy i opisy,  
 - dostosowuje przekaz do odbiorcy.  
 
 ### Kompetencje społeczne  
+
 - dba o inkluzywność komunikacji,  
 - współpracuje z zespołem redakcyjnym.  
 

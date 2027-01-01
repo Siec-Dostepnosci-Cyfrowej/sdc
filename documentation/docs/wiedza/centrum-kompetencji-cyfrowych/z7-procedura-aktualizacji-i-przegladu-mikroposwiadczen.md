@@ -14,6 +14,7 @@ wersja_robocza: true
 
 
 ## Metryczka przykładowa
+
 **Data opracowania:** 2025-11-08  
 **Wersja:** 1.0  
 **Opracował:** Zespół ds. Mikropoświadczeń i Certyfikacji CKDC  
@@ -76,16 +77,19 @@ Proces przeglądu ma na celu:
 ## 6. Etapy przeglądu mikropoświadczenia
 
 ### 6.1. Etap 1 – Analiza wstępna
+
 Zespół ds. Mikropoświadczeń dokonuje analizy aktualności treści, obejmującej:
 - opis efektów uczenia się,  
 - zgodność z EQF,  
 - zgodność z obowiązującymi standardami technicznymi i normami.
 
 ### 6.2. Etap 2 – Konsultacje eksperckie
+
 Przygotowany projekt zmian przekazywany jest do konsultacji:
 - członkom Rady Programowej CKDC,  
 - ekspertom ds. dostępności cyfrowej i szkoleń,  
 - przedstawicielom ośrodków akredytowanych.  
 
 ### 6.3. Etap 3 – Aktualizacja wersji
+
 Po konsultacjach Zespół ds. Mikropoświadczeń przygotowuje nową wersję dokumentu, nadając numer w formacie:

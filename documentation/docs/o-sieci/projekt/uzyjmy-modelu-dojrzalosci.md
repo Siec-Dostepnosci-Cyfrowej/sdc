@@ -8,7 +8,7 @@ keywords: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena]
 tags: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena]
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 marca 2025 r.
-data_aktualizacji: 15 listopada 2025 r.
+ostatnia_aktualizacja: 15 listopada 2025 r.
 ---
 
 
@@ -110,10 +110,12 @@ Model jest praktyczny i umożliwia budowanie map dojrzewania organizacji.
 ## 6. Jak model może pomóc Sieci – cztery główne zastosowania
 
 ### **1) Kategoryzacja zaleceń i rekomendacji**
+
 Zalecenia Sieci mogą być uporządkowane według 7 wymiarów modelu.  
 Zapewnia to porządek, kompletność i spójność.
 
 ### **2) Struktura grup roboczych Sieci**
+
 Każdy wymiar może mieć swoją *grupę liderów wymiaru*, odpowiedzialną za:
 
 - inicjowanie zaleceń,
@@ -123,10 +125,12 @@ Każdy wymiar może mieć swoją *grupę liderów wymiaru*, odpowiedzialną za:
 Taki model organizacji pracy zwiększa efektywność działania Sieci.
 
 ### **3) Źródło tematów zaleceń i rekomendacji**
+
 Rezultaty i punkty dowodowe stanowią naturalny „spis treści” potencjalnych rekomendacji.  
 Przykład: w wymiarze Komunikacja rezultaty obejmują m.in. proces publikacji, narzędzia, szkolenia, plan działania.
 
 ### **4) Podstawa do gromadzenia dobrych praktyk**
+
 Punkty dowodowe mogą być różnicowane na:
 
 - praktyki wdrożone,  

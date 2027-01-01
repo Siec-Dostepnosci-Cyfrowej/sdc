@@ -77,12 +77,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania dostępności cyfrowej (np. WCAG 2.2) w zakresie treści i interfejsów,  
 - rozumie typowe błędy dostępności i sposoby ich usuwania,  
 - zna zasady projektowania treści dostępnych i użytecznych,  
 - rozumie proces zapewniania dostępności w organizacji.  
 
 ### Umiejętności  
+
 - usuwa błędy dostępności w dokumentach i treściach internetowych,  
 - wdraża poprawki zgodnie z rekomendacjami testów,  
 - dostosowuje istniejące materiały do wymagań dostępności,  
@@ -90,6 +92,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - weryfikuje skuteczność wprowadzonych zmian.  
 
 ### Kompetencje społeczne  
+
 - działa odpowiedzialnie za jakość i skuteczność wprowadzanych zmian,  
 - współpracuje z różnymi rolami w organizacji,  
 - koncentruje się na rozwiązywaniu problemów użytkowników,  

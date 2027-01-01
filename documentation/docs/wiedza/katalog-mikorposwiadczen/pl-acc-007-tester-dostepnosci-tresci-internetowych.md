@@ -79,12 +79,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania dostępności treści internetowych (np. WCAG 2.2),  
 - rozumie wpływ błędów dostępności na różne grupy użytkowników,  
 - zna metody testowania dostępności treści,  
 - rozumie rolę testowania jako elementu procesu doskonalenia jakości.  
 
 ### Umiejętności  
+
 - przeprowadza testy dostępności treści internetowych,  
 - identyfikuje i klasyfikuje błędy dostępności,  
 - stosuje narzędzia i metody testowania,  
@@ -92,6 +94,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - weryfikuje skuteczność wprowadzonych poprawek.  
 
 ### Kompetencje społeczne  
+
 - działa rzetelnie i obiektywnie w ocenie treści,  
 - komunikuje wyniki testów w sposób zrozumiały i konstruktywny,  
 - współpracuje z autorami i zespołami w celu poprawy dostępności,  

@@ -59,7 +59,8 @@ Rola wspiera:
 
 #### 3.2. Relacje organizacyjne
 
-##### Rola współpracuje z:
+##### Rola współpracuje z
+
 - właścicielem usługi publicznej,
 - projektantem usługi publicznej,
 - koordynatorem ds. dostępności cyfrowej,
@@ -70,13 +71,15 @@ Rola wspiera:
 - osobami obsługującymi użytkowników,
 - kierownikami komórek organizacyjnych.
 
-#### Rola wspiera:
+#### Rola wspiera
+
 - kierownictwo organizacji,
 - właścicieli usług,
 - zespoły projektowe,
 - zespoły odpowiedzialne za doskonalenie procesów.
 
-##### Rola otrzymuje wsparcie od:
+##### Rola otrzymuje wsparcie od
+
 - ekspertów dostępności,
 - specjalistów IT,
 - specjalistów ds. komunikacji dostępnej,
@@ -84,7 +87,8 @@ Rola wspiera:
 - właścicieli procesów,
 - zespołów prawnych i organizacyjnych.
 
-##### Rola raportuje do:
+##### Rola raportuje do
+
 - właściciela usługi publicznej,
 - właściciela procesu,
 - kierownika komórki organizacyjnej,

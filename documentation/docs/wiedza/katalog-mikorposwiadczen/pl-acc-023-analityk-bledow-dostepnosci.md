@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania dostępności cyfrowej (np. WCAG 2.2) i ich interpretację w praktyce,  
 - rozumie typowe błędy dostępności oraz ich konsekwencje dla użytkowników,  
 - zna metody analizy wyników testów dostępności,  
 - rozumie ograniczenia narzędzi automatycznych i potrzebę ich uzupełniania testami manualnymi.  
 
 ### Umiejętności  
+
 - analizuje i interpretuje wyniki testów dostępności,  
 - identyfikuje rzeczywiste problemy oraz eliminuje błędy fałszywe i duplikaty,  
 - klasyfikuje problemy według wpływu i wagi,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - formułuje rekomendacje dla zespołów technicznych i redakcyjnych.  
 
 ### Kompetencje społeczne  
+
 - działa rzetelnie i obiektywnie w analizie danych,  
 - wspiera podejmowanie decyzji w organizacji,  
 - współpracuje z różnymi zespołami w procesie poprawy dostępności,  

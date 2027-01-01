@@ -166,9 +166,11 @@ Przykładowa formuła:
 ## 7. Zasady stosowania odwołań w materiałach Sieci
 
 ### 7.1. Odwołania do ustawy
+
 Stosować w kontekście obowiązków, odpowiedzialności i mechanizmów prawnych.
 
 ### 7.2. Odwołania do EN 301 549
+
 Stosować jako podstawowy punkt odniesienia dla:
 - wymagań technicznych,
 - audytów,
@@ -176,6 +178,7 @@ Stosować jako podstawowy punkt odniesienia dla:
 - zamówień publicznych.
 
 ### 7.3. Odwołania do WCAG
+
 Stosować:
 - w materiałach edukacyjnych i szkoleniowych,
 - przy omawianiu kryteriów sukcesu i technik,

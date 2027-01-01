@@ -8,7 +8,7 @@ keywords: [zamówienia publiczne, zaopatrzenie, klauzule umowne]
 tags: [zamówienia publiczne, zaopatrzenie, klauzule umowne]
 opracowanie: Tomasz Bartel, Stefan Wajda
 data_zgloszenia: 12 października 2025 r.
-data_aktualizacji:  10 listopada 2025 r.
+ostatnia_aktualizacja: 10 listopada 2025 r.
 wersja_robocza: true
 ---
 
@@ -61,6 +61,7 @@ wersja_robocza: true
 ---
 
 ## § 4. Monitoring zgodności z wymaganiami dostępności cyfrowej  
+
 *(wariant A – monitoring automatyczny)*
 
 1. Wykonawca zobowiązuje się do realizacji usługi monitorowania zgodności produktu cyfrowego z wymaganiami dostępności cyfrowej przy użyciu automatycznych narzędzi audytowych, w szczególności takich jak:  
@@ -87,6 +88,7 @@ wersja_robocza: true
 ---
 
 ## § 4a. Coroczny przegląd zgodności i aktualizacja deklaracji dostępności  
+
 *(wariant B – monitoring okresowy / roczny)*
 
 1. Wykonawca zobowiązuje się do współpracy z Zamawiającym w zakresie corocznego przeglądu zgodności strony internetowej lub aplikacji z wymaganiami dostępności cyfrowej, wykonywanego w szczególności w związku z aktualizacją Deklaracji dostępności.  
@@ -106,6 +108,7 @@ wersja_robocza: true
 ---
 
 ## § 4b. Monitoring łączony  
+
 *(wariant C – ciągły + okresowy)*
 
 1. Usługa monitorowania dostępności obejmuje:  

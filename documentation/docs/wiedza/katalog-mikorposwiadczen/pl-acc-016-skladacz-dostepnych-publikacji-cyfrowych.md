@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady przygotowania dostępnych publikacji cyfrowych,  
 - rozumie znaczenie struktury dokumentu i tagowania,  
 - zna podstawowe wymagania standardów PDF/UA i ePUB,  
 - zna proces przygotowania publikacji do publikacji cyfrowej.  
 
 ### Umiejętności  
+
 - wykonuje skład publikacji zgodnie z zasadami dostępności,  
 - stosuje style i strukturę dokumentu,  
 - przygotowuje publikacje do eksportu w dostępnych formatach,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - korzysta z narzędzi wspomagających kontrolę jakości.  
 
 ### Kompetencje społeczne  
+
 - dba o jakość techniczną publikacji,  
 - współpracuje z zespołem redakcyjnym i projektowym,  
 - przestrzega standardów dostępności i jakości,  

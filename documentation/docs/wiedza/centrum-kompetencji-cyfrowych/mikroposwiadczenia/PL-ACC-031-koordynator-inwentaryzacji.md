@@ -63,6 +63,7 @@ Posiadacz poświadczenia potrafi organizować i monitorować prace zespołów pr
 ## 4. Efekty uczenia się
 
 ### Wiedza
+
 - zna przepisy prawa i normy techniczne dotyczące dostępności cyfrowej (EN 301 549, WCAG, ustawa krajowa, EAA);  
 - zna metody i narzędzia prowadzenia inwentaryzacji zasobów cyfrowych;  
 - rozumie znaczenie rejestru zasobów dla zarządzania dostępnością i bezpieczeństwem informacji;  
@@ -70,6 +71,7 @@ Posiadacz poświadczenia potrafi organizować i monitorować prace zespołów pr
 - rozumie powiązania między rejestrem zasobów, audytami, monitoringiem i polityką dostępności.
 
 ### Umiejętności
+
 - potrafi zaplanować i zorganizować proces inwentaryzacji na poziomie całej jednostki;  
 - potrafi określić i delegować zadania członkom zespołu;  
 - potrafi weryfikować i zatwierdzać dane w rejestrze;  
@@ -77,6 +79,7 @@ Posiadacz poświadczenia potrafi organizować i monitorować prace zespołów pr
 - potrafi integrować dane z innych systemów (np. CMS, monitoringu dostępności, repozytoriów danych).
 
 ### Kompetencje społeczne
+
 - potrafi kierować zespołem i motywować jego członków do zachowania jakości i terminowości działań;  
 - wykazuje odpowiedzialność za spójność i aktualność danych o zasobach cyfrowych;  
 - współpracuje z różnymi komórkami organizacyjnymi w duchu partnerstwa i otwartej komunikacji;  
