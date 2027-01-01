@@ -162,7 +162,7 @@ Opisz, co sprawdzono, jakie strony lub ramki objęto testem, jaki wynik uzyskano
 
 ## Przykładowy opis niezgodności do raportu lub deklaracji
 
-### Możliwe sformułowania:
+### Możliwe sformułowania
 
 - Strony nie mają poprawnie określonych tytułów.
 - Tytuły stron nie opisują odpowiednio treści lub przeznaczenia stron.
@@ -172,7 +172,7 @@ Opisz, co sprawdzono, jakie strony lub ramki objęto testem, jaki wynik uzyskano
 
 ## Rekomendacje naprawcze
 
-### Zalecane działania:
+### Zalecane działania
 
 - uzupełnić brakujące tytuły stron,
 - zmienić tytuły ogólne na tytuły opisujące treść lub funkcję strony,

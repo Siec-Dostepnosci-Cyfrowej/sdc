@@ -44,25 +44,30 @@ W dojrzałej organizacji dostępność jest traktowana jako element zarządzania
 ## 3. Zakres wymiaru
 
 ### 3.1. Strategiczne zarządzanie dostępnością
+
 - włączanie dostępności cyfrowej do strategii, planów i polityk,
 - formalne role i odpowiedzialności,
 - spójne procesy nadzoru, monitorowania i raportowania.
 
 ### 3.2. Kultura organizacyjna
+
 - wartości i postawy wspierające inkluzję,
 - wewnętrzne kampanie, komunikacja i działania uświadamiające,
 - funkcjonowanie społeczności praktyków dostępności.
 
 ### 3.3. Odpowiedzialność kierownicza
+
 - aktywna rola kierownictwa we wdrażaniu i monitorowaniu,
 - zapewnienie zasobów (kadrowych, finansowych, narzędzi),
 - nadzór nad realizacją celów dostępności.
 
 ### 3.4. Zarządzanie ryzykiem i wyjątkami
+
 - procesy akceptacji odstępstw od wymogów,
 - analiza ryzyka i planowanie działań naprawczych.
 
 ### 3.5. Zarządzanie zmianą
+
 - programy modernizacji,
 - ewaluacja skuteczności działań,
 - mechanizmy ciągłego doskonalenia.
@@ -72,6 +77,7 @@ W dojrzałej organizacji dostępność jest traktowana jako element zarządzania
 ## 4. Pełna lista punktów dowodowych
 
 ### 4.1. Kultura inkluzji i zaangażowania kierownictwa
+
 - Publiczne zobowiązanie kierownictwa do dostępności cyfrowej.
 - Wyznaczenie sponsora wykonawczego lub osoby odpowiedzialnej na poziomie kierowniczym.
 - Nadzór zarządczy nad programem dostępności.
@@ -83,6 +89,7 @@ W dojrzałej organizacji dostępność jest traktowana jako element zarządzania
 
 
 ### 4.2. Polityki, strategie i procedury
+
 - Opracowana i wdrożona polityka dostępności cyfrowej.
 - Cele dotyczące dostępności ujęte w strategii organizacji.
 - Dostępność jako element kodeksu etycznego i zasad funkcjonowania organizacji.
@@ -96,11 +103,13 @@ W dojrzałej organizacji dostępność jest traktowana jako element zarządzania
 
 
 ### 4.3. Zarządzanie zasobami
+
 - Zapewnione finansowanie działań związanych z dostępnością.
 - Określone potrzeby kadrowe i przypisane kompetencje.
 - Dostęp do narzędzi do testowania i oceny dostępności.
 
 ### 4.4. Zarządzanie procesami i nadzór
+
 - Regularny monitoring i udoskonalanie programu dostępności.
 - Wskaźniki i cele dotyczące dostępności w systemie zarządzania.
 - Uwzględnienie dostępności w ocenach pracowników i kierownictwa.
@@ -111,16 +120,19 @@ W dojrzałej organizacji dostępność jest traktowana jako element zarządzania
 
 
 ### 4.5. Społeczności praktyków i współpraca wewnętrzna
+
 - Istnienie społeczności praktyków dostępności cyfrowej.
 - Angażowanie pracowników z niepełnosprawnościami w projektowanie i ocenę usług.
 - Współpraca między działami (np. HR, IT, zakupy, komunikacja).
 
 ### 4.6. Zarządzanie ryzykiem, wyjątkami i skargami
+
 - Udokumentowany proces akceptacji wyjątków od wymogów dostępności z uzasadnieniem i terminami.
 - Procedury obsługi skarg dotyczących dostępności.
 - System monitorowania zgłoszeń i działań naprawczych.
 
 ### 4.7. Szkolenia ogólne i kompetencyjne
+
 - Szkolenia dotyczące kultury dostępności i inkluzji dla wszystkich pracowników.
 - Programy szkoleniowe są monitorowane i aktualizowane.
 - Nowi pracownicy otrzymują obowiązkowe szkolenie wprowadzające z zakresu dostępności.
@@ -160,18 +172,22 @@ Celem jest:
 ### 3. Zakres wymiaru (uproszczony)
 
 ####  3.1. Podstawy zarządzania
+
 - minimalna, prosta polityka lub oświadczenie kierownictwa o wspieraniu dostępności,
 - wyznaczenie jednej osoby odpowiedzialnej za koordynację działań.
 
 ####  3.2. Organizacja pracy i komunikacja
+
 - stosowanie podstawowych dobrych praktyk w tworzeniu treści,
 - dbałość o jasne zasady obiegu dokumentów i informacji.
 
 ####  3.3. Monitorowanie i bieżące poprawki
+
 - reagowanie na zgłoszenia o problemach z dostępnością,
 - okresowe przeglądy strony internetowej i dokumentów.
 
 ####  3.4. Postawy i świadomość
+
 - podstawowe szkolenia lub materiały informacyjne dla pracowników,
 - prosta komunikacja wewnętrzna o obowiązkach związanych z dostępnością.
 
@@ -180,22 +196,27 @@ Celem jest:
 ### 4. Uproszczona lista punktów dowodowych
 
 ####  4.1. Podstawy organizacyjne
+
 - Kierownik jednostki formalnie wyznaczył osobę ds. dostępności (np. w zarządzeniu).
 - Istnieje krótka, zwięzła polityka lub deklaracja o wspieraniu dostępności.
 
 ####  4.2. Proste procesy i procedury
+
 - Funkcjonuje **prosta procedura** zgłaszania i obsługi problemów z dostępnością.
 - Treści przed publikacją są sprawdzane pod kątem podstawowych wymogów (np. nagłówki, kontrast, opisy alternatywne).
 
 ####  4.3. Monitorowanie i dokumentowanie
+
 - Instytucja prowadzi **podstawowy rejestr zgłoszeń** i działań naprawczych.
 - Raz lub dwa razy w roku przegląda stronę www i wybrane dokumenty.
 
 ####  4.4. Postawy i świadomość pracowników
+
 - Pracownicy znają podstawowe obowiązki wynikające z ustawy o dostępności cyfrowej.
 - Osoba ds. dostępności ma dostęp do materiałów informacyjnych lub prostych szkoleń.
 
 ####  4.5. Współpraca i komunikacja
+
 - Współpraca między pracownikami tworzącymi treści (np. sekretariat, dyrekcja, instruktorzy, nauczyciele).
 - Instytucja korzysta z gotowych szablonów i prostych narzędzi ułatwiających dostępność (np. szablon Word, checklisty).
 
@@ -241,19 +262,23 @@ Dojrzała organizacja publiczna rozumie dostępność jako element jakości dzia
 ### 3. Zakres wymiaru (uproszczony)
 
 #### 3.1. Zarządzanie strategiczne
+
 - polityki i strategie dostępności,  
 - jasno określone role, odpowiedzialności i struktury nadzoru.
 
 #### 3.2. Kultura organizacyjna
+
 - działania wspierające inkluzję i różnorodność,  
 - regularna komunikacja i podnoszenie świadomości.
 
 #### 3.3. Monitorowanie i odpowiedzialność
+
 - wskaźniki i raportowanie,
 - system obsługi zgłoszeń o niedostępności,
 - kontrola zgodności z wymaganiami prawnymi.
 
 #### 3.4. Zasoby organizacyjne
+
 - finansowanie programu dostępności,
 - narzędzia, szkolenia i wsparcie eksperckie.
 
@@ -262,25 +287,30 @@ Dojrzała organizacja publiczna rozumie dostępność jako element jakości dzia
 ### 4. Uproszczona lista punktów dowodowych
 
 #### 4.1. Polityki i struktury zarządzania
+
 - Obowiązująca polityka dostępności cyfrowej.
 - Wyznaczona osoba na poziomie kierowniczym odpowiedzialna za dostępność.
 - Funkcjonujący międzydziałowy zespół lub społeczność praktyków dostępności.
 
 #### 4.2. Nadzór i monitorowanie
+
 - Stały monitoring zgodności usług, treści i technologii.
 - Wskaźniki dostępności w raportach wewnętrznych.
 - Procedura przeglądu dostępności przed publikacją treści.
 
 #### 4.3. Procedury i procesy
+
 - Udokumentowane procesy obsługi zgłoszeń, skarg i działań naprawczych.
 - Proces akceptacji wyjątków od wymagań dostępności z uzasadnieniem i nadzorem.
 
 #### 4.4. Kultura i komunikacja
+
 - Cykliczne działania podnoszące świadomość dostępności (kampanie, komunikaty).
 - Ujęcie dostępności w wartościach organizacyjnych lub kodeksie etycznym.
 - Współpraca z osobami z niepełnosprawnościami przy ocenie usług.
 
 #### 4.5. Zasoby i kompetencje
+
 - Zapewnione środki finansowe na działania dostępnościowe.
 - Prowadzone szkolenia z zakresu kultury dostępności dla wszystkich pracowników.
 - Szkolenia wprowadzające dla nowych pracowników obejmują dostępność cyfrową.
@@ -327,6 +357,7 @@ Aby wykazać dojrzałość kulturową w zakresie dostępności, wszystkie aspekt
 Powinno to być poparte postępami lub realizacją punktów sprawdzających kulturę lub innymi kryteriami.
 
 ## Propozycje tematów zaleceń, rozwiązań i praktyk
+
 1. Organizacja ustanawia obejmujące całą organizację polityki i procedury zarządzania dostępnością cyfrową. Oznacza to co najmniej:
   - jasne określenie ról organizacyjnych, uprawnień, obowiązków i oczekiwań dotyczących sposobu, w jaki przestrzegana jest zgodność z normami dostępności cyfrowej w przypadku działań związanych z nabywaniem, opracowywaniem, konfiguracją, wdrażaniem i konserwacją technologii
   - udokumentowane procesy i procedury testowania zgodności z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych lub z rozdziałami 9-11 normy ETSI 301 549

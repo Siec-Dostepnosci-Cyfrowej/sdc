@@ -31,6 +31,7 @@ Poniższy wzór przedstawia przykładową treść wniosku. Do użytku praktyczne
 | Kontakt (telefon / e-mail) | ......................................................... |
 
 ## 2. Opis napotkanych trudności
+
 Proszę opisać, jakie bariery występują w korzystaniu z technologii lub treści cyfrowych:  
 
 ................................................................................................................................................  
@@ -39,6 +40,7 @@ Proszę opisać, jakie bariery występują w korzystaniu z technologii lub treś
 
 
 ## 3. Propozycja dostosowania lub usprawnienia (jeśli znana)
+
 Proszę opisać, jakie zmiany lub narzędzia mogłyby ułatwić korzystanie z technologii / wykonywanie pracy:  
 
 ................................................................................................................................................  
@@ -47,12 +49,14 @@ Proszę opisać, jakie zmiany lub narzędzia mogłyby ułatwić korzystanie z te
 
 
 ## 4. Charakter zgłoszenia
+
 ☐ Trwała potrzeba dostosowania  
 ☐ Tymczasowe usprawnienie (np. w trakcie rehabilitacji)  
 ☐ Zgłoszenie techniczne / dostępnościowe dotyczące konkretnego systemu  
 
 
 ## 5. Zgoda na przetwarzanie danych
+
 Wyrażam zgodę na przetwarzanie moich danych osobowych w zakresie niezbędnym do rozpatrzenia niniejszego wniosku i realizacji dostosowania środowiska pracy cyfrowej, zgodnie z obowiązującymi przepisami prawa.  
 
 Podpis wnioskodawcy: ....................................................  

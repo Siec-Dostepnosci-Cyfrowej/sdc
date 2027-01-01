@@ -76,18 +76,21 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady tworzenia dostępnych dokumentów PDF,  
 - rozumie znaczenie struktury tagów i kolejności odczytu,  
 - zna różnice między standardami PDF (PDF/UA, PDF/A),  
 - zna podstawowe narzędzia wspierające dostępność PDF.  
 
 ### Umiejętności  
+
 - tworzy dokumenty PDF z zachowaniem struktury i semantyki,  
 - eksportuje dokumenty z narzędzi źródłowych w sposób poprawny,  
 - stosuje tagowanie i metadane,  
 - identyfikuje i usuwa podstawowe błędy dostępności.  
 
 ### Kompetencje społeczne  
+
 - dba o jakość i dostępność publikowanych dokumentów,  
 - uwzględnia potrzeby różnych użytkowników,  
 - współpracuje z innymi osobami w procesie przygotowania dokumentów,  

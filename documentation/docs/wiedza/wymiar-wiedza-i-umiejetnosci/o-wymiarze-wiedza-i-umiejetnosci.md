@@ -66,30 +66,35 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 ### 4. Zakres wymiaru „Wiedza i umiejętności”
 
 #### 4.1. Systemowe zarządzanie kompetencjami
+
 - określanie kompetencji wymaganych na poszczególnych stanowiskach,  
 - powiązanie kompetencji dostępności z procesami HR (rekrutacja, onboarding, oceny okresowe, rozwój),  
 - analiza i monitorowanie luk kompetencyjnych,  
 - przygotowanie rocznych lub wieloletnich planów szkoleniowych.
 
 #### 4.2. Szkolenia podstawowe i specjalistyczne
+
 - szkolenia wprowadzające dla wszystkich pracowników,  
 - szkolenia dedykowane określonym rolom (redaktorzy WWW, twórcy dokumentów, IT, zakupy, HR, kierownictwo),  
 - szkolenia dla nowych pracowników podczas onboardingu,  
 - aktualizowanie szkoleń w oparciu o zmiany prawne i techniczne.
 
 #### 4.3. Rozwój ról eksperckich i centrów kompetencji
+
 - identyfikacja i rozwój specjalistów ds. dostępności cyfrowej,  
 - budowanie zespołów ekspertów (audytorzy, testerzy, redaktorzy),  
 - wspieranie społeczności praktyków dostępności,  
 - udział pracowników w szkoleniach zaawansowanych i certyfikacjach.
 
 #### 4.4. Materiały edukacyjne i zasoby wiedzy
+
 - udostępnianie instrukcji, wytycznych, standardów i szablonów,  
 - prowadzenie wewnętrznej bazy wiedzy,  
 - zapewnianie dostępu do narzędzi testowych,  
 - publikowanie przykładów dobrych praktyk.
 
 #### 4.5. Monitorowanie, ewaluacja i doskonalenie
+
 - regularne pomiary poziomu kompetencji pracowników,  
 - ewaluacja skuteczności szkoleń,  
 - audyty edukacyjne,  
@@ -100,6 +105,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 ### 5. Lista punktów dowodowych
 
 #### A. Ocena kompetencji i identyfikacja potrzeb szkoleniowych
+
 - wyniki ocen okresowych i ewaluacji kompetencji,  
 - analizy luk kompetencyjnych,  
 - dokumentacja badań poziomu wiedzy,  
@@ -108,6 +114,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 ![Ocena wiedzy i kompetencji](/img/wiu-01.svg)
 
 #### B. System szkoleniowy
+
 - udokumentowany plan szkoleń obejmujący dostępność,  
 - szkolenia podstawowe cykliczne,  
 - szkolenia specjalistyczne (IT, komunikacja, HR, zakupy),  
@@ -118,6 +125,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 ![Szkolenia i rozwój](/img/wiu-01.svg)
 
 #### C. Budowanie zdolności organizacji
+
 - wyznaczeni eksperci ds. dostępności,  
 - dokumentacja programów rozwojowych,  
 - udział w szkoleniach zewnętrznych i konferencjach,  
@@ -126,12 +134,14 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 ![Wiedza organizacyjna i zasoby](/img/wiu-01.svg)
 
 #### D. Zasoby wiedzy i narzędzia
+
 - wewnętrzna baza wiedzy o dostępności,  
 - instrukcje, wytyczne, listy kontrolne,  
 - zbiory dobrych praktyk,  
 - dostęp do narzędzi testowych.
 
 #### E. Integracja z polityką organizacji
+
 - odniesienia do wymagań kompetencyjnych w polityce dostępności,  
 - powiązanie z wymiarami: Komunikacja, TIK, Zaopatrzenie, Personel, Wsparcie,  
 - uwzględnienie kompetencji dostępności w opisach stanowisk.
@@ -140,6 +150,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zagwarantowanie, że:
 
 
 #### F. Doskonalenie i raportowanie
+
 - wyniki ewaluacji systemu szkoleniowego,  
 - roczne raporty kompetencyjne,  
 - planowane działania korygujące i rozwijające,  
@@ -180,6 +191,7 @@ Celem wymiaru **Wiedza i umiejętności** w małych podmiotach jest:
 ### 3. Odróżnienie od sąsiednich wymiarów
 
 #### 3.1. Odróżnienie od wymiaru Komunikacja
+
 - **Wiedza i umiejętności** dotyczy tego, czy pracownicy *potrafią* przygotować dostępne materiały.
 - **Komunikacja** dotyczy jakości i zgodności *samych materiałów* publikowanych przez instytucję.
 
@@ -188,6 +200,7 @@ Celem wymiaru **Wiedza i umiejętności** w małych podmiotach jest:
 - Komunikacja = „czy to, co publikujemy, jest dostępne”.
 
 #### 3.2. Odróżnienie od wymiaru Wsparcie
+
 - **Wiedza i umiejętności** — kompetencje pracowników.  
 - **Wsparcie** — pomoc dla użytkowników usług (np. dostępne kanały zgłoszeń).
 
@@ -200,25 +213,30 @@ Celem wymiaru **Wiedza i umiejętności** w małych podmiotach jest:
 ### 4. Zakres wymiaru (uproszczony)
 
 #### 4.1. Podstawowe szkolenia
+
 - krótkie szkolenia z podstaw dostępności dokumentów i treści WWW,
 - szkolenie wprowadzające dla nowych pracowników,
 - szkolenia praktyczne z narzędzi używanych w instytucji (Word, PowerPoint, CMS).
 
 #### 4.2. Proste materiały pomocnicze
+
 - krótkie instrukcje krok po kroku,
 - listy kontrolne,
 - gotowe, dostępne szablony dokumentów i prezentacji,
 - lista najczęstszych błędów i sposobów ich unikania.
 
 #### 4.3. Praktyczne wsparcie wewnętrzne
+
 - wyznaczona osoba pomagająca w prostych kwestiach dostępności,
 - możliwość krótkiej konsultacji przed publikacją materiału.
 
 #### 4.4. Utrzymanie podstawowego poziomu kompetencji
+
 - okresowe aktualizacje wiedzy (np. komunikaty, przypomnienia),
 - rozwijanie kompetencji w zakresie wynikającym z zadań.
 
 #### 4.5. Dokumentowanie działań
+
 - krótki rejestr szkoleń,
 - potwierdzenie stosowania zasad dostępności w praktyce.
 
@@ -227,24 +245,29 @@ Celem wymiaru **Wiedza i umiejętności** w małych podmiotach jest:
 ### 5. Lista punktów dowodowych (uproszczona)
 
 #### A. Szkolenia
+
 - potwierdzenie udziału pracowników w podstawowych szkoleniach,
 - szkolenie wprowadzające dla nowych pracowników,
 - odbycie krótkich kursów lub e-learningów.
 
 #### B. Instrukcje i materiały pomocnicze
+
 - dostępne instrukcje i checklisty,
 - gotowe szablony dokumentów i prezentacji,
 - folder z podstawową bazą wiedzy.
 
 #### C. Wsparcie wewnętrzne
+
 - wyznaczona osoba udzielająca prostych wskazówek,
 - procedura konsultacji treści przed publikacją.
 
 #### D. Utrzymanie kompetencji
+
 - dowody aktualizacji wiedzy,
 - poprawne merytorycznie dokumenty i treści WWW jako efekt szkolenia.
 
 #### E. Dokumentacja
+
 - rejestr szkoleń,
 - dowody korzystania z materiałów pomocniczych,
 - notatki z konsultacji lub wsparcia.
@@ -288,6 +311,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 ### 3. Odróżnienie wymiaru Wiedza i umiejętności od wymiarów Komunikacja i Wsparcie
 
 #### 3.1. Odróżnienie od wymiaru *Komunikacja*  
+
 - **Wiedza i umiejętności** dotyczy tego, czy pracownicy *potrafią* tworzyć dostępne treści oraz rozumieją zasady dostępności.  
 - **Komunikacja** dotyczy jakości i dostępności *samych treści*, niezależnie od kompetencji twórców.  
 
@@ -298,6 +322,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 ---
 
 #### 3.2. Odróżnienie od wymiaru *Wsparcie*  
+
 - **Wiedza i umiejętności** obejmuje przygotowanie pracowników poprzez szkolenia, instrukcje i materiały edukacyjne.  
 - **Wsparcie** dotyczy działań pomocowych (np. pomoc techniczna, wsparcie dla użytkowników i pracowników z niepełnosprawnościami, obsługa zgłoszeń).  
 
@@ -310,28 +335,33 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 ### 4. Zakres wymiaru „Wiedza i umiejętności”
 
 #### A. Systemowe planowanie i zarządzanie kompetencjami
+
 - Plany rozwoju i szkolenia.  
 - Określenie kompetencji wymaganych na poszczególnych stanowiskach.  
 - Uwzględnienie dostępności w procesach HR (oceny pracownicze, rozwój).  
 - Analizy luk kompetencyjnych.  
 
 #### B. Szkolenia obowiązkowe i specjalistyczne
+
 - Szkolenia podstawowe dla wszystkich pracowników.  
 - Szkolenia specjalistyczne (IT, HR, komunikacja, zakupy, kadra zarządzająca).  
 - Szkolenia dla nowych pracowników (onboarding).  
 - Aktualizacje i recertyfikacja.  
 
 #### C. Eksperci wewnętrzni i centra kompetencji
+
 - Identyfikacja i rozwój ról eksperckich.  
 - Zespoły wsparcia i społeczności praktyków.  
 - Audytorzy, redaktorzy, projektanci dostępnych treści.
 
 #### D. Samokształcenie i zasoby edukacyjne
+
 - Baza wiedzy o dostępności.  
 - Instrukcje, standardy, szablony.  
 - Dostępne narzędzia do testowania i tworzenia treści.
 
 #### E. Monitorowanie i doskonalenie
+
 - Pomiar efektywności szkoleń.  
 - Badanie kompetencji pracowników.  
 - Analiza realizacji planów szkoleniowych.  
@@ -342,6 +372,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 ### 5. Lista punktów dowodowych
 
 #### A. Ocena umiejętności i rozpoznawanie luk
+
 - Badania diagnostyczne kompetencji.  
 - Oceny okresowe uwzględniają kryteria dostępności.  
 - Analizy luk kompetencyjnych.  
@@ -349,6 +380,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 - System ocen kompetencyjnych powiązany z dostępnością.
 
 #### B. System szkoleniowy (planowy i obowiązkowy)
+
 - Zatwierdzony plan szkoleń obejmujący dostępność.  
 - Szkolenia podstawowe dla wszystkich pracowników.  
 - Szkolenia dedykowane rolom (IT, HR, komunikacja, zakupy).  
@@ -358,6 +390,7 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 - Programy certyfikacyjne lub walidacja kompetencji.
 
 #### C. Budowanie zdolności organizacyjnych
+
 - Udokumentowane programy szkoleniowe.  
 - Eksperci dostępności w organizacji.  
 - Udział w wydarzeniach branżowych.  
@@ -365,16 +398,19 @@ Celem wymiaru **Wiedza i umiejętności** jest zapewnienie, aby:
 - Działania zwiększające świadomość.
 
 #### D. Dostęp do wiedzy i narzędzi
+
 - Funkcjonująca baza wiedzy o dostępności.  
 - Szablony, instrukcje, standardy redakcyjne.  
 - Narzędzia do testowania dostępności.  
 - Dostępne materiały edukacyjne.
 
 #### E. Integracja z innymi wymiarami
+
 - Powiązanie kompetencji z wymaganiami wymiarów: Komunikacja, TIK, Zaopatrzenie, Wsparcie, Personel.  
 - Odzwierciedlenie wymagań dostępności w zadaniach procesowych.
 
 #### F. Monitorowanie i doskonalenie
+
 - Audyty systemu szkoleń.  
 - Analiza skuteczności wdrażania wiedzy.  
 - Raporty roczne o stanie kompetencji.  

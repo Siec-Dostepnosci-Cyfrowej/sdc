@@ -22,11 +22,12 @@ jobs:
   require-one-review:
     runs-on: ubuntu-latest
     name: Check for required reviews
+    if: github.repository_owner == 'Siec-Dostepnosci-Cyfrowej'
 
     steps:
       - name: Check required reviews
         id: check
-        uses: actions/github-script@v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
@@ -45,6 +46,22 @@ jobs:
             // 🤖 Skip Dependabot PRs (auto-approved)
             if (prAuthor === "dependabot[bot]") {
               core.notice("🤖 Dependabot PR – skipping review requirement ✅");
+              core.setOutput("status", "approved");
+              return;
+            }
+
+            // 🛠️ Skip technical PRs: no changed files under documentation/docs/
+            const files = await github.paginate(
+              github.rest.pulls.listFiles,
+              {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: pr.number,
+              }
+            );
+            const touchesDocs = files.some(file => file.filename.startsWith("documentation/docs/"));
+            if (!touchesDocs) {
+              core.notice("🛠️ Technical PR – skipping hard-list review requirement ✅");
               core.setOutput("status", "approved");
               return;
             }
@@ -72,11 +89,5 @@ jobs:
               core.setOutput("status", "approved");
             } else {
               const remaining = requiredApprovals - approvalCount;
-              core.notice(`🕒 Waiting for ${remaining} more approval(s) from: ${reviewers.join(", ")}`);
-              core.setOutput("status", "pending");
+              core.setFailed(`🛑 Waiting for ${remaining} more approval(s) from: ${reviewers.join(", ")} (approved so far: ${approvers.join(", ") || "none"})`);
             }
-
-      - name: Mark neutral status if waiting for approvals
-        if: steps.check.outputs.status == 'pending'
-        run: echo "⏸️ Waiting for additional required reviews — status neutral."
-        continue-on-error: true
