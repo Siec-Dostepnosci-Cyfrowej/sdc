@@ -7,15 +7,17 @@ sidebar_position: 8
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+Załącznik Z6 do Opracoania zalecenia nr 19: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
+
 ## 1. Cel i przeznaczenie materiału
 
-Materiał stanowi załącznik Z6 do zalecenia 19 Sieci Dostępności Cyfrowej „Projektowanie i tworzenie dostępnych rozwiązań cyfrowych”.
-
-Jego celem jest pomoc organizacji w uzyskiwaniu wiedzy o właściwościach projektowanych i wykonywanych rozwiązań cyfrowych w czasie i zakresie umożliwiającym podejmowanie decyzji, zapobieganie powstawaniu barier oraz skuteczne korygowanie rezultatów prac.
+Celem załącznika jest pomoc organizacji w uzyskiwaniu wiedzy o właściwościach projektowanych i wykonywanych rozwiązań cyfrowych w czasie i zakresie umożliwiającym podejmowanie decyzji, zapobieganie powstawaniu barier oraz skuteczne korygowanie rezultatów prac.
 
 Dostępności nie zapewnia samo określenie wymagań, zaprojektowanie sposobów ich spełnienia ani wykonanie prac zgodnie z przyjętym sposobem postępowania. Potrzebne jest także rozpoznanie, czy przyjęte rozwiązania i rzeczywiste rezultaty mają oczekiwane właściwości oraz czy pozwalają użytkownikom korzystać z nich zgodnie z przeznaczeniem.
 
@@ -786,6 +788,3 @@ Materiały dotyczące oceny zgodności mogą wspierać dobieranie i wykonywanie 
 
 ---
 
-**Nota redakcyjna**: Załącznik Z6 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji przeznaczony do uzgodnienia i kontroli publikacyjnej. Przykłady sprawdzeń, dowodów i rozstrzygnięć mają charakter ilustracyjny.
-
----

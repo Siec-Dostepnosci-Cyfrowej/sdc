@@ -7,15 +7,17 @@ sidebar_position: 7
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+Załącznik Z1 do Opracoania zalecenia nr 5: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
+
 ## 1. Cel i przeznaczenie materiału
 
-Materiał stanowi załącznik Z5 do zalecenia 19 Sieci Dostępności Cyfrowej „Projektowanie i tworzenie dostępnych rozwiązań cyfrowych”.
-
-Jego celem jest pomoc organizacji w projektowaniu, pozyskiwaniu, dobieraniu, stosowaniu i rozwijaniu przydatnych zasobów wielokrotnego wykorzystania, które sprzyjają zapewnianiu dostępności cyfrowej, spójności i przewidywalności tworzonych rozwiązań, a także w zapobieganiu powielaniu barier przez takie zasoby lub nieprawidłowe sposoby ich użycia.
+Jego załącznika jest pomoc organizacji w projektowaniu, pozyskiwaniu, dobieraniu, stosowaniu i rozwijaniu przydatnych zasobów wielokrotnego wykorzystania, które sprzyjają zapewnianiu dostępności cyfrowej, spójności i przewidywalności tworzonych rozwiązań, a także w zapobieganiu powielaniu barier przez takie zasoby lub nieprawidłowe sposoby ich użycia.
 
 Wielokrotne wykorzystanie dobrze przygotowanego zasobu pozwala unikać powtarzania decyzji i prac, korzystać z uzyskanej wcześniej wiedzy oraz utrwalać sprawdzone sposoby zapewniania dostępności. Wielokrotne wykorzystanie zasobu zawierającego barierę może natomiast utrwalać problem w wielu treściach, funkcjach, usługach lub jednostkach organizacyjnych.
 
@@ -750,5 +752,3 @@ Organizacja korzysta z właściwych źródeł wymagań i technik, ustalanych sto
 Przywołanie istniejących systemów projektowych służy pokazaniu przydatnych praktyk. Nie oznacza rekomendacji przyjęcia konkretnego systemu, jego przeniesienia do innych organizacji bez rozpoznania przydatności ani stosowania jego podstawy prawnej jako obowiązującej dla polskich podmiotów publicznych.
 
 ---
-
-**Nota redakcyjna**: Załącznik Z5 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji przeznaczony do uzgodnienia i kontroli publikacyjnej. Przykłady zasobów, zastosowań, sprawdzeń i decyzji oraz fragmenty kodu mają charakter ilustracyjny; nie są potwierdzeniem dostępności rzeczywistej implementacji.

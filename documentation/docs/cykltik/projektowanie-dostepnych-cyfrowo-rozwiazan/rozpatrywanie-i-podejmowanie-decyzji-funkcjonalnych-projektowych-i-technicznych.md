@@ -7,16 +7,18 @@ sidebar_position: 5
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku 
+Załącznik Z3 do Opracoania zalecenia nr 19: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
 
 
 ## 1. Cel i przeznaczenie materiału
 
-Materiał stanowi załącznik Z3 do zalecenia 19 Sieci Dostępności Cyfrowej „Projektowanie i tworzenie dostępnych rozwiązań cyfrowych”.
-
-Jego celem jest pomoc organizacji w dokonywaniu wyborów dotyczących rozwiązań cyfrowych, które umożliwią osiągnięcie oczekiwanych właściwości dostępnościowych i realizowanie celów różnorodnych użytkowników, oraz w uzyskiwaniu właściwych rozstrzygnięć w razie trudności, ograniczeń i potrzeby zmiany przyjętych rozwiązań.
+Celem załącznika jest pomoc organizacji w dokonywaniu wyborów dotyczących rozwiązań cyfrowych, które umożliwią osiągnięcie oczekiwanych właściwości dostępnościowych i realizowanie celów różnorodnych użytkowników, oraz w uzyskiwaniu właściwych rozstrzygnięć w razie trudności, ograniczeń i potrzeby zmiany przyjętych rozwiązań.
 
 Wiele problemów dostępności powstaje nie wskutek błędnego wykonania, lecz w wyniku wcześniejszych decyzji dotyczących rodzaju rozwiązania, sposobu realizacji zadania, organizacji informacji lub doboru technologii. Prawidłowe wykonanie niewłaściwie zaprojektowanego rozwiązania nie prowadzi do osiągnięcia oczekiwanego rezultatu.
 
@@ -790,11 +792,5 @@ Punkty odniesienia do rozpoznawania wymagań i wskazówek technicznych zestawion
 - W3C, [Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/) – ujęcie praktyk systemowego uwzględniania dostępności w rozwoju ICT.
 
 Z3 wykorzystuje przydatne istniejące materiały. Nie ustanawia własnego katalogu wymagań, technik ani obowiązkowych prób technicznych. Wskazane źródła metodyczne i techniczne nie są same przez się dodatkowymi obowiązkami prawnymi polskich podmiotów publicznych.
-
-
----
-
-
-**Nota redakcyjna**: Załącznik Z3 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.
 
 ---

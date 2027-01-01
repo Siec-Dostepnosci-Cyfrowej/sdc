@@ -7,12 +7,11 @@ sidebar_position: 0
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 1 listopada 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
 
 :::info[Opracowanie do zalecenia nr 19 Ministra Cyfryzacji]
-
 ## 1. Cel zalecenia
 
 Tworzenie i rozwijanie rozwiązań cyfrowych spełniających wymagania dostępności dzięki uwzględnianiu tych wymagań w podejmowanych decyzjach funkcjonalnych, projektowych i technicznych.
@@ -20,7 +19,6 @@ Tworzenie i rozwijanie rozwiązań cyfrowych spełniających wymagania dostępno
 ## 2. Zalecenie
 
 Organizacja uwzględnia wymagania dostępności cyfrowej przy projektowaniu funkcji i sposobów korzystania z rozwiązania, doborze technologii oraz podczas jego tworzenia i rozwijania.
-
 :::
 
 ---
@@ -261,10 +259,15 @@ Organizacja korzysta z materiałów stosownie do potrzeb i rodzaju prac. Do pier
 
 ## Historia wersji
 
-| Wersja | Data | Etap | Opis zmian |
-|---|---|---|---|
-| 0.1 | 22.12.2026 | Projekt roboczy | Do uzgodnienia  |
+| Wersja | Data | Autor | Opis zmian | Status |
+| --- | --- | --- | --- | --- |
+| 0.1 | 22.05.2026 r. | Stefan Wajda | Utworzenie projektu. Opracowanie podstaw koncepcyjnych. Opracowanie macierzy dojrzałości praktyk. Weryfikacja | Projekt wstępny |
+| 0.2 | 1.01.2027 r. | Stefan Wajda | Uwzględnienie uwag recenzentów | Projekt wstępny |
 
----
+## Informacja o opracowaniu
 
-**Nota redakcyjna**: Wersja robocza po weryfikacji koncepcji, macierzy dojrzałości praktyk i wprowadzeniu korekt zestawu załączników Z1–Z7, ze wsparciem sztucznej inteligencji w toku prac redakcyjnych. Przeznaczona do uzgodnienia przed publikacją.
+Opracowanie zredagowano na podstawie projektu źródłowego i kolejnych wersji przeglądowych, dyskusji nad projektem, zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. 
+
+Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
+
+W opracowaniu wykorzystano wsparcie sztucznej inteligencji.

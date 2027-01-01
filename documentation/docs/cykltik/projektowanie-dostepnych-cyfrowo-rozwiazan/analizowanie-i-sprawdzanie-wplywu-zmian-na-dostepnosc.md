@@ -7,9 +7,14 @@ sidebar_position: 9
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku 
+Załącznik Z7 do Opracoania zalecenia nr 19: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
+
 
 ## 1. Cel i przeznaczenie materiału
 
@@ -871,5 +876,3 @@ Organizacja wykorzystuje odpowiednie dla przedmiotu zmiany źródła wymagań, m
 Przywołane źródła wspierają dobór i wykorzystywanie metod oraz organizację praktyk. Nie ustanawiają obowiązku przeprowadzania pełnej oceny zgodności po każdej zmianie. Wskazówki dotyczące witryn wykorzystuje się do innych rodzajów rozwiązań po rozpoznaniu ich przydatności.
 
 ---
-
-**Nota redakcyjna**: Załącznik Z7 opracowany ze wsparciem sztucznej inteligencji przeznaczony do uzgodnienia z autorami i kontroli publikacyjnej. Przykłady zmian, sprawdzeń, dowodów i rozstrzygnięć mają charakter ilustracyjny.

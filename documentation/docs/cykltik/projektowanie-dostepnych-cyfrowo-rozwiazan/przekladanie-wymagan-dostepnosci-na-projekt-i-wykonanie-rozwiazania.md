@@ -7,9 +7,14 @@ sidebar_position: 6
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
+
+:::info O załączniku 
+Załącznik Z4 do Opracoania zalecenia nr 19: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
+
 
 ## 1. Cel i przeznaczenie materiału
 
@@ -714,4 +719,3 @@ Organizacja wykorzystuje odpowiednio przydatne źródła wymagań dotyczących p
 
 ---
 
-**Nota redakcyjna**: Załącznik Z4 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji, przeznaczony do uzgodnienia i kontroli publikacyjnej. Przykłady techniczne i fragmenty kodu mają charakter ilustracyjny. Nie zostały wykonane jako badania rzeczywistych rozwiązań i nie są gotowymi, zweryfikowanymi implementacjami zgodnymi z wymaganiami.*

@@ -7,16 +7,17 @@ sidebar_position: 4
 tags: [cykl życia rozwiązania cyfrowego, dostępność cyfrowa, projektowanie, tworzenie, rozwijanie, zarządzanie jakością]
 opracowanie: Stefan Wajda
 data_zgloszenia: 22 grudnia 2026 r.
-ostatnia_aktualizacja: 22 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
 
+:::info O załączniku 
+Załącznik Z2 do Opracoania zalecenia nr 19: [Projektowanie i tworzenie dostępnych rozwiązań cyfrowych](projektowanie-i-tworzenie-dostepnych-rozwiazan-cyfrowych.md)
+:::
 
 ## 1. Cel i przeznaczenie materiału
 
-Materiał stanowi załącznik Z2 do zalecenia 19 Sieci Dostępności Cyfrowej „Projektowanie i tworzenie dostępnych rozwiązań cyfrowych”.
-
-Jego celem jest pomoc organizacji w uzyskiwaniu i wykorzystywaniu wiedzy o różnorodnych użytkownikach, ich potrzebach i sposobach korzystania z rozwiązań cyfrowych w czasie, gdy można jeszcze kształtować projekt i rozpatrywać możliwe rozwiązania.
+Celem załącznika jest pomoc organizacji w uzyskiwaniu i wykorzystywaniu wiedzy o różnorodnych użytkownikach, ich potrzebach i sposobach korzystania z rozwiązań cyfrowych w czasie, gdy można jeszcze kształtować projekt i rozpatrywać możliwe rozwiązania.
 
 Znajomość wymagań dostępności cyfrowej jest nieodzowna, ale nie wystarcza do ustalenia, jak najlepiej zorganizować zadanie użytkownika, udostępnić informacje lub zaprojektować określoną funkcję. Badania z użytkownikami pozwalają rozpoznać potrzeby, trudności i warunki korzystania oraz ocenić przydatność projektowanych rozwiązań. Wiedza ta uzupełnia, a nie zastępuje znajomość wymagań dostępności.
 
@@ -726,9 +727,3 @@ Poniższe materiały rozwijają zagadnienia rozpoznawania różnorodności użyt
 - GOV.UK Service Manual, [Analyse a research session](https://www.gov.uk/service-manual/user-research/analyse-a-research-session) – przetwarzanie obserwacji, formułowanie ustaleń i przekazywanie ich do dalszych prac.
 
 ---
-
-
-**Nota redakcyjna**: Załącznik Z2 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.
-
----
-
