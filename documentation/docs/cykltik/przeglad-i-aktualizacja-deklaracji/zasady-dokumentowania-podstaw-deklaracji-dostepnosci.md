@@ -171,5 +171,3 @@ Minimalizacja pracy dokumentacyjnej nie oznacza rezygnacji z wystarczających po
 - [Ustawa o dostępności cyfrowej](https://eli.gov.pl/api/acts/DU/2023/1440/text.html), art. 8 ust. 4, art. 10–11.
 
 ---
-
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

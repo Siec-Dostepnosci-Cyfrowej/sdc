@@ -13,10 +13,8 @@ wersja_robocza: true
 ---
 
 :::info O załączniku 
-
 **Organizowanie procesu utrzymywania deklaracji dostępności**\
 Załącznik Z1 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
-
 :::
 
 ## 1. Cel i sposób stosowania
@@ -247,5 +245,3 @@ Organizacja okresowo analizuje wybrane deklaracje i rzeczywisty przebieg prac: z
 - [Warunki techniczne publikacji oraz struktura dokumentu elektronicznego deklaracji dostępności](https://www.gov.pl/web/cyfryzacja/warunki-techniczne-publikacji-oraz-struktura-dokumentu-elektronicznego-deklaracji-dostepnosci).
 
 
-
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

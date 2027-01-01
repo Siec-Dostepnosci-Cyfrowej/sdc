@@ -13,10 +13,10 @@ wersja_robocza: true
 
 :::info O Podstawach koncepcyjnych
 
-Materiał metodyczny Sieci dostępności cyfrowej. Przedstawia koncepcję utrzymywania deklaracji dostępności jako aktualnego, wiarygodnego i użytecznego źródła informacji. Wyjaśnia podstawy zalecenia, macierzy dojrzałości praktyk i materiałów wspierających wdrażanie. Nie zastępuje treści zalecenia, procedury wdrożeniowej ani aktualnych warunków technicznych publikacji deklaracji.
+Materiał metodyczny Sieci dostępności cyfrowej do opracowania zalecenia 22: [Przegląd i aktualizacja deklaracji dostępności cyfrowej](przeglad-i-aktualizacja-deklaracji-dostepnosci.md)
 
+Przedstawia koncepcję utrzymywania deklaracji dostępności jako aktualnego, wiarygodnego i użytecznego źródła informacji. Wyjaśnia podstawy zalecenia, macierzy dojrzałości praktyk i materiałów wspierających wdrażanie. Nie zastępuje treści zalecenia, procedury wdrożeniowej ani aktualnych warunków technicznych publikacji deklaracji.
 :::
-
 
 ## 1. Problem systemowy
 
@@ -653,7 +653,7 @@ Pięć załączników ma odrębne i wzajemnie uzupełniające się funkcje:
 
 Z1 obejmuje także kwalifikację zdarzeń, więc nie wymaga odrębnego narzędzia procesu dla każdej zmiany. Z2 służy dokumentowaniu decyzji i rezultatu, a Z3 kontroli ich jakości oraz rzeczywistej publikacji. Z4 rozwija zasady identyfikowalności źródeł i historii, których nie powiela się w karcie. Z5 wspiera organizowanie praktyki, współdziałanie i ciągłość, w tym rozpoczęcie działań w małej organizacji. Zestaw nie zastępuje materiałów dotyczących oceniania stanu dostępności ani odrębnych procesów wskazanych w sekcji 10.
 
-## Synteza koncepcji
+## 13. Synteza koncepcji
 
 Organizacja utrzymuje deklarację dostępności jako aktualną, wiarygodną i użyteczną publiczną informację przez cały okres udostępniania rozwiązania. Dokonuje pierwszego sporządzenia, pełnych corocznych przeglądów i aktualizacji do 31 marca oraz niezwłocznych przeglądów i aktualizacji po każdej zmianie mogącej mieć wpływ na dostępność cyfrową, również wtedy, gdy informacje merytoryczne zostały potwierdzone. Reaguje także na inne istotne zdarzenia wpływające na aktualność deklaracji.
 
@@ -661,8 +661,12 @@ Wykorzystuje aktualną i wystarczającą wiedzę, w razie potrzeby ją uzupełni
 
 Dzięki temu deklaracja nie jest dokumentem sporządzanym doraźnie w celu spełnienia formalnego obowiązku, lecz utrzymywanym w powiązaniu z cyklem życia rozwiązania, dostępnym i użytecznym źródłem informacji dla użytkownika.
 
-## Informacja o opracowaniu
+---
 
-Opracowanie zredagowano na podstawie projektów źródłowych Stefana Wajdy i Tomasza Szymczaka, z udziałem Damiana Żłobickiego, materiałów towarzyszących, rekonstrukcji i weryfikacji podstaw koncepcyjnych oraz rozstrzygnięć dokonanych na etapie prac redakcyjnych. Materiał stanowi podstawę dalszej redakcji zalecenia i jego załączników oraz uzgodnień z autorem.
+## 14. Informacja o opracowaniu
 
-Opracowanie przygotowano ze wsparciem sztucznej inteligencji. 
+Podstawy koncepcyjne zalecenia są opracowaniem wyjaśniającym i uzasadniającym przyjęty sposób rozwiązania określonego problemu systemowego w zapewnianiu dostępności cyfrowej. Przedstawiają uporządkowaną, zweryfikowaną i wewnętrznie spójną koncepcję stanowiącą podstawę pozostałych materiałów. Zostały opracowane na podstawie projektu zalecenia i załączników przygotowanych przez autorów i współpracowników oraz prowadzonych nad nimi dyskusji, zgłoszonych uwag i opinii.
+
+Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
+
+W opracowaniu wykorzystano wsparcie sztucznej inteligencji.

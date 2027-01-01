@@ -191,5 +191,3 @@ Macierz dojrzałości praktyk SDC pozwala organizacji ocenić i planować rozwó
 - Zalecenia SDC dotyczące inwentaryzacji zasobów cyfrowych, obserwowania i oceniania stanu dostępności i zgodności, samodzielnego sprawdzania dostępności cyfrowej, rozwiązywania problemów, współpracy i wsparcia oraz ciągłości zapewniania dostępności cyfrowej.
 
 ---
-
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

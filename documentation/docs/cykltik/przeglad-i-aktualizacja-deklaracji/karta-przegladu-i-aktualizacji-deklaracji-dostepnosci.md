@@ -237,5 +237,3 @@ Przykład fikcyjny, ilustrujący sposób zapisania wyniku, a nie wzór deklaracj
 - Zakończenie: skuteczne; podstawa i wynik możliwe do odtworzenia. Gdy przegląd nie obejmował całości deklaracji, pełny coroczny przegląd nadal pozostaje do realizacji w terminie.
 
 ---
-
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

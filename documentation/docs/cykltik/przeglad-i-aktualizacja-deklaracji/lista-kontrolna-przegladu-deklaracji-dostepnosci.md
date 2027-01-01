@@ -338,5 +338,3 @@ Jeżeli istotne informacje są niezweryfikowane lub wymagana publikacja pozostaj
 - [Warunki techniczne publikacji oraz struktura dokumentu elektronicznego deklaracji dostępności](https://www.gov.pl/web/cyfryzacja/warunki-techniczne-publikacji-oraz-struktura-dokumentu-elektronicznego-deklaracji-dostepnosci) – dokument odniesienia do modułu E.
 - [Komunikat Ministerstwa Cyfryzacji o zmianach warunków technicznych w wersji 2.0](https://www.gov.pl/web/dostepnosc-cyfrowa/zmienione-warunki-techniczne-publikacji-oraz-struktury-dokumentu-elektronicznego-deklaracji-dostepnosci--wersja-20) – informacja o zmianie kryteriów i oznaczeń; nie zastępuje samego dokumentu.
 
-
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.

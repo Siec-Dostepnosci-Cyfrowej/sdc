@@ -8,13 +8,11 @@ tags: [cykl życia rozwiązań cyfrowych, deklaracja dostępności, przegląd de
 opracowanie: Tomasz Szymczak, Stefan Wajda
 wspolpraca: Damian Żłobicki
 data_zgloszenia: 4 listopada 2025 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r.
 wersja_robocza: true
 ---
 
-
 :::info[Opracowanie do zalecenia nr 22 Ministra Cyfryzacji]
-
 ## 1. Cel zalecenia
 
 Utrzymywanie deklaracji dostępności jako aktualnego, wiarygodnego i użytecznego źródła informacji dla użytkowników strony internetowej lub aplikacji mobilnej przez cały okres jej udostępniania.
@@ -22,7 +20,6 @@ Utrzymywanie deklaracji dostępności jako aktualnego, wiarygodnego i użyteczne
 ## 2. Zalecenie
 
 Organizacja sporządza, przegląda i aktualizuje deklaracje dostępności stron internetowych i aplikacji mobilnych. Utrzymuje je jako aktualne, wiarygodne i użyteczne źródło informacji dla użytkowników przez cały okres udostępniania rozwiązań.
-
 :::
 
 ## 3. Proponowane praktyki realizacji zalecenia
@@ -231,14 +228,19 @@ Załączniki wdrożeniowe opracowane na podstawie uzgodnionych podstaw koncepcyj
 
 ## Historia wersji
 
-| Wersja | Data | Etap | Opis zmian |
-|---|---|---|---|
-| 0.1 | 1.11.2025 | Projekt pierwotny |  |
-| 0.2 | 9.06.2026 | Projekt alternatywny |  |
-| 0.3 | 9.07.2026 | Przedłożenie | Scalenie projektu pierwotnego i alternatywnego |
-| 0.4 | 1.10.2026 | Normalizacja  | Przeprowadzono normalizację dokumentu. |
-| 0.5 | 24.12.2026 | Projekt finalny | Weryfikacja i konsolidacja podstaw koncepcyjnych, macierz dojrzałości, redakcja finalna pakietu (projekt do uzgodnienia z autorami). |
+| Wersja | Data | Autor | Opis zmian | Status |
+| --- | --- | --- | --- | --- |
+| 0.1 |1.11.2025 r. | Stefan Wajda | Utworzenie projektu. | Projekt wstępny |
+| 0.2 |9.06.2026 r. | Tomasz Szymczak, Damian Żłobicki | Projekt alternatywny | Drugi projekt wstępny |
+| 0.3 |9.07.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki | Scalenie projektu pierwotnego i alternatywnego | Do przegląu |
+| 0.4 |1.10.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki |Przeprowadzono normalizację dokumentu. | Do przegląu |
+| 0.5 | 24.12.2026 r. | Stefan Wajda |  Weryfikacja i konsolidacja podstaw koncepcyjnych, macierz dojrzałości, redakcja finalna pakietu | Do weryfikacji |
+| 0.6 | 1.01.2027 r. | Stefan Wajda |  Uwzględnienie poprawek. Normalizacja macierzy praktyk | Do przglądu |
 
----
+## Informacja o opracowaniu
 
-**Nota redakcyjna**: Opracowanie na podstawie projektów Tomasza Szymczaka, Stefana Wajdy i Damiana Żłobickiego. W rekonstrukcji, weryfikacji i konsolidacji podstaw koncepcyjnych, opracowaniu macierzy dojrzałości praktyk oraz redakcji wersji finalnej korzystano ze wsparcia sztucznej inteligencji. Projekt finalny przed publikacją podlega uzgodnieniu z autorami.
+Opracowanie zredagowano na podstawie projektu źródłowego i kolejnych wersji przeglądowych, dyskusji nad projektem, zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. 
+
+Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
+
+W opracowaniu wykorzystano wsparcie sztucznej inteligencji.
