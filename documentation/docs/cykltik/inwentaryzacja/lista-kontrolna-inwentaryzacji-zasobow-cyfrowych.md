@@ -1,147 +1,162 @@
 ---
 id: lista-kontrolna-inwentaryzacji-zasobow-cyfrowych
 title: Lista kontrolna inwentaryzacji zasobów cyfrowych
-description: Praktyczna lista wspierająca kwalifikowanie, wyszukiwanie i sprawdzanie kompletności zasobów cyfrowych organizacji.
+description: Lista pomaga odnaleźć pominięte zasoby, sprawdzić przydatność i aktualność informacji oraz ustalić, czy działania związane z dostępnością objęły wszystkie właściwe zasoby.
 sidebar_label: Lista kontrolna inwentaryzacji
-sidebar_position: 2
-keywords: [dostępność cyfrowa, inwentaryzacja, zasoby cyfrowe, lista kontrolna]
-tags: [dostępność cyfrowa, inwentaryzacja, zasoby cyfrowe, lista kontrolna]
+sidebar_position: 4
+tags: [inwentaryzacja, zasoby cyfrowe, rejestr zasobów]
 opracowanie: Bartłomiej Wilk
 data_zgloszenia: 20 września 2026 r.
-ostatnia_aktualizacja: 20 września 2026 r.
+ostatnia_aktualizacja: 30 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-Lista wspiera kwalifikowanie i wyszukiwanie zasobów, sprawdzanie kompletności inwentaryzacji oraz rozpoznawanie zdarzeń wymagających aktualizacji rejestru. Nie służy do oceny zgodności zasobów z WCAG.
+:::info O załączniku 
+Załącznik Z2 do Opracowania zalecenia 18: Uwzględnianie dostępności cyfrowej w inwentaryzacji zasobów.
+:::
 
-## 1. Czym jest zasób cyfrowy organizacji
+## Jak korzystać z listy
 
-Zasób cyfrowy to rozwiązanie cyfrowe, za którego utworzenie, zakup, utrzymanie, rozwój, publikację lub udostępnianie organizacja odpowiada w całości albo w części i którym może w określonym zakresie zarządzać.
+Wybierz część listy odpowiednią do wykonywanego zadania. Możesz zacząć od jednego rodzaju zasobów, np. witryn, albo od jednej jednostki organizacyjnej. Przy każdym pytaniu odnotuj wynik: potwierdzono, nie potwierdzono, do ustalenia lub nie dotyczy. Przy pytaniach wymagających wyjaśnienia zapisz, czego brakuje i kto może pomóc.
 
-**Inwentaryzacja nie jest listą stron internetowych, aplikacji i systemów, z których korzystają pracownicy. Obejmuje zasoby, za które organizacja odpowiada albo na które ma realny wpływ.**
+Wykorzystaj istniejące wykazy i dokumentację. Jeśli trzeba uporządkować informacje, skorzystaj z [wzoru rejestru zasobów cyfrowych](wzor-rejestru-zasobow-cyfrowych.md). Wyniki sprawdzenia możesz zapisać tam, gdzie organizacja zwykle odnotowuje ustalenia i zadania.
 
-Samo korzystanie z zewnętrznej strony, aplikacji albo usługi nie oznacza, że jest ona zasobem organizacji. Znaczenie ma rzeczywisty zakres odpowiedzialności i wpływu organizacji, a nie tylko dostęp pracowników do rozwiązania.
+### Pierwsza inwentaryzacja
 
-## 2. Test: czy to jest zasób organizacji
+- [ ] Wybrano rodzaj zasobów lub obszar działalności, od którego rozpocznie się praca, np. witryny organizacji.
+- [ ] Ustalono, kto organizuje pracę i gdzie można uzyskać informacje o zasobach.
+- [ ] Sporządzono pierwszy wykaz, np. zebrano nazwy i adresy witryn od ich redakcji.
+- [ ] Ustalono właścicieli i odpowiedzialność za dostępność lub wskazano sprawy wymagające decyzji.
+- [ ] Rozpoznano najważniejsze braki informacji potrzebnych do działania.
+- [ ] Wykorzystano informacje do zaplanowania lub wykonania działania, np. ustalono, dla których witryn brakuje wyników ocen.
+- [ ] Ustalono, kto i jak uzupełni wykaz, rozszerzy zakres poszukiwań i sprawdzi wyniki.
 
-Rozwiązanie analizuje się pod kątem ujęcia w inwentaryzacji, jeżeli odpowiedź na co najmniej jedno z poniższych pytań brzmi „tak”:
+## 1. Które zasoby uwzględnić i co ująć razem?
 
-| Pytanie | Tak | Nie | Uwagi |
-| --- | --- | --- | --- |
-| Czy organizacja utworzyła rozwiązanie albo zleciła jego utworzenie? | ☐ | ☐ | |
-| Czy organizacja kupiła, finansuje albo utrzymuje rozwiązanie? | ☐ | ☐ | |
-| Czy organizacja może zmieniać jego konfigurację, treść lub funkcje? | ☐ | ☐ | |
-| Czy organizacja publikuje za jego pomocą własne treści albo świadczy usługę? | ☐ | ☐ | |
-| Czy organizacja odpowiada za jego dostępność albo może wymagać jej od wykonawcy? | ☐ | ☐ | |
-| Czy rozwiązanie jest elementem większego zasobu organizacji? | ☐ | ☐ | |
+Punktem wyjścia jest znaczenie rozwiązania dla realizacji zadań organizacji. Przyjrzyj się zarówno możliwości korzystania z niego przez pracowników i odbiorców usług, jak i wpływowi jego właściwości na dostępność tego, co organizacja tworzy lub udostępnia.
 
-Test jest narzędziem organizacyjnym wspierającym kwalifikację. Nie stanowi kryterium prawnego i nie zastępuje ustalenia obowiązków dotyczących konkretnego zasobu.
+W razie wątpliwości rozważ, do jakiej decyzji lub czynności przyda się odrębny wpis. Pomocne mogą być poniższe przykłady.
 
-Spełnienie jednego z warunków oznacza potrzebę przeanalizowania rozwiązania, a nie automatycznie obowiązek ujęcia go jako samodzielnego zasobu w rejestrze.
+| Sytuacja | Jak można ująć zasób i dlaczego |
+| --- | --- |
+| Witryna urzędu i BIP korzystają ze wspólnego CMS | Ujmij witryny oddzielnie. Wspólny CMS można opisać raz. |
+| Organizacja prowadzi profil w serwisie społecznościowym | Ujmij profil. Redakcja może np. dodać napisy do filmu, a problem z obsługą odtwarzacza zgłosić operatorowi. Sprawdź, kto podejmuje każde z tych działań. |
+| Pracownicy obsługują sprawy w systemie centralnym | Uwzględnij system istotny dla realizacji zadań, nawet jeśli o jego funkcjach decyduje inny podmiot. Samo okazjonalne odwiedzanie zewnętrznej witryny zwykle nie uzasadnia wpisu. |
+| Kilka jednostek używa wspólnego systemu kadrowego | Sprawdź, czy jeden wpis pozwala ustalić, w których jednostkach trzeba sprawdzić dostępność formularza urlopowego po zmianie konfiguracji. |
+| Szkoła sprawdza gotowość pracowni komputerowej do prowadzenia zajęć | Można ująć pracownię jako całość. Sprawdź, czy z dostępnych informacji da się ustalić np., czy uczeń może podczas zajęć skorzystać ze stanowiska z czytnikiem ekranu. Szczegóły konfiguracji mogą pozostać w ewidencji wyposażenia. |
+| Organizacja publikuje dokumenty PDF w BIP | Zwykle wystarczy wpis dotyczący BIP. Wykaz dokumentów potrzebny do zaplanowania napraw można prowadzić przy tym zadaniu. Osobny wpis może być użyteczny dla generatora, który powiela tę samą barierę w kolejnych dokumentach. |
 
-## 3. Przykłady: tak, nie, sprawdź
+Sprawdź przyjętą szczegółowość na przykładzie konkretnej decyzji.
 
-| Przykład | Czy inwentaryzować? | Dlaczego |
+- [ ] Czy przy łącznym ujęciu zasobów można ustalić, których z nich dotyczy decyzja i kto może ją podjąć?
+- [ ] Czy wyodrębniono rozwiązania wymagające osobnego działania, np. wspólny szablon wymagający poprawy w wielu witrynach?
+- [ ] Czy można ograniczyć liczbę wpisów bez utraty informacji potrzebnych do działania?
+
+## 2. Gdzie szukać pominiętych zasobów?
+
+Wybierz dostępne źródła odpowiednie do sprawdzanego obszaru. Przy każdym wykorzystanym źródle odnotuj rozbieżności lub zasoby wymagające sprawdzenia.
+
+| Źródło | Co można odnaleźć | Ustalenia |
 | --- | --- | --- |
-| Główna strona internetowa organizacji | Tak | Organizacja odpowiada za jej publikację, treść i utrzymanie albo zleca te działania. |
-| Biuletyn Informacji Publicznej organizacji | Tak | Organizacja publikuje w nim własne informacje i odpowiada za ich udostępnianie. |
-| Aplikacja mobilna zamówiona przez organizację | Tak | Organizacja zleciła jej utworzenie i może określać wymagania wobec wykonawcy. |
-| Aplikacja webowa utrzymywana przez wykonawcę | Tak | Zewnętrzne utrzymanie nie znosi odpowiedzialności organizacji za własne rozwiązanie. |
-| System SaaS wykorzystywany przez organizację do realizacji własnej usługi lub procesu | Tak | Organizacja wykorzystuje rozwiązanie do realizacji własnych zadań i ma wpływ na warunki jego używania. |
-| E-usługa organizacji | Tak | Organizacja świadczy za jej pomocą usługę użytkownikom. |
-| Formularz elektroniczny jako element serwisu | Tak | Jest elementem zasobu nadrzędnego i służy realizacji procesu organizacji. |
-| Dokument PDF publikowany przez organizację | Tak, jako element zasobu nadrzędnego | Organizacja odpowiada za publikowaną treść; dokument zwykle nie wymaga odrębnego wpisu równorzędnego z serwisem. |
-| Strona banku używana przez pracowników | Nie | Organizacja wyłącznie korzysta z zewnętrznej strony i nie odpowiada za nią. |
-| Serwis pogodowy | Nie | Samo korzystanie z ogólnodostępnego serwisu nie tworzy odpowiedzialności za zasób. |
-| Ogólnodostępna wyszukiwarka | Nie | Organizacja nie tworzy jej, nie utrzymuje i nie kontroluje. |
-| Zewnętrzna strona internetowa, z której pracownicy tylko korzystają | Nie | Brakuje odpowiedzialności organizacji i realnego wpływu na rozwiązanie. |
-| Zewnętrzna usługa bez odpowiedzialności ani wpływu organizacji | Nie | Sam dostęp do usługi nie czyni jej zasobem organizacji. |
-| Serwis gov.pl wykorzystywany przez organizację | Sprawdź | Trzeba ustalić, czy organizacja publikuje własne treści, zarządza częścią serwisu lub odpowiada za jej dostępność. |
-| ePUAP | Sprawdź | Trzeba rozdzielić odpowiedzialność za platformę centralną od odpowiedzialności organizacji za własne usługi, formularze i treści. |
-| System centralny udostępniony organizacji | Sprawdź | Trzeba ustalić zakres konfiguracji, utrzymania, publikacji treści i odpowiedzialności organizacji. |
-| Moduł systemu skonfigurowany specjalnie dla organizacji | Sprawdź | Trzeba ustalić, czy organizacja zarządza modułem lub może wymagać zmian od dostawcy. |
-| Rozwiązanie wspólne dla kilku jednostek | Sprawdź | Trzeba ustalić podział odpowiedzialności i wpływu między jednostkami. |
-| Serwis jednostki organizacyjnej | Sprawdź | Trzeba ustalić, która jednostka odpowiada za publikację, utrzymanie i dostępność serwisu. |
-| Platforma utrzymywana przez podmiot nadrzędny | Sprawdź | Trzeba ustalić, czy organizacja odpowiada za własną część platformy, konfigurację, treści lub świadczone usługi. |
+| Wykazy domen i subdomen, informacje o hostingu | Witryny jednostek, BIP, portale tematyczne, nadal działające serwisy zakończonych projektów | |
+| Informacje od osób realizujących zadania, prowadzących publikacje i obsługujących użytkowników | Profile społecznościowe, formularze, e-usługi, narzędzia redakcyjne i rozwiązania użytkowane poza centralnym działem IT | |
+| Wykazy aplikacji, systemów, licencji i wyposażenia | Aplikacje mobilne, intranet, systemy kadrowe i księgowe, narzędzia komunikacji, cyfrowe środowiska pracy i nauki | |
+| Umowy, zamówienia, protokoły odbioru i dokumentacja utrzymania | Rozwiązania już pozyskane, usługi abonamentowe, systemy utrzymywane przez wykonawców lub współdzielone przez jednostki | |
+| Dokumentacja projektów, biblioteki szablonów i komponentów | Generatory dokumentów, wspólne moduły, rozwiązania czasowe nadal wykorzystywane po zakończeniu projektu | |
+| Deklaracje dostępności, dokumentacja ocen i zgłoszenia użytkowników | Zasoby znane osobom zajmującym się dostępnością, które mogły nie trafić do innych wykazów | |
 
-## 4. Gdzie szukać zasobów
+### Sprawdzenie kompletności wykazu
 
-| Lp. | Źródło informacji | Sprawdzono | Uwagi |
-| --- | --- | --- | --- |
-| 1 | Wykazy domen i subdomen | ☐ | |
-| 2 | Rejestry i wykazy systemów IT | ☐ | |
-| 3 | Wykazy aplikacji mobilnych | ☐ | |
-| 4 | Rejestry usług cyfrowych i e-usług | ☐ | |
-| 5 | Umowy z dostawcami IT | ☐ | |
-| 6 | Zamówienia publiczne i inne zakupy rozwiązań cyfrowych | ☐ | |
-| 7 | Prowadzone i zakończone projekty informatyczne | ☐ | |
-| 8 | Wykazy licencji i usług SaaS | ☐ | |
-| 9 | Informacje o hostingu | ☐ | |
-| 10 | Informacje uzyskane od komórek organizacyjnych | ☐ | |
-| 11 | Rozwiązania utrzymywane przez wykonawców zewnętrznych | ☐ | |
-| 12 | Systemy tworzone, kupowane lub utrzymywane poza centralnym IT | ☐ | |
+- [ ] Czy wiadomo, kto organizuje inwentaryzację, kto dostarcza i aktualizuje informacje, a kto sprawdza kompletność i przydatność wyników?
+- [ ] Czy wiadomo, które jednostki, obszary działalności i rodzaje zasobów już sprawdzono, a które pozostają do rozpoznania?
+- [ ] Czy porównano wykaz z dostępnymi źródłami, które mogą ujawnić pominięcia?
+- [ ] Czy wyjaśniono rozbieżności, np. kilka adresów tej samej witryny albo serwis działający mimo zakończenia umowy?
+- [ ] Czy uwzględniono istotne zasoby utrzymywane poza organizacją oraz rozwiązania używane wyłącznie przez pracowników?
+- [ ] Czy odnalezione zasoby ujęto w wykazie również wtedy, gdy brakuje informacji o właścicielu, wymaganiach lub ocenie?
 
-## 5. Kategorie zasobów
+Jeżeli nie wiadomo jeszcze, ile zasobów ma organizacja, opisz zakres wykonanego sprawdzenia i wskaż, gdzie kontynuować poszukiwania. Przykładowy zapis może brzmieć „Porównano wykaz domen z informacjami z pięciu wydziałów. Pozostały dwa wydziały i serwisy zakończonych projektów”.
 
-Poniższe kategorie pomagają uporządkować poszukiwanie zasobów, ale nie tworzą zamkniętego katalogu.
+## 3. Czy informacje o zasobie wystarczają do działania?
 
-| Kategoria | Sprawdzono | Zidentyfikowane zasoby lub uwagi |
-| --- | --- | --- |
-| Strony internetowe | ☐ | |
-| Biuletyny Informacji Publicznej | ☐ | |
-| Portale tematyczne | ☐ | |
-| Aplikacje webowe | ☐ | |
-| Aplikacje mobilne | ☐ | |
-| E-usługi | ☐ | |
-| Formularze | ☐ | |
-| Systemy wewnętrzne | ☐ | |
-| Intranety i extranety | ☐ | |
-| Repozytoria dokumentów | ☐ | |
-| Repozytoria multimediów | ☐ | |
-| Mapy i systemy geoinformacyjne | ☐ | |
-| Platformy komunikacyjne | ☐ | |
-| Systemy rekrutacyjne | ☐ | |
-| Rozwiązania projektowe i czasowe | ☐ | |
-| Inne kategorie właściwe dla organizacji | ☐ | |
+Wybierz zasób lub grupę zasobów objętych wspólnymi ustaleniami. Spróbuj odpowiedzieć na pytania, korzystając z wykazu i wskazanych w nim źródeł. Informacji dostępnych w dokumentacji nie trzeba przepisywać.
 
-## 6. Sprawdzenie kompletności
+### Identyfikacja, własność i odpowiedzialność
 
-| Lp. | Pytanie | Tak | Nie | Nie dotyczy | Uwagi |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Czy porównano rejestr z wykazem domen i subdomen? | ☐ | ☐ | ☐ | |
-| 2 | Czy sprawdzono umowy, zamówienia i zakupy rozwiązań cyfrowych? | ☐ | ☐ | ☐ | |
-| 3 | Czy zapytano wszystkie komórki organizacyjne o systemy i inne zasoby, za które odpowiadają? | ☐ | ☐ | ☐ | |
-| 4 | Czy uwzględniono rozwiązania utrzymywane przez wykonawców zewnętrznych? | ☐ | ☐ | ☐ | |
-| 5 | Czy uwzględniono systemy działające poza centralnym IT? | ☐ | ☐ | ☐ | |
-| 6 | Czy nowe zasoby trafiają do rejestru przy planowaniu, zakupie, wdrożeniu lub uruchomieniu? | ☐ | ☐ | ☐ | |
-| 7 | Czy istnieje dostępny sposób zgłoszenia zasobu, którego nie ma w rejestrze? | ☐ | ☐ | ☐ | |
-| 8 | Czy zasoby wycofywane, wycofane i archiwalne są odpowiednio oznaczane? | ☐ | ☐ | ☐ | |
-| 9 | Czy elementy zasobów są powiązane z właściwymi zasobami nadrzędnymi? | ☐ | ☐ | ☐ | |
-| 10 | Czy dla każdego zasobu ustalono właściciela lub komórkę odpowiedzialną? | ☐ | ☐ | ☐ | |
-| 11 | Czy rejestr jest okresowo porównywany z innymi aktualnymi źródłami informacji w organizacji? | ☐ | ☐ | ☐ | |
+- [ ] Czy można jednoznacznie odszukać zasób i ustalić, do czego służy oraz czy nadal jest użytkowany lub udostępniany?
+- [ ] Czy wiadomo, kto jest właścicielem organizacyjnym zasobu, czyli która osoba lub komórka jest uprawniona do podejmowania dotyczących go decyzji?
+- [ ] Czy wiadomo, kto odpowiada za zapewnianie dostępności cyfrowej zasobu oraz jak podzielono zadania, jeżeli uczestniczy w nich kilka osób lub podmiotów?
+- [ ] Czy osoby odpowiedzialne za dostępność mogą wykonać powierzone zadania lub zainicjować potrzebne działania?
+- [ ] Jeśli właściciel rozwiązania jest poza organizacją, czy wiadomo, kto w organizacji odpowiada za sposób korzystania z niego i działania na rzecz dostępności?
+- [ ] Czy wiadomo, co organizacja może zmienić samodzielnie, co może zlecić, a co jedynie zgłosić dostawcy lub operatorowi?
 
-**Data sprawdzenia:**
+Jeżeli nie wiadomo, kto jest właścicielem lub kto odpowiada za dostępność, sprawdź istniejące ustalenia. Jeśli potwierdzi się, że nie przypisano ról należących do organizacji, przekaż sprawę osobie uprawnionej do podjęcia decyzji.
 
-......................................................................................
+### Wymagania i dokumentacja dostępności
 
-**Zidentyfikowane braki i działania uzupełniające:**
+- [ ] Czy można ustalić, jakie wymagania dotyczą zasobu lub grupy zasobów i z czego wynikają?
+- [ ] Czy w przypadku nieznanych lub nieokreślonych wymagań wskazano potrzebę ich ustalenia z wykorzystaniem opisów właściwości funkcjonalnych z rozdziału 4 normy EN 301 549?
+- [ ] Czy wiadomo, które właściwości zasobu istotne dla dostępności rozpoznano i w jakim zakresie je udokumentowano?
+- [ ] Czy wiadomo, jak uzyskać dostęp do dokumentacji dostępności, np. gdzie się znajduje lub kto ją gromadzi i przechowuje?
+- [ ] Czy osoba, która potrzebuje dokumentacji do wykonania zadania, może ją rzeczywiście uzyskać?
 
-......................................................................................
+Dokumentację może gromadzić i przechowywać inna komórka niż ta, która odpowiada za dostępność zasobu. Jeśli dokumentacja jest rozproszona, użyteczna może być krótka wskazówka, np. „Specyfikację przechowuje dział zamówień, opis konfiguracji dział IT, a wyniki ocen redakcja BIP”.
 
-**Osoba lub zespół przeprowadzający sprawdzenie:**
+### Stan dostępności i deklaracja
 
-......................................................................................
+- [ ] Czy można ustalić, kiedy, w jakim zakresie i z jakim wynikiem przeprowadzono ostatnią ocenę?
+- [ ] Czy wiadomo, które wcześniejsze ustalenia pozostają aktualne i czego jeszcze nie sprawdzono?
+- [ ] Czy można odróżnić brak informacji o ocenie, potwierdzony brak oceny i stwierdzone bariery?
+- [ ] Czy dla każdej witryny i aplikacji mobilnej można ustalić, czy wymaga deklaracji dostępności, a jeśli tak, odszukać właściwą deklarację lub rozpoznać jej brak?
 
-## 7. Kiedy zaktualizować rejestr
+Jeżeli ostatnio sprawdzono tylko poprawkę formularza, wynik tego sprawdzenia dotyczy formularza. Sprawdź, czy nadal można dotrzeć do wyników oceny pozostałych części witryny.
 
-Rejestr aktualizuje się w szczególności, gdy:
+## 4. Czy zmiany znajdują odzwierciedlenie w wykazie?
 
-1. powstaje nowy zasób;
-2. organizacja kupuje albo wdraża nowe rozwiązanie;
-3. zmienia się właściciel zasobu lub odpowiedzialność za niego;
-4. zmienia się dostawca;
-5. następuje istotna zmiana techniczna lub funkcjonalna;
-6. przeprowadzono ocenę dostępności;
-7. wykonano działania naprawcze;
-8. zaktualizowano deklarację dostępności;
-9. zasób został wycofany albo zastąpiony.
+Wybierz niedawne zdarzenie i sprawdź, czy osoba korzystająca z wykazu otrzyma aktualną informację.
+
+- [ ] Czy pracownicy wiedzą, komu i jak zgłosić nowy lub pominięty zasób albo zmianę informacji o nim?
+- [ ] Czy ujęto zasób, którym organizacja zaczęła dysponować po jego utworzeniu, pozyskaniu lub przejęciu? Sam plan lub trwające postępowanie zakupowe nie jest podstawą wpisu.
+- [ ] Czy uwzględniono zmianę właściciela, odpowiedzialności, dostawcy lub zakresu wpływu organizacji?
+- [ ] Czy po zmianie funkcji, konfiguracji, sposobu udostępniania lub wymagań wiadomo, które informacje zachowały aktualność?
+- [ ] Czy po ocenie, naprawie lub aktualizacji deklaracji można dotrzeć do aktualnych ustaleń?
+- [ ] Czy po przeniesieniu dokumentacji lub zmianie osoby, która ją przechowuje, można nadal ją uzyskać?
+- [ ] Czy po migracji, archiwizacji lub wycofaniu zasobu wiadomo, co pozostało dostępne dla użytkowników i kto za to odpowiada?
+
+Okresowo wróć do sprawdzenia kompletności z części 2. Dobierz częstotliwość do liczby zasobów, tempa zmian i dotychczas ujawnianych pominięć.
+
+## 5. Czy działanie objęło wszystkie właściwe zasoby?
+
+Wybierz jedno działanie, np. ocenę dostępności witryn, przegląd deklaracji albo sprawdzenie skutków poprawki wspólnego szablonu.
+
+- [ ] Czy można zestawić potrzebne informacje, także gdy poszczególne jednostki prowadzą własne wykazy?
+- [ ] Czy na podstawie inwentaryzacji można wskazać wszystkie rozpoznane zasoby, których dotyczy działanie?
+- [ ] Czy porównano ten wykaz z informacjami o wykonaniu działania?
+- [ ] Czy wyjaśniono, dla których zasobów działania nie wykonano, a dla których brakuje potwierdzenia?
+- [ ] Czy ustalono przyczyny pominięć i przekazano sprawy osobom, które mogą podjąć dalsze działania?
+
+**Przykład.** Z jednego szablonu korzysta sześć witryn. Po poprawce sprawdzono nawigację w czterech. Zespół ustala, czy dwie pozostałe witryny korzystają już z poprawionej wersji i czy sprawdzono działanie nawigacji. Jeśli wykaz nie pozwolił ustalić, gdzie zastosowano szablon, warto uzupełnić tę informację przy jego wpisie.
+
+## 6. Co poprawić po sprawdzeniu?
+
+- [ ] Czy uzupełniono brakujące wpisy i poprawiono błędne informacje?
+- [ ] Czy sprawy wymagające decyzji lub dalszych ustaleń trafiły do właściwych osób?
+- [ ] Czy ustalono, jak zapobiec powtarzającym się pominięciom, np. przy przekazywaniu zakończonych projektów?
+- [ ] Czy można uprościć prowadzenie wykazu, np. odwołać się do wspólnej dokumentacji zamiast wielokrotnie aktualizować te same dane?
+
+### Krótka notatka ze sprawdzenia
+
+Jeśli ustaleń nie zapisano już w innym miejscu, można skorzystać z poniższego wzoru.
+
+| Informacja | Ustalenia |
+| --- | --- |
+| Data i osoba lub zespół przeprowadzający sprawdzenie | |
+| Sprawdzony zakres i wykorzystane źródła | |
+| Co uzupełniono lub poprawiono | |
+| Co pozostało do sprawdzenia lub rozstrzygnięcia | |
+| Komu przekazano sprawę i kiedy wrócić do ustaleń | |
+
+---
+
+**Nota o opracowaniu.** Materiał przygotowano ze wsparciem sztucznej inteligencji na podstawie opracowania Bartłomieja Wilka, do uzgodnienia z autorem.
+
+
