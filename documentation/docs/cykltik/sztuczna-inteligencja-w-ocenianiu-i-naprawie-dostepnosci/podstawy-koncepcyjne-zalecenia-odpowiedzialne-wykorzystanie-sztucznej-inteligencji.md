@@ -453,7 +453,7 @@ Zestaw materiałów wspomagających realizację zalecenia obejmuje:
 
 Załączniki nie ustanawiają dodatkowych obowiązkowych rejestrów i formalności.
 
-## 6. Informacja o opracowaniu
+## Informacja o opracowaniu
 
 Podstawy koncepcyjne zalecenia są opracowaniem wyjaśniającym i uzasadniającym przyjęty sposób rozwiązania określonego problemu systemowego w zapewnianiu dostępności cyfrowej. Przedstawiają uporządkowaną, zweryfikowaną i wewnętrznie spójną koncepcję stanowiącą podstawę pozostałych materiałów. Zostały opracowane na podstawie projektu zalecenia i załączników przygotowanych przez autorów i współpracowników oraz prowadzonych nad nimi dyskusji, zgłoszonych uwag i opinii.
 
