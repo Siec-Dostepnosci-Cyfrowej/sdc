@@ -439,7 +439,7 @@ Organizacja może zanotować wynik oceny w prostej formie, w narzędziu, któreg
 
 ## 6. Informacja o opracowaniu
 
-Materiał przygotowano w oparciu o rekonstrukcję i weryfikację podstaw koncepcyjnych zalecenia i zweryfikowane opracowanie do zalecenia. 
+Materiał przygotowano na podstawie zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych zalecenia oraz zweryfikowanego opracowania do zalecenia.
 
 Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
 

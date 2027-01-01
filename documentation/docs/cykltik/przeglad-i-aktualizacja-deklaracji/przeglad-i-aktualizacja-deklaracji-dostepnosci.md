@@ -232,10 +232,10 @@ Załączniki wdrożeniowe opracowane na podstawie uzgodnionych podstaw koncepcyj
 | --- | --- | --- | --- | --- |
 | 0.1 |1.11.2025 r. | Stefan Wajda | Utworzenie projektu. | Projekt wstępny |
 | 0.2 |9.06.2026 r. | Tomasz Szymczak, Damian Żłobicki | Projekt alternatywny | Drugi projekt wstępny |
-| 0.3 |9.07.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki | Scalenie projektu pierwotnego i alternatywnego | Do przegląu |
-| 0.4 |1.10.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki |Przeprowadzono normalizację dokumentu. | Do przegląu |
-| 0.5 | 24.12.2026 r. | Stefan Wajda |  Weryfikacja i konsolidacja podstaw koncepcyjnych, macierz dojrzałości, redakcja finalna pakietu | Do weryfikacji |
-| 0.6 | 1.01.2027 r. | Stefan Wajda |  Uwzględnienie poprawek. Normalizacja macierzy praktyk | Do przglądu |
+| 0.3 | 9.07.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki | Scalenie projektu pierwotnego i alternatywnego | Do przeglądu |
+| 0.4 | 1.10.2026 r. | Tomasz Szymczak, Stefan Wajda, Damian Żłobicki | Przeprowadzono normalizację dokumentu. | Do przeglądu |
+| 0.5 | 24.12.2026 r. | Stefan Wajda | Weryfikacja i konsolidacja podstaw koncepcyjnych, macierz dojrzałości, redakcja finalna pakietu | Do weryfikacji |
+| 0.6 | 1.01.2027 r. | Stefan Wajda | Uwzględnienie poprawek. Normalizacja macierzy praktyk | Do przeglądu |
 
 ## Informacja o opracowaniu
 
