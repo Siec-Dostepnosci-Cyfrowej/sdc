@@ -13,7 +13,7 @@ wersja_robocza: true
 
 :::info O załączniku 
 **Jak ustalać warunki wykorzystania AI w zadaniach dotyczących dostępności****\
-Załącznik Z1 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+Załącznik Z1 do Opracowania zalecenia 25: Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
 :::
 
 ## 1. Przeznaczenie materiału
