@@ -1,5 +1,5 @@
 ---
-id: ustalanie-warunkow-i-ocena-ryzyka-wykorzystania-AI
+id: ustalanie-warunkow-i-ocena-ryzyka-wykorzystania-ai
 title: Ustalanie warunków i ocena ryzyka wykorzystania AI
 description: Wskazówki dotyczące ustalania zakresu wykorzystania AI w pracach oceniających i naprawczych oraz doboru środków kontroli do ryzyka.
 sidebar_label: Warunki i ryzyko wykorzystania AI

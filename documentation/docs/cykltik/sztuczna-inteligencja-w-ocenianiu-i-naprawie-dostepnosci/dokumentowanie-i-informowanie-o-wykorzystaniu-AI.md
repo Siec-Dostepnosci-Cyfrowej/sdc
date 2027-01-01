@@ -11,7 +11,7 @@ ostatnia_aktualizacja: 27 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-# Jak zachowywać i przekazywać informacje o wykorzystaniu AI
+**Jak zachowywać i przekazywać informacje o wykorzystaniu AI**
 
 ## 1. Przeznaczenie materiału
 
