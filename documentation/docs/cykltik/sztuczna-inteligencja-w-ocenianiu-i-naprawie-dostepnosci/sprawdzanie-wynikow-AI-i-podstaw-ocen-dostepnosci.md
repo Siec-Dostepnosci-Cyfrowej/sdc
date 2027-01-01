@@ -7,12 +7,14 @@ sidebar_position: 4
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-
-**Od wskazania AI do wiarygodnego ustalenia o dostępności**
+:::info O załączniku 
+**Od wskazania AI do wiarygodnego ustalenia o dostępności**\
+Załącznik Z2 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+:::
 
 ## 1. Przeznaczenie materiału
 
@@ -179,4 +181,3 @@ Nie każda czynność pomocnicza wymaga takiego zapisu. Jego rozbudowanie zależ
 
 ---
 
-**Nota redakcyjna:** Materiał przygotowano ze wsparciem sztucznej inteligencji na podstawie projektu zalecenia 25 w wersji 0.4 oraz skonsolidowanych podstaw koncepcyjnych. Przykłady mają charakter ilustracyjny – nie są kompletnymi scenariuszami testów ani dowodami walidacji metod. Projekt do uzgodnienia.

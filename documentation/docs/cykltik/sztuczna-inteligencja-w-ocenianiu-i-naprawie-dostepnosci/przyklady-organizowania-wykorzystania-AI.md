@@ -7,11 +7,14 @@ sidebar_position: 7
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Jak organizacje mogą kontrolować wykorzystanie AI w praktyce**
+:::info O załączniku 
+**Jak organizacje mogą kontrolować wykorzystanie AI w praktyce**\
+Załącznik Z2 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+:::
 
 ## 1. Przeznaczenie materiału
 
@@ -202,4 +205,3 @@ Organizacje mogą wraz z rozwojem kompetencji, metod i doświadczeń rozszerzać
 
 ---
 
-**Nota redakcyjna:** Materiał przygotowano ze wsparciem sztucznej inteligencji na podstawie projektu zalecenia 25 w wersji 0.4 oraz skonsolidowanych podstaw koncepcyjnych. Przykłady są hipotetyczne i nie opisują zweryfikowanych wdrożeń. Projekt do uzgodnienia.

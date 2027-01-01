@@ -7,11 +7,14 @@ sidebar_position: 5
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Jak potwierdzić skuteczność naprawy wykonanej z udziałem AI**
+:::info O załączniku 
+**Jak potwierdzić skuteczność naprawy wykonanej z udziałem AI**\
+Załącznik Z3 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+:::
 
 ## 1. Przeznaczenie materiału
 
@@ -169,4 +172,3 @@ W przypadku niewielkiej naprawy, której rezultat jest sprawdzalny bezpośrednio
 
 ---
 
-**Nota redakcyjna:** Materiał przygotowano ze wsparciem sztucznej inteligencji na podstawie projektu zalecenia 25 w wersji 0.4 oraz skonsolidowanych podstaw koncepcyjnych. Przykłady mają charakter ilustracyjny – nie są kompletnymi scenariuszami testów. Projekt do uzgodnienia.

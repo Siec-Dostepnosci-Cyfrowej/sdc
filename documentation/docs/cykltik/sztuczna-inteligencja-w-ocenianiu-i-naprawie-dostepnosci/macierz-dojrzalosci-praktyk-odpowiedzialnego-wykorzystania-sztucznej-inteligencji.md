@@ -1,6 +1,6 @@
 ---
 id: macierz-dojrzalosci-praktyk-odpowiedzialnego-wykorzystania-sztucznej-inteligencji
-title: "Macierz dojrzałości praktyk odpowiedzialnego wykorzystania sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej"
+title: Macierz dojrzałości praktyk odpowiedzialnego wykorzystania sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej
 description: Macierz wspiera ocenę i doskonalenie praktyk celowego i kontrolowanego wykorzystania AI w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej. 
 sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
@@ -14,7 +14,6 @@ wersja_robocza: true
 :::info O Macierzy dojrzałości praktyk
 Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 25. [Odpowiedzialne wykorzystanie sztucznej inteligencji w ocenianiu i rozwiązywaniu problemów dostępności cyfrowej](wykorzystywanie-sztucznej-inteligencji-w-ocenianiu-i-rozwiazywaniu-problemow-dostepnosci-cyfrowej.md)
 :::
-
 
 ## 1. Przeznaczenie i zakres macierzy
 
@@ -420,6 +419,6 @@ Poniższy wzór może być stosowany bezpośrednio lub przeniesiony do istnieją
 
 ## 6. Informacja o opracowaniu
 
-Materiał przygotowano ze wsparciem sztucznej inteligencji w oparciu o rekonstrukcję i weryfikację podstaw koncepcyjnych zalecenia. Materiał pozostaje przedmiotem końcowej oceny i uzgodnienia merytorycznego.
+Materiał przygotowano w oparciu o rekonstrukcję i weryfikację podstaw koncepcyjnych zalecenia i zweryfikowane opracowanie do zalecenia. Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
 
 W opracowaniu wykorzystano wsparcie sztucznej inteligencji.

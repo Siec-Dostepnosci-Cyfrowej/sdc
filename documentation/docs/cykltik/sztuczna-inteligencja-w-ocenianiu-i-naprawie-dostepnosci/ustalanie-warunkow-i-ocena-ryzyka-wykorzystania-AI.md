@@ -7,11 +7,14 @@ sidebar_position: 3
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Jak ustalać warunki wykorzystania AI w zadaniach dotyczących dostępności**
+:::info O załączniku 
+**Jak ustalać warunki wykorzystania AI w zadaniach dotyczących dostępności****\
+Załącznik Z1 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+:::
 
 ## 1. Przeznaczenie materiału
 
@@ -174,4 +177,3 @@ Jednostka publikuje wykazy wydarzeń. Redaktor chce korzystać z AI do przygotow
 
 ---
 
-**Nota redakcyjna:** Materiał przygotowano ze wsparciem sztucznej inteligencji na podstawie projektu zalecenia 25 w wersji 0.4 oraz skonsolidowanych podstaw koncepcyjnych. Przykłady mają charakter ilustracyjny. Projekt do uzgodnienia.

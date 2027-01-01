@@ -7,11 +7,15 @@ sidebar_position: 6
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-**Jak zachowywać i przekazywać informacje o wykorzystaniu AI**
+:::info O załączniku 
+**Jak zachowywać i przekazywać informacje o wykorzystaniu AI**\
+Załącznik Z4 do Opracoania zalecenia 24: Dostępność cyfrowa podczas migracji, archiwizacji i wycofywania zasobów
+:::
+
 
 ## 1. Przeznaczenie materiału
 

@@ -7,16 +7,14 @@ description: Materiał określa podstawy koncepcyjne zalecenia 25 Sieci dostępn
 tags: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów]
 opracowanie: Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 27 grudnia 2026 r.
+ostatnia_aktualizacja: 31 grudnia 2026 r.
 wersja_robocza: true
 ---
 
 :::info O Podstawach
-
 Materiał metodyczny Sieci Dostępności Cyfrowej. Stanowi podstawę metodyczną zalecenia, macierzy dojrzałości i załączników; nie jest samodzielnym zaleceniem wdrożeniowym ani instrukcją obsługi sztucznej inteligencji (AI).
 
 **Synteza koncepcji.** Zalecenie ma charakter przekrojowy i warunkowy. Chroni wiarygodność ocen dostępności cyfrowej i skuteczność rozwiązywania problemów, jeżeli w tych pracach wykorzystywana jest AI. Celowość, rzeczywista kontrola odpowiednia do ryzyka, wiarygodne podstawy ustaleń, sprawdzanie rezultatów i zachowanie odpowiedzialności organizacji tworzą spójny mechanizm zarządzania. Dojrzałość oznacza skuteczność i utrwalanie praktyk, a nie intensywność wykorzystania AI.
-
 :::
 
 ## 1. Problem systemowy
@@ -455,7 +453,12 @@ Zestaw materiałów wspomagających realizację zalecenia obejmuje:
 
 Załączniki nie ustanawiają dodatkowych obowiązkowych rejestrów i formalności.
 
-## Informacja o opracowaniu
+## 6. Informacja o opracowaniu
 
-Podstawą opracowania był projekt Macieja Budzisza, Cezarego Tomczyka i Stefana Wajdy (współpraca: Bartłomiej Wilk). Opracowanie przygotowano ze wsparciem sztucznej inteligencji w ramach prac redakcyjnych prowadzonych przez Stefana Wajdę.
+Podstawy koncepcyjne zalecenia są opracowaniem wyjaśniającym i uzasadniającym przyjęty sposób rozwiązania określonego problemu systemowego w zapewnianiu dostępności cyfrowej. Przedstawiają uporządkowaną, zweryfikowaną i wewnętrznie spójną koncepcję stanowiącą podstawę pozostałych materiałów. Zostały opracowane na podstawie projektu zalecenia i załączników przygotowanych przez autorów i współpracowników oraz prowadzonych nad nimi dyskusji, zgłoszonych uwag i opinii.
+
+Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
+
+W opracowaniu wykorzystano wsparcie sztucznej inteligencji.
+
 
