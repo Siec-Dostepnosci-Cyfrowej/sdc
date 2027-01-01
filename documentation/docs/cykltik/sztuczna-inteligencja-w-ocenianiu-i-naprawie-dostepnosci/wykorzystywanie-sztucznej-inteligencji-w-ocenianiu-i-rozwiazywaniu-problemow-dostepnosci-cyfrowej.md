@@ -333,18 +333,10 @@ Realizację zalecenia wspomaga poniższy zestaw załączników:
 
 ## Historia wersji
 
-| Wersja | Data | Autor | Opis zmian | Status |
-| --- | --- | --- | --- | --- |
-| 0.1 | 22.05.2026 r. | Maciej Budzisz | Utworzenie projektu. | Projekt wstępny |
-| 0.2 | 3.08.2026 r. | Maciej Budzisz, Cezary Tomczyk, Stefan Wajda | Uwzględnienie uwag po przeglądzie. | Do przedłożenia Sieci |
-| 0.3 | 1.10.2026 | Maciej Budzisz, Cezary Tomczyk, Stefan Wajda | przebudowa zalecenia wokół zachowania kontroli, wiarygodności wyników i odpowiedzialności za rezultat. | Do przeglądu |
-| 0.4 | 13.10.2026 | Maciej Budzisz, Cezary Tomczyk, Stefan Wajda | doprecyzowanie rzeczywistego charakteru sprawdzenia wyników AI, niezależności sprawdzania, kwalifikowania wyników oraz wymagań kompetencyjnych. | Do przeglądu |
-| 0.5 | 27.12.2026 | Maciej Budzisz, Cezary Tomczyk, Stefan Wajda | Wielostronna weryfikacja koncepcji. Opracowanie podstaw koncepcyjnych. Opracowanie macierzy dojrzałości praktyk. Normalizacja załączników | Do weryfikacji |
+- 22 maja 2026 r., wersja 0.0 – projekt pierwotny.
+- 3 sierpnia 2026 r., wersja 0.1 – rozwinięcie zasad kontrolowanego wykorzystania AI i nadzoru.
+- 1 października 2026 r., wersja 0.2 – przebudowa zalecenia wokół zachowania kontroli, wiarygodności wyników i odpowiedzialności za rezultat.
+- 13 października 2026 r., wersja 0.3 – doprecyzowanie rzeczywistego charakteru sprawdzenia wyników AI, niezależności sprawdzania, kwalifikowania wyników oraz wymagań kompetencyjnych.
+- 27 grudnia 2026 r., wersja 0.4 – korekta tytułu, celu i zalecenia zgodnie z uzgodnionym brzmieniem oraz przebudowa rekomendacji na podstawie zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych.
 
-## Informacja o opracowaniu
-
-Opracowanie zredagowano na podstawie projektu źródłowego i kolejnych wersji przeglądowych, dyskusji nad projektem, zrekonstruowanych i zweryfikowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. 
-
-Materiał wymaga oceny końcowej i uzgodnienia merytorycznego z autorem/-ami zalecenia.
-
-W opracowaniu wykorzystano wsparcie sztucznej inteligencji.
+**Nota redakcyjna.** W wersji 0.4 zachowano oznaczenia autorstwa i współpracy projektu 0.3. Projekt redakcji przygotowano ze wsparciem sztucznej inteligencji, na podstawie wersji 0.3, brzmienia zalecenia 25 z dokumentu końcowego Sieci i jego uzgodnionej korekty, skonsolidowanych podstaw koncepcyjnych oraz macierzy dojrzałości praktyk. Propozycje wynikające z weryfikacji oraz zestaw załączników pozostają do końcowego uzgodnienia; wersja nie oznacza zatwierdzenia jej przez autorów projektu pierwotnego.

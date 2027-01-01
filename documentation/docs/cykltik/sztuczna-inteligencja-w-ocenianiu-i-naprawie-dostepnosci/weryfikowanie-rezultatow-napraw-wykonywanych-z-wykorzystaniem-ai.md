@@ -7,7 +7,7 @@ sidebar_position: 5
 tags: [dostępność cyfrowa, sztuczna inteligencja, AI, dokumentowanie, wyniki AI, weryfikacja, odpowiedzialność]
 opracowanie: Maciej Budzisz, Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 31 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r
 wersja_robocza: true
 ---
 

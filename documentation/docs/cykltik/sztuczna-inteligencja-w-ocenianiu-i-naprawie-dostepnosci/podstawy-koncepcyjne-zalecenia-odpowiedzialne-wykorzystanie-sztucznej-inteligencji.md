@@ -7,7 +7,7 @@ description: Materiał określa podstawy koncepcyjne zalecenia 25 Sieci dostępn
 tags: [cykl życia TIK, dostępność cyfrowa, sztuczna inteligencja, ocenianie dostępności, rozwiązywanie problemów]
 opracowanie: Stefan Wajda
 data_zgloszenia: 27 grudnia 2026 r.
-ostatnia_aktualizacja: 31 grudnia 2026 r.
+ostatnia_aktualizacja: 1 stycznia 2027 r
 wersja_robocza: true
 ---
 
