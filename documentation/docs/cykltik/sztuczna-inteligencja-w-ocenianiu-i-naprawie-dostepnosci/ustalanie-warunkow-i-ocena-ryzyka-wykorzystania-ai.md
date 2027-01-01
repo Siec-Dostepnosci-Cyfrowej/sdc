@@ -120,7 +120,7 @@ Przed powtarzalnym wykorzystywaniem określonej funkcji lub metody organizacja m
 
 Przykłady obejmują odpowiednie do zadania przypadki typowe i trudniejsze, w tym takie, w których problem nie występuje. Próba obejmująca wyłącznie znane niezgodności nie pozwala rozpoznać skłonności AI do wskazywania problemów, których w rzeczywistości nie ma.
 
-Sprawdzanie przydatności sposobu pracy nie zastępuje sprawdzania konkretnych wyników. O sprawdzaniu metod testowych szerzej w [załączniku Z2](sprawdzanie-wynikow-AI-i-podstaw-ocen-dostepnosci.md).
+Sprawdzanie przydatności sposobu pracy nie zastępuje sprawdzania konkretnych wyników. O sprawdzaniu metod testowych szerzej w [załączniku Z2](sprawdzanie-wynikow-ai-i-podstaw-ocen-dostepnosci.md).
 
 
 ---
