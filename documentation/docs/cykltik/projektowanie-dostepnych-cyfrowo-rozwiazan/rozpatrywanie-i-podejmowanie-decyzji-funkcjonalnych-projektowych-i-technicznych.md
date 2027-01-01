@@ -795,6 +795,6 @@ Z3 wykorzystuje przydatne istniejące materiały. Nie ustanawia własnego katalo
 ---
 
 
-**Nota redakcyjna**: Załącznik Z3 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.*
+**Nota redakcyjna**: Załącznik Z3 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.
 
 ---

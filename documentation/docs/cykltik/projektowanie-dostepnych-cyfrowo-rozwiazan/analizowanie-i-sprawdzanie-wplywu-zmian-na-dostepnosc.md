@@ -576,7 +576,7 @@ Z7 odnosi się do wiedzy powstającej podczas projektowania i wykonywania zmiany
 
 Karta obejmuje trzy składowe M17. Może być prowadzona w jednym zapisie uzupełnianym w miarę postępu prac lub w postaci powiązanych informacji w istniejących materiałach. Nie jest kompletną kartą zarządzania zmianą. Zawiera informacje istotne dla rozpoznawania i rozstrzygania jej wpływu na dostępność.
 
-**A. Identyfikacja zmiany i rozpoznawanie przewidywanego wpływu (M17.1)**
+#### A. Identyfikacja zmiany i rozpoznawanie przewidywanego wpływu (M17.1)
 
 | Informacja | Zapis organizacji |
 | --- | --- |
@@ -592,7 +592,7 @@ Karta obejmuje trzy składowe M17. Może być prowadzona w jednym zapisie uzupe�
 | Potrzebne sprawdzenia, ich cel, zakres, warunki, termin i wykonawcy (lub odsyłacz do Z6) | |
 | Odpowiedzialność i potrzebne rozstrzygnięcia lub wsparcie | |
 
-**B. Sprawdzanie rzeczywistego wpływu (M17.2)**
+#### B. Sprawdzanie rzeczywistego wpływu (M17.2)
 
 | Informacja | Zapis organizacji |
 | --- | --- |
@@ -605,7 +605,7 @@ Karta obejmuje trzy składowe M17. Może być prowadzona w jednym zapisie uzupe�
 | Granice ustaleń, nieprzewidziane skutki, potrzeby uzupełnienia wiedzy | |
 | Rozstrzygnięcie o rezultacie i dalsze działania (lub odsyłacz do Z6) | |
 
-**C. Potwierdzanie skuteczności korekty (M17.3 – w przypadku zmiany ukierunkowanej na korektę)**
+#### C. Potwierdzanie skuteczności korekty (M17.3 – w przypadku zmiany ukierunkowanej na korektę)
 
 | Informacja | Zapis organizacji |
 | --- | --- |
@@ -617,7 +617,7 @@ Karta obejmuje trzy składowe M17. Może być prowadzona w jednym zapisie uzupe�
 | Zakres potwierdzonego efektu, pozostałe bariery i ograniczenia wiedzy | |
 | Rozstrzygnięcie o skuteczności korekty i dalszych działaniach | |
 
-**D. Aktualizacja i udostępnienie wiedzy**
+#### D. Aktualizacja i udostępnienie wiedzy
 
 | Informacja | Zapis organizacji |
 | --- | --- |
@@ -751,7 +751,7 @@ Przykład rozwija przypadek A z Z4 i Z6. W wersji prototypu A-WYK01 (0.1) wynik 
 
 Poniżej wypełniono kartę z sekcji 8.1. Wszystkie daty, środowiska, wersje i wyniki są fikcyjne; pokazują sposób zapisu, nie stanowią realnych dowodów. Właściwości i zadanie A-WYM01, A-P01–A-P04 i A-Z01 opisuje [Z4, 8.1](./przekladanie-wymagan-dostepnosci-na-projekt-i-wykonanie-rozwiazania.md#81-przykład-a-formularz-z-informacją-o-błędach), a A-S01 i A-S02 – [Z6, 9.1](./sprawdzanie-i-akceptowanie-rezultatow-prac.md#91-przykład-a-formularz-z-informacją-o-błędach--sprawdzenie-projektu-i-wykonania).
 
-**A. Identyfikacja zmiany i rozpoznawanie przewidywanego wpływu (M17.1)**
+#### A. Identyfikacja zmiany i rozpoznawanie przewidywanego wpływu (M17.1)
 
 | Informacja | Modelowy zapis |
 | --- | --- |
@@ -763,7 +763,7 @@ Poniżej wypełniono kartę z sekcji 8.1. Wszystkie daty, środowiska, wersje i 
 | Znaczenie ryzyka | Brak dotarcia do błędu może uniemożliwić wykonanie zadania. Utrata danych powoduje powtarzanie pracy. |
 | Plan sprawdzeń i odpowiedzialność | Osoba techniczna powtarza A-S01 w wersji 0.2, sprawdza następnie poprawę, ponowną walidację, komunikat sukcesu i zachowanie danych. Właściciel rezultatu rozstrzyga w zakresie dowodów, a w razie potrzeby pozyskuje wsparcie do sprawdzeń innych środowisk. |
 
-**B. Sprawdzanie rzeczywistego wpływu (M17.2)**
+#### B. Sprawdzanie rzeczywistego wpływu (M17.2)
 
 | Informacja | Modelowy zapis |
 | --- | --- |
@@ -773,7 +773,7 @@ Poniżej wypełniono kartę z sekcji 8.1. Wszystkie daty, środowiska, wersje i 
 | Wynik A-S03 – dodatkowy stan | W tym samym środowisku 5 grudnia sprawdzono również drugi nieudany cykl walidacji. W modelowym przypadku po drugim błędzie fokus ponownie dociera do podsumowania, lecz znika dodatkowa informacja instruktażowa przy polu. Stwierdzono rozbieżność A-P01 w tym stanie. Nie badano innych konfiguracji czytnika ani środowisk mobilnych. |
 | Rzeczywisty wpływ | Pierwotne zachowanie poprawione w stanie A-S02; dodatkowa rozbieżność A-P01 ujawniona przez A-S03. Brak porównywalnego ustalenia sprzed zmiany dla drugiego cyklu walidacji; nie rozstrzygnięto jeszcze jej przyczyny ani tego, czy powstała wskutek zmiany. Nie ma podstawy do potwierdzenia wszystkich stanów ani całego formularza. |
 
-**C. Potwierdzanie skuteczności korekty (M17.3)**
+#### C. Potwierdzanie skuteczności korekty (M17.3)
 
 | Informacja | Modelowy zapis |
 | --- | --- |
@@ -782,7 +782,7 @@ Poniżej wypełniono kartę z sekcji 8.1. Wszystkie daty, środowiska, wersje i 
 | Rozstrzygnięcie | A-R02: przyjąć poprawione zachowanie A-P03 w zakresie A-S02; A-R03: właściciel rezultatu kieruje A-P01 do dalszego rozpoznania i korekty. Nie akceptuje jeszcze całego formularza. |
 | Dalsze sprawdzenia | Po rozpoznaniu przyczyny przygotować wersję 0.3; powtórzyć A-S02 i A-S03, sprawdzić aktualizację błędu, zachowanie danych, komunikat powodzenia oraz pozostałe potrzebne środowiska. Wyników 0.3 jeszcze nie ma. |
 
-**D. Aktualizacja i udostępnienie wiedzy**
+#### D. Aktualizacja i udostępnienie wiedzy
 
 | Informacja | Modelowy zapis |
 | --- | --- |

@@ -728,7 +728,7 @@ Poniższe materiały rozwijają zagadnienia rozpoznawania różnorodności użyt
 ---
 
 
-**Nota redakcyjna**: Załącznik Z2 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.*
+**Nota redakcyjna**: Załącznik Z2 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.
 
 ---
 

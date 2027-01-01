@@ -53,7 +53,7 @@ Badania uwzględniają różnorodność użytkowników, w tym osoby z niepełnos
 
 Wyniki badań są uwzględniane w materiałach projektowych i wykorzystywane do potwierdzania, zmieniania lub odrzucania rozpatrywanych rozwiązań. Organizacja wykorzystuje przydatne wyniki wcześniejszych badań oraz prowadzi kolejne badania stosownie do znaczenia podejmowanych decyzji i potrzeb uzupełnienia wiedzy.
 
-### 3.4. Uwzględnianie dostępności przy wyborze rozwiązań funkcjonalnych, projektowych i technologicznych
+### 3.4. Uwzględnianie dostępności przy wyborze rozwiązań funkcjonalnych, projektowych i technicznych
 
 Organizacja uwzględnia wymagania dostępności i wiedzę o użytkownikach przy wyborze rodzaju i formy rozwiązania, jego funkcji, sposobów korzystania oraz sposobów realizacji. Rozpatruje możliwe rozwiązania i ich konsekwencje dla użytkowników przed dokonaniem istotnych wyborów.
 
@@ -258,8 +258,6 @@ Organizacja korzysta z materiałów stosownie do potrzeb i rodzaju prac. Do pier
 2. [Macierz dojrzałości praktyk projektowania i tworzenia dostępnych rozwiązań cyfrowych](./macierz-dojrzalosci-praktyk-projektowania-i-tworzenia-dostepnych-rozwiazan-cyfrowych.md) — Rozpoznawanie i rozwijanie zdolności organizacyjnej (25 obszarów i karta pierwszego rozpoznania); odsyłacze do pomocy wdrożeniowej.
 
 ---
-
-## Historia wwrsji
 
 ## Historia wersji
 

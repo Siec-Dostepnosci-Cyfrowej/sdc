@@ -61,7 +61,7 @@ Punktem wyjścia może być na przykład:
 - powierzenie wykonania nowego rozwiązania;
 - rozpoznanie i poprawa sposobu projektowania usług cyfrowych.
 
-Organizacja ustala, jakie praktyki już realizuje skutecznie, których brakuje i jakie warunki są potrzebne do ich wdrożenia. Może posłużyć się uproszczoną kartą zawartą w załączniku Z2 – Macierz dojrzałości praktyk. Nie musi dokonywać pełnej oceny wszystkich 25 obszarów, aby zacząć działać.
+Organizacja ustala, jakie praktyki już realizuje skutecznie, których brakuje i jakie warunki są potrzebne do ich wdrożenia. Może posłużyć się uproszczoną kartą zawartą w [Macierzy dojrzałości praktyk](./macierz-dojrzalosci-praktyk-projektowania-i-tworzenia-dostepnych-rozwiazan-cyfrowych.md#5-uproszczona-karta-pierwszego-rozpoznania). Nie musi dokonywać pełnej oceny wszystkich 25 obszarów, aby zacząć działać.
 
 Wyniki rozpoznania służą wyborowi konkretnych usprawnień, a nie sporządzaniu dodatkowej dokumentacji o dojrzałości.
 
@@ -640,6 +640,6 @@ O przydatności przewodnika świadczy to, czy organizacja potrafi z wykorzystani
 
 ---
 
-**Nota redakcyjna**: Załącznik Z1 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.*
+**Nota redakcyjna**: Załącznik Z1 – projekt po uzgodnionych korektach, opracowany ze wsparciem sztucznej inteligencji. Wersja przeznaczona do uzgodnienia i kontroli publikacyjnej.
 
 ---
