@@ -64,11 +64,13 @@ Cały proces jest **krótki i nieformalny**, dopasowany do małej organizacji.
 ## 4. Jakie usprawnienia są dostępne?
 
 ### Sprzęt i stanowisko pracy
+
 - większy monitor  
 - mysz lub klawiatura ergonomiczna  
 - podstawka lub regulacja wysokości ekranu
 
 ### Oprogramowanie i ustawienia
+
 - powiększanie tekstu  
 - zmiana kontrastu  
 - prostszy widok  
@@ -76,11 +78,13 @@ Cały proces jest **krótki i nieformalny**, dopasowany do małej organizacji.
 - oprogramowanie rozpoznające mowę
 
 ### Treści cyfrowe
+
 - dokument Word lub PDF/UA zamiast skanu  
 - prezentacja przystosowana do czytników ekranu  
 - nagrania z napisami lub transkrypcją
 
 ### Organizacja pracy
+
 - elastyczne godziny  
 - praca zdalna w wybrane dni (jeśli możliwe)  
 - zmiana sposobu komunikacji

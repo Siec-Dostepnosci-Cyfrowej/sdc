@@ -79,12 +79,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna standardy dostępności dokumentów PDF (PDF/UA, WCAG),  
 - rozumie znaczenie struktury tagów i semantyki dokumentu,  
 - zna metody testowania dostępności dokumentów PDF,  
 - rozumie ograniczenia narzędzi automatycznych i znaczenie testów manualnych.  
 
 ### Umiejętności  
+
 - przeprowadza testy i audyty dostępności dokumentów PDF,  
 - analizuje strukturę dokumentu i identyfikuje błędy,  
 - korzysta z narzędzi walidacyjnych i technologii wspomagających,  
@@ -92,6 +94,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - weryfikuje poprawność wprowadzonych zmian.  
 
 ### Kompetencje społeczne  
+
 - działa rzetelnie i obiektywnie w ocenie dokumentów,  
 - komunikuje wyniki testów w sposób zrozumiały i konstruktywny,  
 - współpracuje z twórcami i specjalistami ds. remediacji,  

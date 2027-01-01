@@ -11,19 +11,18 @@ import { createRequire } from 'module';
 // Zamiast getRemarkPlugin z paczki — nasz plugin z linkOnlyFirstOccurrence
 // Używamy createRequire bo jiti na Windows nie obsługuje dynamic import .mjs
 const _require = createRequire(__filename);
-const remarkGlossaryFirstOccurrence = _require('./src/remark/glossary-first-occurrence.cjs');
+const remarkGlossarySdc = _require('./src/remark/glossary-sdc.cjs');
+const glossaryPageOverride = _require('./src/plugins/glossary-page-override.cjs');
 const baseUrl = process.env.BASE_URL || '/sdc/';
-const basePath = baseUrl === '/' ? '' : baseUrl.replace(/\/$/, '');
-const glossaryRoutePath = `${basePath}/slownik`;
 const glossaryOptions = {
     glossaryPath: 'slownik/slownik.json',
-    routePath: glossaryRoutePath,
+    routePath: '/sdc/slownik',
   siteDir: __dirname,
-    expandAcronymsOnFirstUse: true,
+    expandAcronymsOnFirstUse: false,
     linkOnlyFirstOccurrence: true,   // ← tylko pierwsze wystąpienie na plik
 };
 
-const glossaryRemarkPlugin = [remarkGlossaryFirstOccurrence, glossaryOptions] as const;
+const glossaryRemarkPlugin = [remarkGlossarySdc, glossaryOptions] as const;
 
 // ==============================
 //  KONFIGURACJA GŁÓWNA SIECI
@@ -34,7 +33,7 @@ const config: Config = {
     tagline: 'Dostępność to Twoje prawo!',
     favicon: 'img/favicon.ico',
     url: 'https://siec-dostepnosci-cyfrowej.github.io',
-    baseUrl,
+    baseUrl: process.env.BASE_URL || '/sdc/',
     organizationName: 'Siec-Dostepnosci-Cyfrowej',
     projectName: 'sdc',
     trailingSlash: false,
@@ -49,7 +48,6 @@ const config: Config = {
     },
 
 
-
     future: {
         v4: false,
     },
@@ -61,32 +59,43 @@ const config: Config = {
     //  PLUGINS
     // =====================================
 
-    plugins: [
+plugins: [
 
-        [
-            '@barrierenlos/docusaurus-prerender-mermaid',
-            {
-                contentPaths: ['docs'],
-                outputDir: 'img/diagrams',
-                outputFormat: 'svg',
-                mmdcArgs: [
-                    '-b',
-                    'transparent',
-                    '--puppeteerConfigFile',
-                    './puppeteer.config.json',
-                ],
-            },
-        ],
+    // Podmienia GlossaryPage z pluginu na naszą wersję
+    // (NormalModuleReplacementPlugin)
+    glossaryPageOverride,
 
-        // Plugin nadal potrzebny — generuje stronę /slownik i komponent GlossaryTerm
-        [
-            'docusaurus-plugin-glossary',
-            {
-                glossaryPath: 'slownik/slownik.json',
-                routePath: glossaryRoutePath,
-            },
-        ],
+    [
+        '@barrierenlos/docusaurus-prerender-mermaid',
+        {
+            contentPaths: ['docs'],
+            outputDir: 'img/diagrams',
+            outputFormat: 'svg',
+            // Gotowe diagramy zapisujemy w repozytorium (poza static/, żeby nie trafiły na stronę)
+            // i używamy ich ponownie zamiast rysować od nowa.
+            cacheDir: '.mermaid-cache',
+            mmdcArgs: [
+                '-b',
+                'transparent',
+                '--puppeteerConfigFile',
+                './puppeteer.config.json',
+            ],
+        },
     ],
+
+    // Obsługuje załączniki HTML jako zasoby statyczne
+    './src/plugins/attachment-assets.js',
+
+    // Plugin nadal potrzebny — generuje stronę /slownik
+    // i komponent GlossaryTerm
+    [
+        'docusaurus-plugin-glossary',
+        {
+            glossaryPath: 'slownik/slownik.json',
+            routePath: '/sdc/slownik',
+        },
+    ],
+],
 
     // =====================================
     //  PRESETS

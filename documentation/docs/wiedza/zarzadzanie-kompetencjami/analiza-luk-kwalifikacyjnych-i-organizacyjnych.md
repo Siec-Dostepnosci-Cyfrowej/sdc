@@ -8,7 +8,7 @@ keywords: [wiedza, umiejętności, kompetencje, kwalifikacje, pracownicy, wsparc
 tags: [wiedza, umiejętności, kompetencje, kwalifikacje, pracownicy, wsparcie kompetencyjne, role, odpowiedzialności]
 opracowanie: Stefan Wajda 
 data_zgloszenia: 18 kwietnia 2026 r.
-ostatnia_aktualizacja:  16 maja kwietnia 2026 r.
+ostatnia_aktualizacja: 16 maja 2026 r.
 wersja_robocza: true
 ---
 
@@ -91,6 +91,7 @@ Dla każdej zidentyfikowanej luki organizacja określa działania umożliwiając
 Działania mogą obejmować:
 
 ### 6.1. Rozwijanie materiałów operacyjnych
+
 - instrukcje,
 - listy kontrolne,
 - wzory dokumentów,
@@ -98,6 +99,7 @@ Działania mogą obejmować:
 - przykłady dobrych praktyk.
 
 ### 6.2. Działania edukacyjne
+
 - mikro-szkolenia związane z konkretnymi zadaniami,
 - działania onboardingowe,
 - szkolenia aktualizujące,
@@ -105,6 +107,7 @@ Działania mogą obejmować:
 - działania samokształceniowe wspierane przez organizację.
 
 ### 6.3. Wsparcie kompetencyjne
+
 - konsultacje,
 - wsparcie eksperckie,
 - pomoc koordynatora dostępności,
@@ -112,6 +115,7 @@ Działania mogą obejmować:
 - korzystanie z grup praktyków.
 
 ### 6.4. Zmiany organizacyjne
+
 - doprecyzowanie odpowiedzialności,
 - zmiana organizacji pracy,
 - aktualizacja procedur,
@@ -119,6 +123,7 @@ Działania mogą obejmować:
 - poprawa przepływu informacji.
 
 ### 6.5. Doskonalenie sposobu działania
+
 - rozwijanie skutecznych praktyk,
 - eliminowanie przyczyn powtarzających się problemów,
 - utrwalanie skutecznych rozwiązań,

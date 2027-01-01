@@ -4,26 +4,44 @@ on:
   pull_request:
     branches:
       - main
-    # Review gh actions docs if you want to further define triggers, paths, etc
-    # https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#on
 
 jobs:
-  test-deploy:
-    name: Test deployment
+  test-slownika:
+    name: Walidacja słownika
     runs-on: ubuntu-latest
+    if: github.repository_owner == 'Siec-Dostepnosci-Cyfrowej'
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: documentation/package-lock.json
-
-      - name: Install dependencies
+      - name: Instalacja zależności
         run: npm ci
         working-directory: documentation
-      - name: Test build website
+      - name: Walidacja słownika
+        run: npm run validate:glossary
+        working-directory: documentation
+
+  test-deploy:
+    name: Test budowania strony
+    runs-on: ubuntu-latest
+    if: github.repository_owner == 'Siec-Dostepnosci-Cyfrowej'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: documentation/package-lock.json
+      - name: Instalacja zależności
+        run: npm ci
+        working-directory: documentation
+      - name: Budowanie strony
         run: npm run build
         working-directory: documentation

@@ -78,7 +78,7 @@ Recenzent ocenia każdy z sześciu obszarów według jednolitej skali:
 - **1 – częściowo / wymaga poprawek**  
 - **2 – spełnia wymagania w pełni**
 
-### Kryteria:
+### Kryteria
 
 1. **Rzeczywiste wdrożenie** (0–2)  
 2. **Istotność problemu** (0–2)  
@@ -102,12 +102,15 @@ Rekomendacja:
 Każda recenzja powinna składać się z trzech części:
 
 ### A. Ocena merytoryczna praktyki  
+
 Kilka zdań o wartości, znaczeniu i adekwatności działania.
 
 ### B. Ocena opisu  
+
 Informacja o kompletności, przejrzystości i zgodności z wytycznymi.
 
 ### C. Rekomendacja końcowa  
+
 Jednoznaczne wskazanie:
 
 - **Rekomenduję do publikacji**,  
@@ -118,7 +121,7 @@ z krótkim uzasadnieniem.
 
 ---
 
-## 5. Dobra recenzja jest:
+## 5. Dobra recenzja jest
 
 - **rzetelna** – oparta na faktach i artefaktach,  
 - **życzliwie krytyczna** – wspiera autora w poprawie jakości zgłoszenia,  

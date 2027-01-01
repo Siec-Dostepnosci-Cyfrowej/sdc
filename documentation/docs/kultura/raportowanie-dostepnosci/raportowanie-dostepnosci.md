@@ -21,6 +21,7 @@ wersja_robocza: true
 ---
 
 ## Cel
+
 Zapewnienie zarządowi operacyjnemu oraz kadrze kierowniczej rzetelnych, terminowych i zrozumiałych informacji niezbędnych do podejmowania decyzji w czterech kluczowych obszarach:
 
 1. zgodności z obowiązkami ustawowymi w zakresie dostępności cyfrowej,
@@ -33,6 +34,7 @@ Dodatkowo celem jest wdrożenie **pętli zwrotnej** - monitorowanie wpływu podj
 ---
 
 ## Problem
+
 Zapewnienie dostępności cyfrowej produktów takich jak strony internetowe, aplikacje, dokumenty, stanowi dla podmiotu publicznego koszt. Będzie on tym większy, im większy jest podmiot. Koszt będzie zależeć w szczególności od liczby produktów oraz ich złożoności.
 
 Podmioty mniejsze, prowadzące 1-2 serwisy internetowe, nieposiadające aplikacji mobilnych, tworzące niewiele dokumentów cyfrowych w ciągu roku, będą ponosić relatywnie niskie koszty zapewnienia dostępności. Dla podmiotów dużych i złożonych organizacyjnie, oferujących wiele serwisów, posiadających aplikacje webowe i mobilne, tworzących tysiące dokumentów cyfrowych rocznie - koszty zapewnienia i utrzymania cyfrowej dostępności produktów będą znaczące.
@@ -42,6 +44,7 @@ W każdym z przypadków, ze względu na wydatkowanie środków publicznych, kluc
 Osoby podejmujące decyzje o finansowaniu procesu zapewnienia dostępności cyfrowej nie w każdym przypadku będą zorientowane w szczegółowych aspektach tego obszaru. Naturalne jest, że ich wiedza w zakresie merytorycznym może być ograniczona.
 
 ---
+
 ## Opis 
 
 1. **Opracowanie i raportowanie uzasadnienie biznesowego potrzeby zapewnienia dostępności cyfrowej przez organizację.** Uzasadnienie może łączyć argumenty prawne (np. obowiązki ustawowe, ryzyko kar finansowych), faktyczne (np. dane statystyczne obrazujące szczególne potrzeby) i biznesowe (odnoszące się do specyfiki prowadzonej działalności). Uzasadnienie powinno być ogólną ramą i podstawą dla całego procesu. Może być elementem szerszego dokumentu np. polityki dostępności cyfrowej czy - jak w przypadku m.st. Warszawy - elementem polityki cyfrowej transformacji. Należy dbać o aktualność uzasadnienia biznesowego przez jego okresowe przeglądy, a jego zmianę należy raportować do osób decyzyjnych.

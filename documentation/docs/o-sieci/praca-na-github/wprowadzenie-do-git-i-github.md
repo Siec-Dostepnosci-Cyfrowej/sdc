@@ -52,15 +52,18 @@ To wystarczy na początek. Pozostałe pojęcia poznasz w trakcie pracy.
 Najczęściej wykonasz jeden z czterech typów działań:
 
 ### 1. Dodanie nowego dokumentu
+
 - tworzysz plik,
 - zapisujesz zmiany,
 - zgłaszasz propozycję dodania (pull request).
 
 ### 2. Komentowanie dokumentu
+
 - otwierasz dokument,
 - dodajesz komentarz lub propozycję zmiany.
 
 ### 3. Poprawa istniejącego dokumentu
+
 - wprowadzasz zmiany,
 - zgłaszasz je do akceptacji (pull request).
 
