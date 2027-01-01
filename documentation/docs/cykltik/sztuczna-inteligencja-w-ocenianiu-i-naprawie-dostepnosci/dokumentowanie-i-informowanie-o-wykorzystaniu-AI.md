@@ -1,5 +1,5 @@
 ---
-id: dokumentowanie-i-informowanie-o-wykorzystaniu-AI
+id: dokumentowanie-i-informowanie-o-wykorzystaniu-ai
 title: Dokumentowanie i informowanie o wykorzystaniu AI
 description: Wskazówki i przykładowe zapisy dotyczące dokumentowania istotnego wykorzystania AI, przekazywania podstaw ustaleń oraz zlecania i odbioru prac.
 sidebar_label: Dokumentowanie i informowanie

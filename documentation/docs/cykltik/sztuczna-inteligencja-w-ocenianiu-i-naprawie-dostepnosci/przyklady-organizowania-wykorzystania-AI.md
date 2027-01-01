@@ -1,5 +1,5 @@
 ---
-id: przyklady-organizowania-wykorzystania-AI
+id: przyklady-organizowania-wykorzystania-ai
 title: Przykłady organizowania kontrolowanego wykorzystania AI
 description: Przykłady wykorzystywania AI w ocenianiu i rozwiązywaniu problemów dostępności w organizacjach o różnych możliwościach, także przy zlecaniu prac.
 sidebar_label: Przykłady organizacji pracy z AI

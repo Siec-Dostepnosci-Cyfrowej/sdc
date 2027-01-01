@@ -1,5 +1,5 @@
 ---
-id: weryfikowanie-rezultatow-napraw-wykonywanych-z-wykorzystaniem-AI
+id: weryfikowanie-rezultatow-napraw-wykonywanych-z-wykorzystaniem-ai
 title: Weryfikowanie rezultatów napraw wykonywanych z wykorzystaniem AI
 description: Wskazówki dotyczące potwierdzania skuteczności napraw oraz sprawdzania skutków zmian i regresji, także przy powtarzalnych lub masowych operacjach AI.
 sidebar_label: Weryfikowanie rezultatów napraw

@@ -1,5 +1,5 @@
 ---
-id: sprawdzanie-wynikow-AI-i-podstaw-ocen-dostepnosci
+id: sprawdzanie-wynikow-ai-i-podstaw-ocen-dostepnosci
 title:  Sprawdzanie wyników AI i podstaw ocen dostępności
 description: Wskazówki dotyczące rzeczywistego sprawdzania wyników AI, podstaw normatywnych i metodycznych oraz adekwatności ustaleń o dostępności.
 sidebar_label: Sprawdzanie wyników i podstaw ocen
