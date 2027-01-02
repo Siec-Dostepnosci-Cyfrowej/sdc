@@ -1,5 +1,5 @@
 ---
-id: podstawy-koncepcyjne-przeglad-i-aktualizacja-deklaracji-dostepnosci
+id: podstawy-koncepcyjne-systemowego-zapewniania-dostepnosci-cyfrowej
 title: Podstawy koncepcyjne zalecenia Przegląd i aktualizacja deklaracji dostępności cyfrowej
 description: Uzgodniona koncepcja utrzymywania aktualnej, wiarygodnej i użytecznej deklaracji dostępności w całym cyklu życia udostępnianego rozwiązania cyfrowego.
 sidebar_label: Podstawy koncepcyjne
@@ -7,7 +7,7 @@ sidebar_position: 1
 tags: [cykl życia rozwiązań cyfrowych, deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, wiedza o stanie dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
-ostatnia_aktualizacja: 24 grudnia 2026 r.
+ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
 

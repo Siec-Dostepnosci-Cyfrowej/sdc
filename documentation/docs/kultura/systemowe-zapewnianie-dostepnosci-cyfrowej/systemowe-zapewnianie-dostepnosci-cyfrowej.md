@@ -8,7 +8,6 @@ tags: [zarządzanie, kultura organizacyjna, procesy organizacyjne, jakość, dos
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 kwietnia 2026 r.
 ostatnia_aktualizacja: 2 stycznia 2027 r.
-wersja: 0-RC4
 wersja_robocza: true
 ---
 

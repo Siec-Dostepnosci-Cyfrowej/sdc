@@ -4,7 +4,6 @@ title: Poradnik wdrożeniowy — organizacja i wdrażanie procesów zapewniania 
 description: Poradnik wspierający organizacje publiczne we wdrażaniu procesowego systemu zapewniania dostępności cyfrowej oraz dostępności usług publicznych z komponentami cyfrowymi.
 sidebar_label: Poradnik wdrożeniowy
 sidebar_position: 5
-
 tags: [zarządzanie, procesy organizacyjne, wdrażanie, doskonalenie]
 opracowanie: Stefan Wajda 
 data_zgloszenia: 18 maja 2026 r.

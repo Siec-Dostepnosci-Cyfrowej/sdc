@@ -4,7 +4,6 @@ title: Model dojrzałości dostępności W3C
 sidebar_label: Model dojrzałości dostępności W3C
 sidebar_position: 7
 description: Robocze tłumaczenie Modelu dojrzałości dostępności W3C
-keywords: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena,Model dojrzałości dostępności]
 tags: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena,Model dojrzałości dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 marca 2025 r.
@@ -12,11 +11,11 @@ ostatnia_aktualizacja: 9 sierpnia 2026 r.
 wersja_robocza: true
 ---
 
-
-
-**Tłumaczenie robocze wersji opublikowanej 4 listopada 2025 r. jako nota W3C, oprac. Stefan Wajda**
-
+:::info O załączniku 
+**Tłumaczenie robocze wersji opublikowanej 4 listopada 2025 r. jako nota W3C, oprac. Stefan Wajda**\
+Załącznik Z7 do Opracowania zalecenia nr 1. [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md)
 Źródło: [Model dojrzałości dostępności W3C](https://www.w3.org/TR/maturity-model/)
+:::
 
 ## Streszczenie
 
@@ -174,9 +173,7 @@ Arkusz oceny Modelu dojrzałości (*Maturity Model Assessment Spreadsheet*) jest
 [Skoroszyt Accessibility Maturity Model (Excel)](https://www.w3.org/TR/maturity-model/AssessmentTool.xlsx) zawiera siedem arkuszy, po jednym dla każdego wymiaru.
 
 :::tip Nota redakcyjna
-
 To narzędzie oceny ma charakter eksperymentalny i jest wciąż rozwijane.
-
 :::
 
 ## 3. Dojrzałość dostępności w poszczególnych wymiarach
