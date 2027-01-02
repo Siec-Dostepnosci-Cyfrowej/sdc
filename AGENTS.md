@@ -134,12 +134,10 @@ Zasady gromadzone na bieżąco; dopisuj tu ustalenia z kolejnych przeglądów.
 - **Nie dubluj uwag** już zgłoszonych przez innych recenzentów. Przed pisaniem
   własnych przeczytaj istniejące komentarze i przeglądy; w podsumowaniu wskaż wprost,
   czego celowo nie powtarzasz.
-- **Aktualny branch PR:** zanim zaczniesz przegląd, zmerge'uj `main` do brancha PR,
-  żeby przegląd dotyczył aktualnego stanu kodu, a nie rozjechanej kopii. Konflikty
-  rozstrzygaj zgodnie z intencją obu stron i opisz rozstrzygnięcie w podsumowaniu
-  przeglądu. Jeśli lokalny katalog ma cudze niezacommitowane zmiany, pracuj w osobnym
-  worktree — nie ruszaj cudzej pracy. Bez uprawnień do pushu nie rób merge'a na siłę:
-  zgłoś braki aktualności w komentarzu do PR.
+- **Aktualność PR:** przed przeglądem sprawdź lokalnie, czy PR łączy się z aktualnym
+  `main`. Jeśli są konflikty, zgłoś je autorowi w komentarzu. Do cudzego brancha
+  pushuj tylko za zgodą autora. Jeśli lokalny katalog ma cudze niezacommitowane
+  zmiany, pracuj w osobnym worktree.
 - **Weryfikuj samodzielnie przed przeglądem:** uruchom kontrole przewidziane
   w sekcji Verification dla zmienionych plików (`npm run lint:md`,
   `npm run typecheck`, `npm run build`). Wynik podaj w podsumowaniu przeglądu
@@ -149,8 +147,8 @@ Zasady gromadzone na bieżąco; dopisuj tu ustalenia z kolejnych przeglądów.
   powyżej), nie w komentarzach PR.
 - **Decyzję końcową przeglądu** (akceptacja, żądanie zmian, sam komentarz) podejmuje
   recenzent po ocenie treści; nie wypełniaj jej automatycznie.
-- **Wysłanego przeglądu na GitHubie nie da się edytować ani usunąć** (API zwraca
-  404/422) — etykiety i treść komentarzy ustal przed wysłaniem.
+- **Treść i etykiety komentarzy ustal przed wysłaniem przeglądu.** Wysłanej recenzji
+  nie da się usunąć, można ją tylko edytować.
 
 ## Content conventions
 
