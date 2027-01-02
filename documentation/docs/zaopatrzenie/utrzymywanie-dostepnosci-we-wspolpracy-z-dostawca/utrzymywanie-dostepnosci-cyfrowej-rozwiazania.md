@@ -6,6 +6,7 @@ sidebar_label: Zalecenie
 sidebar_position: 0
 tags: [zaopatrzenie, dostępność cyfrowa, utrzymanie rozwiązania cyfrowego, współpraca z dostawcą]
 opracowanie: Stefan Wajda
+data_zgloszenia: 29 października 2026 r.
 ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
