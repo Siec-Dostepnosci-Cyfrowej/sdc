@@ -8,7 +8,7 @@ tags: [rekrutacja, wdrażanie pracowników, osoby z niepełnosprawnościami, pos
 opracowanie: Katarzyna Granda, Stefan Wajda
 wspolpraca: Hanna Pasterny
 data_zgloszenia: 19 czerwca 2026 r.
-ostatnia_aktualizacja: 11 listopada 2026 r.
+ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
 
@@ -84,7 +84,7 @@ Organizacja:
 - zapewnia potrzebne dostosowania, jeżeli są konieczne do udziału w postępowaniu;
 - stosuje rozwiązania alternatywne, jeżeli wykorzystywane narzędzie lub forma postępowania nie może zostać odpowiednio dostosowana.
 
-Dostosowanie umożliwia rzetelną ocenę kwalifikacji i kompetencji istotnych dla wykonywania pracy na danym stanowisku. Organizacja weryfikuje, czy przyjęte kryteria i metody oceny nie prowadzą do oceniania ograniczeń wynikających z bariery zamiast kompetencji kandydata. Korzystanie z dostosowania nie jest samo w sobie podstawą obniżenia oceny.
+Dostosowanie umożliwia rzetelną ocenę kwalifikacji i kompetencji istotnych dla wykonywania pracy na danym stanowisku. Organizacja weryfikuje, czy przyjęte kryteria i metody oceny nie prowadzą do oceniania ograniczeń wynikających z bariery zamiast kompetencji kandydata. Korzystanie z dostosowania nie jest samo w sobie podstawą obniżenia oceny. Dostosowanie może polegać np. na wydłużeniu czasu, przerwach, zmianie formatu materiałów lub sposobu udzielania odpowiedzi, stosownie do potrzeb i celu oceny.
 
 ### 3.5. Dostępne wdrażanie do pracy
 
@@ -99,9 +99,7 @@ W ramach wdrażania zapewnia w szczególności:
 - sprawdzenie możliwości wykonania przez pracownika podstawowych czynności w wykorzystywanych systemach, w tym logowania, uwierzytelniania i korzystania ze wsparcia technicznego;
 - informację o sposobie zgłaszania potrzeb i problemów związanych z dostępnością oraz uzyskiwania wsparcia.
 
-Znane organizacji potrzeby pracownika związane z dostępnością są uwzględniane odpowiednio wcześnie, aby potrzebne rozwiązania mogły być przygotowane przed rozpoczęciem pracy.
-
-Potrzeby zgłoszone z wyprzedzeniem są uwzględniane na etapie przygotowania wdrożenia, tak aby niezbędne rozwiązania były gotowe przed rozpoczęciem pracy. Jeżeli docelowe rozwiązanie nie jest jeszcze dostępne, organizacja uzgadnia z pracownikiem skuteczne rozwiązanie przejściowe oraz termin wdrożenia rozwiązania docelowego. Potrzeby ujawnione później są rozpatrywane bez zbędnej zwłoki
+Potrzeby zgłoszone z wyprzedzeniem są uwzględniane na etapie przygotowania wdrożenia, tak aby niezbędne rozwiązania były gotowe przed rozpoczęciem pracy. Jeżeli docelowe rozwiązanie nie jest jeszcze dostępne, organizacja uzgadnia z pracownikiem skuteczne rozwiązanie przejściowe oraz termin wdrożenia rozwiązania docelowego. Potrzeby ujawnione później są rozpatrywane bez zbędnej zwłoki.
 
 ### 3.6. Rozwiązywanie problemów z dostępnością
 
@@ -119,7 +117,6 @@ W ocenie może uwzględniać w szczególności:
 - problemy z dostępnością ujawnione podczas rekrutacji i wdrażania;
 - zgłaszane potrzeby i sposób ich obsługi;
 - doświadczenia kandydatów i nowych pracowników;
-- skuteczność zapewnianych dostosowań;
 - terminowość zapewnienia dostosowań oraz ich skuteczność w umożliwieniu udziału w danym etapie rekrutacji lub wdrażania;
 - powtarzające się bariery wymagające zmian organizacyjnych lub technicznych.
 
@@ -146,7 +143,8 @@ Dostępne wdrażanie do pracy pozwala pracownikowi od początku korzystać z pot
 ## 5. Podstawy prawne
 
 - Konwencja ONZ o prawach osób niepełnosprawnych, w szczególności art. 9 i art. 27.
-- Art. 94 pkt 1 i 2b, art. 11³, art. 18³a–18³b Kodeksu Pracy 
+- Art. 94 pkt 1 i 2b, art. 11³, art. 18³a–18³b Kodeksu pracy.
+- Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (art. 23a).
 - Ustawa z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami.
 - Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.
 - Norma PN-EN 301 549 „Wymagania dostępności dla produktów i usług ICT”.
@@ -155,7 +153,7 @@ Dostępne wdrażanie do pracy pozwala pracownikowi od początku korzystać z pot
 
 ## 6. Źródła, opracowania
 
-- [Stelmaszyk A., Adaptacja pracownika w pracy](https://gamfi.com/pl/blog/adaptacja-pracownika-w-pracy-etapy-uczestnicy-przyklady)
+- [Stelmaszyk A., Adaptacja pracownika w pracy](https://gamfi.com/pl/blog/adaptacja-pracownika-w-pracy-etapy-uczestnicy-przyklady), dostęp: 2 stycznia 2027 r.
 
 ---
 
@@ -163,9 +161,11 @@ Dostępne wdrażanie do pracy pozwala pracownikowi od początku korzystać z pot
 
 - [Dostępny cyfrowo proces wprowadzenia do pracy](dostepny-proces-wprowadzenia-do-pracy)
 
+---
+
 ## 8. Dobre praktyki
 
 - [Procedura przyjęcia nowego pracownika](./dobre-praktyki/procedura-przyjecia-nowego-pracownika)
-- [Adaptacja zawodowa nowych pracowników](./dobre-praktyki/adaptacja-zawodowa-nowych-pracowników)
+- [Adaptacja zawodowa nowych pracowników](./dobre-praktyki/adaptacja-zawodowa-nowych-pracownikow)
 
 ---

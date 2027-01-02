@@ -8,7 +8,7 @@ keywords: [pracownicy,wprowadzanie do pracy,onboarding]
 tags: [pracownicy,wprowadzanie do pracy,onboarding]
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 sierpnia 2025 r.
-ostatnia_aktualizacja: 12 listopada 2025 r.
+ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
 
