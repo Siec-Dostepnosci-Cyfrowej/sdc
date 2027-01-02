@@ -2,7 +2,7 @@
 id: obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji
 title: Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji
 description: Przewodnik po obserwowaniu stanu dostępności cyfrowej, weryfikowaniu zgodności, kontrolowaniu przestrzegania wymagań, ocenianiu skuteczności działań i fakultatywnej ocenie dojrzałości organizacji.
-sidebar_position: 5
+sidebar_position: 4
 sidebar_label: Obserwowanie i ocena dojrzałości
 tags: [dostępność cyfrowa, obserwowanie, ocena skuteczności, dojrzałość organizacyjna, zarządzanie]
 opracowanie: Stefan Wajda

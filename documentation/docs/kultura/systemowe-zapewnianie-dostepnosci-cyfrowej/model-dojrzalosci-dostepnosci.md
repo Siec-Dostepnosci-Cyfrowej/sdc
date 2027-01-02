@@ -2,9 +2,9 @@
 id: model-dojrzalosci-dostepnosci
 title: Model dojrzałości dostępności W3C
 sidebar_label: Model dojrzałości dostępności W3C
-sidebar_position: 7
+sidebar_position: 6
 description: Robocze tłumaczenie Modelu dojrzałości dostępności W3C
-tags: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena,Model dojrzałości dostępności]
+tags: [zarządzanie, dostępność cyfrowa, audyt, samoocena, Model dojrzałości dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 marca 2025 r.
 ostatnia_aktualizacja: 9 sierpnia 2026 r.
@@ -13,7 +13,7 @@ wersja_robocza: true
 
 :::info O załączniku 
 **Tłumaczenie robocze wersji opublikowanej 4 listopada 2025 r. jako nota W3C, oprac. Stefan Wajda**\
-Załącznik Z7 do Opracowania zalecenia nr 1. [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md)
+Załącznik Z4 do Opracowania zalecenia nr 1. [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md)
 Źródło: [Model dojrzałości dostępności W3C](https://www.w3.org/TR/maturity-model/)
 :::
 
@@ -75,7 +75,7 @@ Na przykład wymiar **Komunikacja** znajduje się na poziomie „Uruchomienie”
 
 Jeżeli organizacja uznaje, że wymiar Komunikacja osiągnął ten poziom dojrzałości, punkty dowodowe zebrane podczas oceny muszą potwierdzać tę ocenę. Model przedstawia przykładowy zestaw punktów dowodowych, które można w tym celu wykorzystać. Punkty dowodowe mogą być rozszerzane zgodnie z zasadami opisanymi w sekcji 1.1.2.
 
-**Zalecane kroki na początek**
+#### Zalecane kroki na początek
 
 1. **Powołaj zespół oceniający:** włącz do niego przedstawicieli różnych obszarów funkcjonalnych organizacji, ponieważ dojrzałość zależy od współpracy.
 2. **Zgromadź dowody:** zbierz dokumentację, dane dotyczące szkoleń oraz wskaźniki odzwierciedlające aktualne – a nie jedynie deklarowane lub planowane – praktyki.
@@ -1032,69 +1032,55 @@ Wszystkie role występujące w danej jednostce biznesowej.
 
 W tym dokumencie używane są następujące terminy:
 
-<dl>
-    <dt>ACR</dt>
+ACR
 
-    <dd>
-        <p>Raport zgodności z wymaganiami dostępności (<em lang="en">Accessibility Conformance Report, ACR</em>). Dokument formalnie podsumowujący stopień, w jakim produkt lub usługa z zakresu technologii informacyjno-komunikacyjnych (TIK) jest zgodna z międzynarodowymi wytycznymi i standardami dostępności.</p>
+Raport zgodności z wymaganiami dostępności (*Accessibility Conformance Report, ACR*). Dokument formalnie podsumowujący stopień, w jakim produkt lub usługa z zakresu technologii informacyjno-komunikacyjnych (TIK) jest zgodna z międzynarodowymi wytycznymi i standardami dostępności. Format raportu opiera się na standardach uznanych w branży. ACR są wykorzystywane przez nabywców w celu ustalenia, w jakim stopniu produkt jest dostępny oraz jakie mogą występować w nim braki w zakresie dostępności.
 
-        <p>Format raportu opiera się na standardach uznanych w branży. ACR są wykorzystywane przez nabywców w celu ustalenia, w jakim stopniu produkt jest dostępny oraz jakie mogą występować w nim braki w zakresie dostępności.</p>
-    </dd>
+cykl życia umowy (ang. *contract lifecycle*)
 
-    <dt>cykl życia umowy (ang. <em lang="en">contract lifecycle</em>)</dt>
+Etapy i procesy związane z pozyskiwaniem produktu lub usługi TIK, począwszy od wszczęcia postępowania, poprzez ocenę odpowiedzi, wybór dostawcy, któremu zostanie udzielone zamówienie, realizację wymagań umowy i monitorowanie jej wykonywania – w tym jej przedłużanie – aż do zakończenia okresu obowiązywania umowy.
 
-    <dd>Etapy i procesy związane z pozyskiwaniem produktu lub usługi TIK, począwszy od wszczęcia postępowania, poprzez ocenę odpowiedzi, wybór dostawcy, któremu zostanie udzielone zamówienie, realizację wymagań umowy i monitorowanie jej wykonywania – w tym jej przedłużanie – aż do zakończenia okresu obowiązywania umowy.</dd>
+dojrzałość (ang. *maturity*)
 
-    <dt>dojrzałość (ang. <em>maturity</em>)</dt>
+Stopień sformalizowania (formalności) i optymalizacji procesów, od działań ad hoc (doraźnych), przez formalnie zdefiniowane kroki, po zarządzane metryki wyników i aktywną optymalizację procesów.
 
-    <dd>Stopień sformalizowania (formalności) i optymalizacji procesów, od działań ad hoc (doraźnych), przez formalnie zdefiniowane kroki, po zarządzane metryki wyników i aktywną optymalizację procesów.</dd>
+klient (ang. *customer*)
 
-    <dt>klient (ang. <em lang="en">customer</em>)</dt>
+Zewnętrzni lub wewnętrzni użytkownicy produktów lub usług organizacji, w tym między innymi studenci, członkowie społeczeństwa, pracownicy i kontrahenci.
 
-    <dd>Zewnętrzni lub wewnętrzni użytkownicy produktów lub usług organizacji, w tym między innymi studenci, członkowie społeczeństwa, pracownicy i kontrahenci.</dd>
+organizacja (ang. *organization*)
 
-    <dt>organizacja (ang. <em lang="en">organization</em>)</dt>
+Odnosi się do celowych grup ludzi działających w ramach pewnych reguł i struktur, aby osiągnąć określone cele. Obejmują między innymi:
 
-    <dd>
-        <p>Odnosi się do celowych grup ludzi działających w ramach pewnych reguł i struktur, aby osiągnąć określone cele. Obejmują między innymi:</p>
-        <ul>
-            <li>organ lub jednostkę administracji publicznej (federalną, stanową/prowincjonalną, powiatową/miejską, gminną itp.);</li>
-            <li>podmiot prowadzący działalność gospodarczą dowolnego rodzaju (w tym działalność jednoosobową, spółkę lub spółkę z ograniczoną odpowiedzialnością);</li>
-            <li>instytucję edukacyjną (uniwersytet, kolegium, system szkół danego okręgu);</li>
-            <li>organizację pozarządową (NGO) lub organizację non-profit;</li>
-            <li>jednostkę lub jednostki organizacyjne, w których potrzebne jest osiągnięcie dojrzałości w zakresie dostępności.</li>
-        </ul>
-    </dd>
+- organ lub jednostkę administracji publicznej (federalną, stanową/prowincjonalną, powiatową/miejską, gminną itp.);
+- podmiot prowadzący działalność gospodarczą dowolnego rodzaju (w tym działalność jednoosobową, spółkę lub spółkę z ograniczoną odpowiedzialnością);
+- instytucję edukacyjną (uniwersytet, kolegium, system szkół danego okręgu);
+- organizację pozarządową (NGO) lub organizację non-profit;
+- jednostkę lub jednostki organizacyjne, w których potrzebne jest osiągnięcie dojrzałości w zakresie dostępności.
 
-    <dt>poziom dojrzałości (ang. <em lang="en">maturity level</em>)</dt>
+poziom dojrzałości (ang. *maturity level*)
 
-    <dd>Określenie używane do wskazania osiągnięcia lub nieosiągnięcia określonego poziomu w danym wymiarze Modelu dojrzałości.</dd>
-    <dt>punkt dowodowy (ang. <em lang="en">proof point</em>)</dt>
+Określenie używane do wskazania osiągnięcia lub nieosiągnięcia określonego poziomu w danym wymiarze Modelu dojrzałości.
 
-    <dd>Kryterium dojrzałości w zakresie dostępności, którego spełnienie znajduje potwierdzenie w dowodach.</dd>
+punkt dowodowy (ang. *proof point*)
 
+Kryterium dojrzałości w zakresie dostępności, którego spełnienie znajduje potwierdzenie w dowodach.
 
-    <dt>społeczność praktyków (<em lang="en">communities of practice, CoP</em>)</dt>
-    <dd>Społeczność praktyków to grupa osób, które łączy wspólny obszar zainteresowań, zawód lub pasja i które współpracują ze sobą, aby osiągać zarówno cele indywidualne, jak i grupowe. Społeczności praktyków często koncentrują się na dzieleniu się wiedzą, doświadczeniami i najlepszymi praktykami oraz na tworzeniu nowej wiedzy w celu rozwoju dziedziny praktyki zawodowej. Istotnym elementem ich funkcjonowania jest ciągła interakcja między członkami..</dd>
+społeczność praktyków (*communities of practice, CoP*)
 
+Społeczność praktyków to grupa osób, które łączy wspólny obszar zainteresowań, zawód lub pasja i które współpracują ze sobą, aby osiągać zarówno cele indywidualne, jak i grupowe. Społeczności praktyków często koncentrują się na dzieleniu się wiedzą, doświadczeniami i najlepszymi praktykami oraz na tworzeniu nowej wiedzy w celu rozwoju dziedziny praktyki zawodowej. Istotnym elementem ich funkcjonowania jest ciągła interakcja między członkami.
 
-    <dt>technologie informacyjno-komunikacyjne (TIK) (<em lang="en">Information and Communications Technology, ICT</em>)</dt>
+technologie informacyjno-komunikacyjne (TIK) (*Information and Communications Technology, ICT*)
 
-    <dd>
-        <p>Technologie informacyjne i inne urządzenia, systemy, technologie lub procesy, których główną funkcją jest tworzenie, przetwarzanie, przechowywanie, wyświetlanie, odbieranie lub przesyłanie danych i informacji elektronicznych, a także wszelkich związanych z nimi treści.</p>
+Technologie informacyjne i inne urządzenia, systemy, technologie lub procesy, których główną funkcją jest tworzenie, przetwarzanie, przechowywanie, wyświetlanie, odbieranie lub przesyłanie danych i informacji elektronicznych, a także wszelkich związanych z nimi treści. Przykłady technologii TIK obejmują między innymi: komputery i urządzenia peryferyjne, kioski informacyjne i automaty transakcyjne, urządzenia telekomunikacyjne, wyposażenie pomieszczeń klienta, wielofunkcyjne urządzenia biurowe, oprogramowanie, aplikacje, strony internetowe, filmy i dokumenty elektroniczne.
 
-        <p>Przykłady technologii TIK obejmują między innymi: komputery i urządzenia peryferyjne, kioski informacyjne i automaty transakcyjne, urządzenia telekomunikacyjne, wyposażenie pomieszczeń klienta, wielofunkcyjne urządzenia biurowe, oprogramowanie, aplikacje, strony internetowe, filmy i dokumenty elektroniczne.</p>
-    </dd>
+usprawnienie (ang. *accommodation*)
 
+Modyfikacje lub dostosowania, które umożliwiają osobie z niepełnosprawnością uzyskanie dostępu do danych i funkcji i pomyślne wykonanie zadań.
 
-    <dt>usprawnienie (ang. <em lang="en">accommodation</em>)</dt>
-    <dd>Modyfikacje lub dostosowania, które umożliwiają osobie z niepełnosprawnością uzyskanie dostępu do danych i funkcji i pomyślne wykonanie zadań.</dd>
+wymiar (ang. *dimension*)
 
-    <dt>wymiar (ang. <em lang="en">dimension</em>)</dt>
-
-    <dd>Aspekt, w odniesieniu do którego organizacja mierzy swoją dojrzałość w zakresie dostępności.</dd>
-
-</dl>
+Aspekt, w odniesieniu do którego organizacja mierzy swoją dojrzałość w zakresie dostępności.
 
 ## C. Podziękowania
 

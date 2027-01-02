@@ -3,7 +3,7 @@ id: zapewnianie-zasobow-dla-dostepnosci-cyfrowej
 title: Zapewnianie zasobów dla dostępności cyfrowej
 description: Wsparcie organizacji w identyfikowaniu, planowaniu, pozyskiwaniu i utrzymywaniu zasobów niezbędnych do skutecznego funkcjonowania systemu zapewniania dostępności cyfrowej
 sidebar_label: Zapewnianie zasobów
-sidebar_position: 4
+sidebar_position: 3
 tags: [dostępność cyfrowa, kultura organizacyjna, zarządzanie, proces zapewniania dostępności, zasoby]
 opracowanie: Stefan Wajda 
 data_zgloszenia: 21 czerwca 2026 r.
@@ -200,7 +200,7 @@ Brak oczekiwanego rezultatu nie zawsze oznacza konieczność zwiększenia wydatk
 
 Poniższy przykład ilustruje przejście od analizy potrzeby do decyzji dotyczącej zasobów i warunków pracy. Nie stanowi obowiązkowego formularza ani dodatkowego rejestru. Organizacja dokonuje podobnych ustaleń w formach odpowiadających jej potrzebom, np. w dotychczasowym planie pracy, dokumentacji przedsięwzięcia lub w ramach przeglądu zarządczego.
 
-**Przykład – sprawdzanie dokumentów przed publikacją w szkole**
+#### Przykład – sprawdzanie dokumentów przed publikacją w szkole
 
 | Pole | Przykładowe ustalenia |
 | --- | --- |

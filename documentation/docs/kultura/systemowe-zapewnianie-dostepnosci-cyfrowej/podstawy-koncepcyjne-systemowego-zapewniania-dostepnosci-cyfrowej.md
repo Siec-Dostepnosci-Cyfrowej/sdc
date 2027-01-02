@@ -1,10 +1,10 @@
 ---
 id: podstawy-koncepcyjne-systemowego-zapewniania-dostepnosci-cyfrowej
-title: Podstawy koncepcyjne zalecenia Przegląd i aktualizacja deklaracji dostępności cyfrowej
-description: Uzgodniona koncepcja utrzymywania aktualnej, wiarygodnej i użytecznej deklaracji dostępności w całym cyklu życia udostępnianego rozwiązania cyfrowego.
+title: Podstawy koncepcyjne systemowego zapewniania dostępności cyfrowej
+description: Uzgodniona koncepcja trwałego włączania dostępności cyfrowej w zarządzanie organizacją i wykonywanie jej zadań oraz procesów.
 sidebar_label: Podstawy koncepcyjne
 sidebar_position: 1
-tags: [cykl życia rozwiązań cyfrowych, deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, wiedza o stanie dostępności]
+tags: [dostępność cyfrowa, zarządzanie, procesy organizacyjne, doskonalenie, dojrzałość organizacyjna]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
 ostatnia_aktualizacja: 2 stycznia 2027 r.
@@ -626,7 +626,7 @@ Wnioski wynikają z analizy wiedzy i metodyk, porównania koncepcji, przeglądu 
 
 ### 11.6. Źródła i materiały odniesienia
 
-**Zarządzanie i utrwalanie zmian**
+#### Zarządzanie i utrwalanie zmian
 
 1. OECD Observatory of Public Sector Innovation, [Systems Change](https://oecd-opsi.org/guide/systems-change/) – systemowe podejście do problemów sektora publicznego.
 2. ISO, [Quality management principles: The foundation for success](https://www.iso.org/quality-management/principles) – zasady zarządzania jakością.
@@ -636,7 +636,7 @@ Wnioski wynikają z analizy wiedzy i metodyk, porównania koncepcji, przeglądu 
 6. May, C.R. i in. (2009), [Development of a theory of implementation and integration: Normalization Process Theory](https://doi.org/10.1186/1748-5908-4-29), *Implementation Science*, 4, 29.
 7. Murray, E. i in. (2010), [Normalisation process theory: a framework for developing, evaluating and implementing complex interventions](https://doi.org/10.1186/1741-7015-8-63), *BMC Medicine*, 8, 63.
 
-**Modele i metodyki dostępności cyfrowej**
+#### Modele i metodyki dostępności cyfrowej
 
 8. W3C, [Accessibility Maturity Model](https://www.w3.org/TR/2025/NOTE-maturity-model-20251104/), Group Note z 4 listopada 2025 r., zwłaszcza sekcje 1–3 oraz przegląd modeli w załączniku A.1.
 9. WebAIM, [The WebAIM Strategic Accessibility Framework: Indicators and Benchmarks for Success](https://webaim.org/articles/strategicframework/), aktualizacja z 30 maja 2023 r.
@@ -646,7 +646,7 @@ Wnioski wynikają z analizy wiedzy i metodyk, porównania koncepcji, przeglądu 
 13. California Community Colleges Chancellor’s Office, [Accessibility Standards and Revised ADA Title II Regulations](https://www.cccco.edu/-/media/CCCCO-Website/docs/memo/ess-26-17-accessibility-standards-and-revised-ada-title-ll-regulations-a11y.pdf), memorandum z 27 lutego 2026 r., omówienie ACMM.
 14. Level Access, [Achieve Sustainable Digital Accessibility Growth](https://www.levelaccess.com/wp-content/uploads/2025/07/Level-Access-Achieve-Sustainable-Digital-Accessibility-Growth.pdf), publiczny opis DAMM.
 
-**Odniesienia prawne i techniczne**
+#### Odniesienia prawne i techniczne
 
 15. [Konwencja ONZ o prawach osób niepełnosprawnych, art. 9 – Accessibility](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with%20-disabilities/article-9-accessibility.html).
 16. [Ustawa z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami](https://eli.gov.pl/eli/DU/2019/1696/ogl), zwłaszcza art. 4, 6 i 14.
@@ -658,7 +658,7 @@ Wnioski wynikają z analizy wiedzy i metodyk, porównania koncepcji, przeglądu 
 22. ETSI, [EN 301 549 V3.2.1 (2021-03), Accessibility requirements for ICT products and services](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) i [EN 301 549 V4.1.1 (2026-09)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf).
 23. [Decyzja wykonawcza Komisji (UE) 2018/2048 dotycząca normy zharmonizowanej dla stron internetowych i aplikacji mobilnych, zmieniona decyzją (UE) 2021/1339](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02018D2048-20220212).
 
-**Materiały Sieci Dostępności Cyfrowej**
+#### Materiały Sieci Dostępności Cyfrowej
 
 24. Projekt zalecenia nr 1 „Systemowe zapewnianie dostępności cyfrowej”, wersja 0-RC3 z 27 października 2026 r., wraz z materiałami dotyczącymi procesów organizacji, zapewniania zasobów, obserwowania i oceny dojrzałości oraz poradnikiem wdrożeniowym.
 25. Projekt dokumentu końcowego Sieci – tytuły, cele i treści zaleceń nr 1–8 w wymiarze „Zarządzanie i kultura organizacyjna”.

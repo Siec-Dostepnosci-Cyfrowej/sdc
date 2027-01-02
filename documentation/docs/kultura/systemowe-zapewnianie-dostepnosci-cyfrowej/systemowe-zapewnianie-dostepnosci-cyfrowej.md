@@ -12,6 +12,7 @@ wersja_robocza: true
 ---
 
 :::info[Opracowanie do zalecenia nr 1 Ministra Cyfryzacji]
+
 ## 1. Cel zalecenia
 
 Trwałe, powtarzalne i skuteczne zapewnianie dostępności cyfrowej jako integralnego elementu zarządzania organizacją oraz realizacji jej zadań i procesów.

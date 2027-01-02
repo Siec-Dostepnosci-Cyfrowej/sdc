@@ -1,10 +1,10 @@
 ---
 id: macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej
-title: Macierz dojrzałości praktyk przeglądu i aktualizacji deklaracji dostępności cyfrowej
+title: Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej
 description: Charakterystyka rozwoju praktyk służących trwałemu włączeniu dostępności cyfrowej w zarządzanie organizacją i wykonywanie jej zadań oraz ocenie zasięgu, spójności i skuteczności tych praktyk.
 sidebar_label: Macierz dojrzałości praktyk
 sidebar_position: 2
-tags: [cykl życia rozwiązań cyfrowych, deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, wiedza o stanie dostępności]
+tags: [dostępność cyfrowa, zarządzanie, procesy organizacyjne, doskonalenie, dojrzałość organizacyjna]
 opracowanie: Stefan Wajda
 data_zgloszenia: 24 grudnia 2026 r.
 ostatnia_aktualizacja: 1 stycznia 2027 r.
@@ -12,7 +12,7 @@ wersja_robocza: true
 ---
 
 :::info O Macierzy dojrzałości praktyk
-**Jak organizacja rozwija praktykę przeglądu i aktualizacji deklaracji dostępności cyfrowej**\
+**Jak organizacja rozwija praktyki systemowego zapewniania dostępności cyfrowej**\
 Materiał metodyczny Sieci dostępności cyfrowej do Opracowania zalecenia 1: [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md).
 
 Macierz dojrzałości praktyk wspiera organizację w ocenie stopnia rozwoju praktyk zapewniania dostępności cyfrowej, rozpoznawaniu obszarów wymagających poprawy oraz planowaniu i ocenianiu skuteczności działań doskonalących.

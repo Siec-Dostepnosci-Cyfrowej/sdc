@@ -1,4 +1,17 @@
 {
   "version": 2,
-  "entries": {}
+  "entries": {
+    "a387346517-pl-light.svg": "f1a0be62d768aa8001d184334e84db252f9a44e76447263d95336615798b08a9",
+    "fc0557e8bb-pl-light.svg": "bdd75b16cdc5b221a3e8da17ced37e5593b67d2b0047789ba08ee222856d565a",
+    "dc49adeadc-pl-light.svg": "aac32cbd1ba6c51a2c90b7bfdf7c537da4f7da1bfbbe402d94c6d40a08c7ae13",
+    "11dfce0498-pl-light.svg": "df7eb80268e34d34631160a3b25a0a903ccfd21aa3f6fc6b16df005aad04abde",
+    "28c0b00bed-pl-light.svg": "dbb547f43655119d8d267018ca1562fbdea5e2f5d7bae8613fb37f72a4ddb4e1",
+    "12fa194fc8-pl-light.svg": "03ff10365809ed51de45d95384b1dc0b985c49573a3a9d59da8bbc957663b422",
+    "a387346517-pl-dark.svg": "784df90aadcc91c73a65c1f60c83e3f2a7df45b37c5513334e93fa6c3d970f67",
+    "fc0557e8bb-pl-dark.svg": "ea1a0c6b2ed4aa5232082befae473987ccdc8fa55c2d66cd3de27a4615d39c75",
+    "11dfce0498-pl-dark.svg": "d8c1e9c7db1f60f2b71ee772892016b39984767c499a074cb63e77f09056d559",
+    "dc49adeadc-pl-dark.svg": "336a559d8b9944b119b432fc575dbc3126ea3a8597d7e1949d8ac9d81219ff0b",
+    "28c0b00bed-pl-dark.svg": "41791dc1cfa88e54cee65b4b2f29dd1681f10ccdd54dc0a26d36854c6c63eefa",
+    "12fa194fc8-pl-dark.svg": "07ef7f58ac4f9430f59982ef23d031a340f63dd649621e8819b5e88338ef5ba1"
+  }
 }
