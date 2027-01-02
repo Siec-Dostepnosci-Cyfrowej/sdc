@@ -124,7 +124,7 @@ Powierzanie zadań bez uwzględnienia czasu niezbędnego do ich wykonania jest j
 
 Punktem wyjścia jest rozpoznanie, jakie działania są potrzebne do zapewniania dostępności w konkretnym zadaniu lub procesie, kto je wykonuje oraz jakich warunków wymaga ich prawidłowa realizacja.
 
-Organizacja wykorzystuje w tym celu opis istniejących procesów, plany działań, dokumentację usług i rozwiązań, doświadczenia pracowników, wyniki badań dostępności oraz informacje od użytkowników. Pomocą w analizie jest załącznik **„Dostępność cyfrowa w procesach organizacji”**, przedstawiający główne obszary działalności, w których powstają potrzeby zasobowe.
+Organizacja wykorzystuje w tym celu opis istniejących procesów, plany działań, dokumentację usług i rozwiązań, doświadczenia pracowników, wyniki badań dostępności oraz informacje od użytkowników. Pomocą w analizie jest załącznik **„[Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md)”**, przedstawiający główne obszary działalności, w których powstają potrzeby zasobowe.
 
 ### 4.2. Potrzeby rozpoznawane w związku ze zdarzeniami
 

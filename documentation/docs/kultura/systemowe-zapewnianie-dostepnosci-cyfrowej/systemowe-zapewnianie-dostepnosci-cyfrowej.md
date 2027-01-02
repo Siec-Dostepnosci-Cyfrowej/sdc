@@ -19,7 +19,7 @@ Zapewnianie dostępności cyfrowej jako trwałego i integralnego elementu zarzą
 
 ## 2. Zalecenie
 
-Organizacja zapewnia dostępność cyfrową w sposób systemowy, włączając związane z nią działania w zarządzanie organizacją oraz procesy tworzenia, pozyskiwania, udostępniania, wykorzystywania i utrzymywania treści, usług i rozwiązań cyfrowych
+Organizacja zapewnia dostępność cyfrową w sposób systemowy, włączając związane z nią działania w zarządzanie organizacją oraz procesy tworzenia, pozyskiwania, udostępniania, wykorzystywania i utrzymywania treści, usług i rozwiązań cyfrowych.
 
 ---
 

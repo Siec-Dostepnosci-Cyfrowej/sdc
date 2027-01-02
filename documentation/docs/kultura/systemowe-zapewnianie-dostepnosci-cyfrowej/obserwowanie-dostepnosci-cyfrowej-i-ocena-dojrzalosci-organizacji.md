@@ -219,7 +219,7 @@ Istotną cechą modelu jest ocena oparta na dowodach dotyczących rzeczywistego 
 
 AMM nie jest standardem zgodności treści, usług ani rozwiązań cyfrowych. Nie zastępuje wymagań dostępności ani metod badania ich spełnienia. Jego przedmiotem jest dojrzałość organizacyjna, a więc zdolność organizacji do zapewniania dostępności w sposób trwały i powtarzalny.
 
-Szczegółowe informacje o modelu, jego wymiarach, kryteriach i sposobie przeprowadzania oceny zawiera dokument [W3C Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/).
+Szczegółowe informacje o modelu, jego wymiarach, kryteriach i sposobie przeprowadzania oceny zawiera dokument [Model dojrzałości dostępności W3C](model-dojrzalosci-dostepnosci.md) (polskie tłumaczenie robocze) oraz oryginał [W3C Accessibility Maturity Model](https://www.w3.org/TR/maturity-model/).
 
 ### 8.3. Model W3C a dorobek Sieci Dostępności Cyfrowej
 
@@ -229,12 +229,12 @@ Pakiet zaleceń Sieci rozwija tę koncepcję, przedstawiając rozwiązania i pra
 
 Zalecenia Sieci zostały uporządkowane w siedmiu wymiarach:
 
-1. Zarządzanie i kultura organizacyjna.
+1. Zarządzanie i kultura.
 2. Komunikacja.
-3. Cykl życia rozwiązania cyfrowego.
+3. Cykl życia TIK.
 4. Wiedza i umiejętności.
 5. Zaopatrzenie.
-6. Personel.
+6. Pracownicy.
 7. Wsparcie.
 
 Podział ten służy uporządkowaniu obszarów działania i odpowiedzialności organizacji oraz przypisaniu im zaleceń i praktycznych materiałów wspierających. Nie jest bezpośrednim odwzorowaniem wymiarów AMM.
@@ -344,7 +344,8 @@ Dokument rozwija zalecenie [Systemowe zapewnianie dostępności cyfrowej](system
 
 - [Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md) – wskazuje obszary, w których powstają informacje o dostępności i są weryfikowane rezultaty;
 - [Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](poradnik-wlaczanie-dostepnosci-cyfrowej-w-procesy-organizacji.md) – przedstawia praktyczne wykorzystanie wyników w doskonaleniu sposobu działania;
-- [Zapewnianie zasobów dla dostępności cyfrowej](zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – przedstawia zasady rozpoznawania i zapewniania zasobów potrzebnych do skutecznego wykonywania działań związanych z dostępnością cyfrową.
+- [Zapewnianie zasobów dla dostępności cyfrowej](zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – przedstawia zasady rozpoznawania i zapewniania zasobów potrzebnych do skutecznego wykonywania działań związanych z dostępnością cyfrową;
+- [Model dojrzałości dostępności W3C – polskie tłumaczenie](model-dojrzalosci-dostepnosci.md) – pełny tekst modelu z punktami dowodowymi i poziomami dojrzałości.
 
 ## 12. Podsumowanie
 
