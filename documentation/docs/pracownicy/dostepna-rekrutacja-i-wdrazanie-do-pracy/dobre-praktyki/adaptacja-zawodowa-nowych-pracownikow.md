@@ -1,5 +1,5 @@
 ---
-id: adaptacja-zawodowa-nowych-pracowników 
+id: adaptacja-zawodowa-nowych-pracownikow
 title: Adaptacja zawodowa nowych pracowników
 sidebar_position: 3
 sidebar_label: Opis praktyki. UMWM
@@ -10,8 +10,7 @@ podmiot_realizujacy: Urząd Marszałkowski Województwa Mazowieckiego w Warszawi
 zglaszajacy: Magdalena Marczakiewicz
 opracowanie: Stefan Wajda
 data_zgloszenia: 25 czerwca 2025 r.
-ostatnia_aktualizacja: 18 sierpnia 2025 r.
-status: utrwalona # projekt, wdrażana, utrwalona
+ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
 
