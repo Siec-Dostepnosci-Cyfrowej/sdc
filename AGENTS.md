@@ -119,6 +119,43 @@ Pełny opis (nagłówek pliku, zakres, cykl życia): `documentation/todo/README.
 - **Dependabot**: aktualizacje npm dla `/documentation`.
 - **Netlify**: build preview z `documentation/` tym samym komendem co CI.
 
+### Zasady przeglądu PR
+
+Zasady gromadzone na bieżąco; dopisuj tu ustalenia z kolejnych przeglądów.
+
+- **Język i forma:** komentarze pisz po polsku, oszczędnie: lokalizacja, problem,
+  konkretna poprawka. Jedna uwaga = jeden punkt; bez wstępów i pochwał w każdym
+  komentarzu.
+- **Oznaczenie wagi** na początku komentarza:
+  - `🔴 błąd:` — popsute działanie, błąd powodujący niepowodzenie kontroli
+    albo błędne wyświetlenie strony.
+  - `🟡 ryzyko:` — działa, ale kruche albo niespójne (np. numeracja załączników,
+    rozjazd metadanych między plikami).
+  - `🔵 drobiazg:` — literówka, styl, drobna poprawka; autor może zignorować.
+  - `❓ pytanie:` — prawdziwe pytanie, nie sugestia poprawki.
+- **Poprawki proponuj blokiem `suggestion`** (jedna linia = jedna zmiana), żeby autor
+  mógł przyjąć ją jednym kliknięciem. Poprawek czysto językowych proponuj tylko tyle,
+  ile wymaga autor/opis PR — jeśli prosi o ograniczenie ich do zauważonych błędów,
+  nie przepisuj stylu.
+- **Nie dubluj uwag** już zgłoszonych przez innych recenzentów. Przed pisaniem
+  własnych przeczytaj istniejące komentarze i przeglądy; w podsumowaniu wskaż wprost,
+  czego celowo nie powtarzasz.
+- **Aktualność PR:** przed przeglądem sprawdź lokalnie, czy PR łączy się z aktualnym
+  `main`. Jeśli są konflikty, zgłoś je autorowi w komentarzu. Do cudzego brancha
+  pushuj tylko za zgodą autora. Jeśli lokalny katalog ma cudze niezacommitowane
+  zmiany, pracuj w osobnym worktree.
+- **Weryfikuj samodzielnie przed przeglądem:** uruchom kontrole przewidziane
+  w sekcji Verification dla zmienionych plików (`npm run lint:md`,
+  `npm run typecheck`, `npm run build`). Wynik podaj w podsumowaniu przeglądu
+  (które kontrole przeszły, a które nie przeszły, i z jakiego powodu) —
+  komentarz liniowy tylko tam, gdzie jest konkretna poprawka do zastosowania.
+- **Odroczone uwagi** poza zakresem PR zapisuj w `documentation/todo/` (sekcja
+  powyżej), nie w komentarzach PR.
+- **Decyzję końcową przeglądu** (akceptacja, żądanie zmian, sam komentarz) podejmuje
+  recenzent po ocenie treści; nie wypełniaj jej automatycznie.
+- **Treść i etykiety komentarzy ustal przed wysłaniem przeglądu.** Wysłanej recenzji
+  nie da się usunąć, można ją tylko edytować.
+
 ## Content conventions
 
 Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentation/docs/`.
