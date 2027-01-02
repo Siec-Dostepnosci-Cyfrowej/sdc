@@ -151,7 +151,7 @@ Punktem wyjścia jest rozpoznanie, jaki rezultat organizacja zamierza osiągną�
 
 Organizacja wykorzystuje w tym celu istniejące opisy zadań i procesów, plany działań, inwentaryzację zasobów cyfrowych, dokumentację usług i rozwiązań, doświadczenia pracowników, wyniki badań dostępności oraz informacje od użytkowników.
 
-Pomocą w analizie jest załącznik [Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md). Przedstawia on dziesięć głównych obszarów działalności, w których powstają potrzeby zasobowe, oraz narzędzie rozpoznawania faktycznego zasięgu praktyk i powiązań między obszarami. Wyniki tej analizy są podstawą ustalania, jakie zasoby i warunki są potrzebne do prawidłowego wykonywania zadań i ich powiązania z innymi działaniami.
+Pomocą w analizie jest załącznik [Dostępność cyfrowa w procesach organizacji](./dostepnosc-cyfrowa-w-procesach-organizacji.md). Przedstawia on dziesięć głównych obszarów działalności, w których powstają potrzeby zasobowe, oraz narzędzie rozpoznawania faktycznego zasięgu praktyk i powiązań między obszarami. Wyniki tej analizy są podstawą ustalania, jakie zasoby i warunki są potrzebne do prawidłowego wykonywania zadań i ich powiązania z innymi działaniami.
 
 Rozpoznawanie potrzeb obejmuje zasoby własne, zasoby wykorzystywane wspólnie i zasoby udostępniane przez inne podmioty. Organizacja ustala, do jakich zasobów właściwe osoby rzeczywiście mają dostęp oraz gdzie możliwości działania zależą od współpracujących jednostek lub dostawców.
 
@@ -333,15 +333,15 @@ Poniższe pytania służą rozpoznawaniu potrzeb oraz ocenianiu rzeczywistych wa
 | Rezultaty | Czy zapewnione zasoby przełożyły się na prawidłowe wykonanie zadań i dostępniejsze rezultaty? Czy zmiana sposobu udostępniania zasobów rozwiązała rozpoznaną lukę? |
 | Ciągłość działania | Czy po zmianie pracownika, narzędzia, organizacji pracy lub dostawcy organizacja utrzyma możliwość skutecznego wykonywania zadań? Jak sprawdza dostępność zastępstw, materiałów i pomocy? |
 
-Ważne jest zachowanie wiedzy o wynikach przeglądu, rozpoznanych lukach i potrzebnych decyzjach oraz wykorzystanie tych ustaleń do organizowania pracy i dalszego planowania. Do pogłębionej oceny dojrzałości praktyk związanych z zasobami, kwalifikacjami i utrzymywaniem zdolności można wykorzystać [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](MD-01-macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md).
+Ważne jest zachowanie wiedzy o wynikach przeglądu, rozpoznanych lukach i potrzebnych decyzjach oraz wykorzystanie tych ustaleń do organizowania pracy i dalszego planowania. Do pogłębionej oceny dojrzałości praktyk związanych z zasobami, kwalifikacjami i utrzymywaniem zdolności można wykorzystać [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](./macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md).
 
 ## 9. Powiązanie z innymi materiałami
 
 Dokument rozwija [zalecenie nr 1. Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md). Uzupełniają go:
 
-- [Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md) – wspiera rozpoznawanie zadań, obszarów, zależności i faktycznego zasięgu stosowania potrzebnych praktyk.
-- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – przedstawia funkcje pozyskiwania informacji i oceniania skuteczności działania oraz wykorzystywania wyników w zarządzaniu.
-- [Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](poradnik-wlaczanie-dostepnosci-cyfrowej-w-procesy-organizacji.md) – przedstawia organizowanie i wprowadzanie zmian w zwykłym sposobie funkcjonowania oraz ich utrwalanie.
+- [Dostępność cyfrowa w procesach organizacji](./dostepnosc-cyfrowa-w-procesach-organizacji.md) – wspiera rozpoznawanie zadań, obszarów, zależności i faktycznego zasięgu stosowania potrzebnych praktyk.
+- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – przedstawia funkcje pozyskiwania informacji i oceniania skuteczności działania oraz wykorzystywania wyników w zarządzaniu.
+- [Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](./poradnik-wdrozeniowy-procesy-zapewniania-dostepnosci.md) – przedstawia organizowanie i wprowadzanie zmian w zwykłym sposobie funkcjonowania oraz ich utrwalanie.
 
 Zapewnianie zasobów jest także powiązane z zaleceniami dotyczącymi planowania dostępności cyfrowej (nr 7), wsparcia i koordynacji zapewniania dostępności w organizacji działającej z udziałem wielu jednostek lub podmiotów (nr 8) oraz z praktykami w wymiarach Wiedza i umiejętności, Zaopatrzenie, Personel i Wsparcie.
 

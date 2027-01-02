@@ -203,7 +203,7 @@ Wyniki realizacji tych zaleceń są wykorzystywane również w innych obszarach 
 Materiały wspierające realizację zalecenia:
 
 1. [Z1. Dostępność cyfrowa w procesach organizacji](./dostepnosc-cyfrowa-w-procesach-organizacji.md) – opis miejsc i zależności w działalności organizacji, w których uwzględnianie dostępności wpływa na osiągane rezultaty.
-2. [Z2. Zapewnianie zasobów dla dostępności cyfrowej](./zapewnianie-zasobow-dla-systemu-dostepnosci-cyfrowej.md) – wskazówki dotyczące rozpoznawania potrzeb, zapewniania i wykorzystywania zasobów w związku z realizacją zadań.
+2. [Z2. Zapewnianie zasobów dla dostępności cyfrowej](./zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – wskazówki dotyczące rozpoznawania potrzeb, zapewniania i wykorzystywania zasobów w związku z realizacją zadań.
 3. [Z3. Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – przedstawienie mechanizmów informacji zwrotnej, oceniania skuteczności i dojrzałości oraz wykorzystywania wyników w zarządzaniu.
 4. [Z4. W3C, Model dojrzałości dostępności – tłumaczenie nieoficjalne](./model-dojrzalosci-dostepnosci.md) – ramy metodyczne wspierające ocenianie dojrzałości organizacji według modelu W3C.
 5. [Z5. Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](./poradnik-wdrozeniowy-procesy-zapewniania-dostepnosci.md) – wskazówki dotyczące rozpoznawania luk, projektowania zmian, organizowania ich wprowadzania i utrwalania praktyk.
