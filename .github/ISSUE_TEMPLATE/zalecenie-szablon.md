@@ -6,10 +6,6 @@ about: "Użyj tego szablonu, aby zgłosić projekt zalecenia. Sekcja poniżej to
 - id: szablon-zalecenia # utworz z tytulu proponowaną nazwę pliku
 - title: Tytuł zalecenia
 - description: Opisz zwięźle treść i cel zalecenia 
-- keywords: [
-  słowo kluczowe1,
-  słowo kluczowe2
-]
 - tags: [
   słowo kluczowe1,
   słowo kluczowe2

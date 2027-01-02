@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna zasady dostępności cyfrowej w komunikacji i dokumentach,  
 - zna przepisy dotyczące dostępności i równego traktowania,  
 - rozumie rolę HR w systemie zapewniania dostępności,  
 - zna dobre praktyki w zakresie dostępnej rekrutacji i szkoleń.  
 
 ### Umiejętności  
+
 - projektuje i realizuje dostępne procesy HR,  
 - przygotowuje dostępne materiały i komunikaty,  
 - identyfikuje potrzeby pracowników w zakresie dostępności,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - ocenia zgodność procesów HR z zasadami dostępności.  
 
 ### Kompetencje społeczne  
+
 - wspiera kulturę organizacyjną opartą na dostępności i równości,  
 - działa odpowiedzialnie w zakresie równego traktowania,  
 - komunikuje się w sposób inkluzywny i zrozumiały,  

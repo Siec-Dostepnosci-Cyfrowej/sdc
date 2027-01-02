@@ -19,3 +19,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Diagramy generowane przy budowaniu (gotowe wersje są w .mermaid-cache)
+/static/img/diagrams

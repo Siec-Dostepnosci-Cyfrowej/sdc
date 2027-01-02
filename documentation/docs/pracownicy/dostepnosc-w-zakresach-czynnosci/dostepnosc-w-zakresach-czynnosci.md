@@ -18,17 +18,17 @@ wersja_robocza: true
 
 Cel ogólny:
 
-1.  Wsparcie w zapewnianiu dostępności cyfrowej w podmiocie publicznym.
-2.  Wykorzystanie dostępności cyfrowej do podniesienia efektywności pracy w podmiocie publicznym.
-3.  Konsekwentne stosowanie przepisów prawa.
+1. Wsparcie w zapewnianiu dostępności cyfrowej w podmiocie publicznym.
+2. Wykorzystanie dostępności cyfrowej do podniesienia efektywności pracy w podmiocie publicznym.
+3. Konsekwentne stosowanie przepisów prawa.
 
 Cele szczegółowe:
 
-1.  Wsparcie podmiotu publicznego w realizacji przepisów i wymagań ustawy o zapewnianiu dostępności cyfrowej.
-2.  Wsparcie podmiotu publicznego w zarządzaniu dostępnością cyfrową.
-3.  Wsparcie pracowników w generowaniu i przetwarzaniu treści i dokumentów dostępnych cyfrowo.
-4.  Wsparcie podmiotu publicznego w zapewnianiu dostępności, rozumianej w sensie uniwersalnym, przez organizowanie dostępnych cyfrowo stanowisk pracy.
-5.  Wsparcie pracowników podmiotu publicznego w podnoszeniu ich kompetencji cyfrowych.
+1. Wsparcie podmiotu publicznego w realizacji przepisów i wymagań ustawy o zapewnianiu dostępności cyfrowej.
+2. Wsparcie podmiotu publicznego w zarządzaniu dostępnością cyfrową.
+3. Wsparcie pracowników w generowaniu i przetwarzaniu treści i dokumentów dostępnych cyfrowo.
+4. Wsparcie podmiotu publicznego w zapewnianiu dostępności, rozumianej w sensie uniwersalnym, przez organizowanie dostępnych cyfrowo stanowisk pracy.
+5. Wsparcie pracowników podmiotu publicznego w podnoszeniu ich kompetencji cyfrowych.
 
 ## 2. Zalecenie 
 
@@ -47,14 +47,14 @@ Rekomenduje się przeprowadzenie analizy i klasyfikacji stanowisk pracy pod kąt
 
 ### 3.1. Etapy wdrażania
 
-1.  Należy pogrupować stanowiska pracy danego podmiotu publicznego, dzieląc je wg wpływu, jaki pracownicy poszczególnych grup mają na zapewnianie dostępności cyfrowej.
-2.  Dla każdej grupy stanowisk należy określić zakres czynności związanych z zapewnianiem dostępności cyfrowej, jaki pracownicy tej grupy będą zobowiązani realizować.
-3.  Niezależnie od grupowych zakresów czynności, należy określić wspólny dla każdego pracownika zakres czynności dotyczących zapewniania dostępności cyfrowej.
-4.  Przygotowanie systemu monitorowania pracy na danym stanowisku pracy pod kątem stosowania wymogów dostępności cyfrowej, w tym:
-    1.  cykliczne ankiety badające poziom wiedzy, dostosowane do różnych kategorii stanowisk,
-    2.  analiza treści na stronach internetowych przez wyznaczonego pracownika, zespół ds. dostępności cyfrowej, koordynatora dostępności,
-    3.  uwzględnienie analizy zapewniania przez organizację/ podmiot publiczny dostępności cyfrowej w cyklicznych audytach wewnętrznych;
-5.  przygotowanie ścieżki / procesu zapewniania dostępności dokumentu, treści stron internetowych i aplikacji mobilnych lub innych elementów mających wpływ na zapewnienie dostępności cyfrowej w organizacji/ podmiocie, tj.: egzekwowanie odpowiedzialności zapewnienia dostępności cyfrowej na poszczególnych szczeblach w hierarchii zatwierdzania, w tym uwzględnienie uprawnienia na danym etapie do wstrzymania publikacji lub wdrożenia do czasu spełnienia kryteriów dostępności cyfrowej.
+1. Należy pogrupować stanowiska pracy danego podmiotu publicznego, dzieląc je wg wpływu, jaki pracownicy poszczególnych grup mają na zapewnianie dostępności cyfrowej.
+2. Dla każdej grupy stanowisk należy określić zakres czynności związanych z zapewnianiem dostępności cyfrowej, jaki pracownicy tej grupy będą zobowiązani realizować.
+3. Niezależnie od grupowych zakresów czynności, należy określić wspólny dla każdego pracownika zakres czynności dotyczących zapewniania dostępności cyfrowej.
+4. Przygotowanie systemu monitorowania pracy na danym stanowisku pracy pod kątem stosowania wymogów dostępności cyfrowej, w tym:
+    1. cykliczne ankiety badające poziom wiedzy, dostosowane do różnych kategorii stanowisk,
+    2. analiza treści na stronach internetowych przez wyznaczonego pracownika, zespół ds. dostępności cyfrowej, koordynatora dostępności,
+    3. uwzględnienie analizy zapewniania przez organizację/ podmiot publiczny dostępności cyfrowej w cyklicznych audytach wewnętrznych;
+5. przygotowanie ścieżki / procesu zapewniania dostępności dokumentu, treści stron internetowych i aplikacji mobilnych lub innych elementów mających wpływ na zapewnienie dostępności cyfrowej w organizacji/ podmiocie, tj.: egzekwowanie odpowiedzialności zapewnienia dostępności cyfrowej na poszczególnych szczeblach w hierarchii zatwierdzania, w tym uwzględnienie uprawnienia na danym etapie do wstrzymania publikacji lub wdrożenia do czasu spełnienia kryteriów dostępności cyfrowej.
 
 ## 4. Uzasadnienie
 

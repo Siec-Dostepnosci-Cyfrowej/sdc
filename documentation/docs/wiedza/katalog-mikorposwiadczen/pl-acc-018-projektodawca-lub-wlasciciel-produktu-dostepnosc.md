@@ -78,12 +78,14 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 ## 6. Efekty uczenia się
 
 ### Wiedza  
+
 - zna wymagania WCAG 2.2 i EN 301 549 w kontekście produktów cyfrowych,  
 - rozumie cykl życia produktów i miejsce dostępności w tym cyklu,  
 - zna metody testowania i oceny dostępności,  
 - rozumie wpływ decyzji projektowych na dostępność dla użytkowników.  
 
 ### Umiejętności  
+
 - planuje i realizuje projekty z uwzględnieniem dostępności,  
 - formułuje wymagania dostępności dla zespołów technicznych,  
 - analizuje wyniki testów i audytów,  
@@ -91,6 +93,7 @@ Mikropoświadczenie obejmuje w szczególności zdolność do:
 - współpracuje z interesariuszami w zakresie dostępności.  
 
 ### Kompetencje społeczne  
+
 - ponosi odpowiedzialność za dostępność produktów cyfrowych,  
 - uwzględnia potrzeby różnych grup użytkowników,  
 - komunikuje wymagania i decyzje w sposób jasny i zrozumiały,  

@@ -109,9 +109,9 @@ Sieć Dostępności Cyfrowej deklaruje gotowość współpracy przy tworzeniu i 
 2. [Polityka certyfikacji Centrum Kompetencji Dostępności Cyfrowej (CKDC)](polityka-certyfikacji-ckdc)
 3. [Wykaz mikropoświadczeń CKDC – tabela bazowa (wersja robocza)](z1-wykaz_mikropoświadczeń_CKDC)
 4. [Procedura akredytacji ośrodków szkoleniowych Centrum Kompetencji Dostępności Cyfrowej (CKDC)](z2-procedura-akredytacji-osrodkow-szkoleniowych)
-5. [Wzory formularzy walidacyjnych i raportów oceny ](z3-wzory-formularzy-walidacyjnych-i-raportow-oceny)
+5. [Wzory formularzy walidacyjnych i raportów oceny](z3-wzory-formularzy-walidacyjnych-i-raportow-oceny)
 6. [Wzory dokumentów dla kandydatów](z4-wzory-dokumentow-dla-kandydatow)
 7. [Instrukcja rejestracji i publikacji mikropoświadczeń CKDC w systemie Europass Digital Credentials (EDC)](z5-instrukcja-rejestracji-i-publikacji-mikroposwiadczen)
-8. [Instrukcja stosowania identyfikatorów i metadanych CKDC ](z6-instrukcja-stosowania-identyfikatorów-i-metadanych)
-9. [Procedura aktualizacji i przeglądu mikropoświadczeń CKDC  ](z7-procedura-aktualizacji-i-przegladu-mikroposwiadczen)
+8. [Instrukcja stosowania identyfikatorów i metadanych CKDC](z6-instrukcja-stosowania-identyfikatorów-i-metadanych)
+9. [Procedura aktualizacji i przeglądu mikropoświadczeń CKDC](z7-procedura-aktualizacji-i-przegladu-mikroposwiadczen)
 10. Projekty mikropoświadczeń

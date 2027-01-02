@@ -61,7 +61,7 @@ Wskazanie dwóch uzupełniających się modeli pozwala organizacjom dobrać rozw
 - Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.  
 
 
-## 6. Przydatne artykuły:
+## 6. Przydatne artykuły
 
 1. [Sarah Botterill, *14 tips to build an accessibility champions network*](https://abilitynet.org.uk/resources/digital-accessibility/14-tips-build-accessibility-champions-network) 
 2. [Sarah Botterill, *How to build and grow your accessibility champions network*](https://abilitynet.org.uk/resources/digital-accessibility/how-build-and-grow-your-accessibility-champions-network)
