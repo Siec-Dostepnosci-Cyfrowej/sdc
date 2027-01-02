@@ -15,132 +15,152 @@ Zestaw tematów został opracowany na podstawie analizy braków w wymiarze **Kom
 
 ## 1. Zalecenie: Polityka dostępnej komunikacji cyfrowej organizacji
 
-### Zakres:
+### Zakres
+
 - Zasady ogólne (WCAG, EN 301 549, ustawa)
 - Zakres obowiązywania (WWW, BIP, dokumenty, multimedia, social media, komunikacja wewnętrzna)
 - Role i odpowiedzialności (właściciel treści, redaktor, administrator)
 - Minimalne standardy jakości treści
 - Powiązanie z monitorowaniem i szkoleniami
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Istnieją elementy cząstkowe (np. dokumenty dostępne), ale brak nadrzędnej, spójnej polityki komunikacyjnej.
 
 ---
 
 ## 2. Zalecenie: Standard redakcyjny dostępnych treści (Prosty język + dostępność techniczna)
 
-### Zakres:
+### Zakres
+
 - Minimalne zasady prostego języka
 - Struktura logiczna dokumentów (nagłówki, listy, tabele)
 - Standard tekstów alt i opisów grafik
 - Minimalne wymagania dla PDF, DOCX, HTML
 - Listy kontrolne dla redaktorów
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak jednolitego standardu redakcyjnego obejmującego zarówno język, jak i dostępność techniczną.
 
 ---
 
 ## 3. Zalecenie: Standard stosowania tekstu łatwego do czytania i zrozumienia (ETR)
 
-### Zakres:
+### Zakres
+
 - Kryteria wyboru treści do opracowania w ETR
 - Minimalny zakres informacji w ETR (o instytucji, procedurach, prawach)
 - Zasady redakcji i testowania z użytkownikami
 - Publikacja i aktualizacja treści ETR
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Istnieje zalecenie ETR, ale brak operacyjnego standardu jego stosowania.
 
 ---
 
 ## 4. Zalecenie: Procedura kontroli dostępności przed publikacją treści
 
-### Zakres:
+### Zakres
+
 - Obowiązkowy punkt kontroli przed publikacją
 - Lista kontrolna redakcyjna
 - Odpowiedzialność właściciela treści
 - Dokumentowanie kontroli
 - Reakcja na wykryte błędy
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak formalnego „punktu kontroli jakości” w procesie publikacji.
 
 ---
 
 ## 5. Zalecenie: Standard dostępności multimediów i komunikacji masowej
 
-### Zakres:
+### Zakres
+
 - Minimalne wymagania: napisy, napisy rozszerzone, transkrypcje, audiodeskrypcja
 - Wymagania dla mediów społecznościowych (alt-text, kontrast, struktura)
 - Procedura „najpierw dostępne”
 - Listy kontrolne dla publikacji wideo i postów
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Multimedia i social media nie są objęte jednolitym standardem operacyjnym.
 
 ---
 
 ## 6. Zalecenie: Standard publikowania treści pochodzących od innych podmiotów
 
-### Zakres:
+### Zakres
+
 - Weryfikacja dostępności treści zewnętrznych
 - Minimalne wymagania przed publikacją
 - Procedura odmowy publikacji niedostępnych treści
 - Odpowiedzialność redaktora
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak formalnego mechanizmu zapewniania zgodności treści przekazywanych przez podmioty trzecie.
 
 ---
 
 ## 7. Zalecenie: Program przeglądu i naprawy załączników opublikowanych po 23 września 2018 r.
 
-### Zakres:
+### Zakres
+
 - Inwentaryzacja plików PDF, DOCX, XLS itp.
 - Priorytetyzacja dokumentów wykorzystywanych w bieżących zadaniach
 - Harmonogram dostosowań
 - Raportowanie postępów
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Istnieje potrzeba systemowego podejścia do dokumentów historycznych.
 
 ---
 
 ## 8. Zalecenie: Standard deklaracji dostępności i komunikacji o dostępności
 
-### Zakres:
+### Zakres
+
 - Procedura aktualizacji deklaracji
 - Powiązanie z wynikami przeglądów i zgłoszeń
 - Informacja o możliwościach wsparcia i usprawnień
 - Publikacja raportu samooceny
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brakuje spójnego standardu utrzymania deklaracji jako dokumentu żywego.
 
 ---
 
 ## 9. Zalecenie: Monitorowanie jakości komunikacji cyfrowej
 
-### Zakres:
+### Zakres
+
 - Wskaźniki jakości (liczba błędów, zgłoszeń, czas reakcji)
 - Cykliczne przeglądy treści
 - Raportowanie do kierownictwa
 - Powiązanie wyników z programami szkoleniowymi
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Monitoring istnieje częściowo, ale brak jednolitego modelu zarządzania jakością komunikacji.
 
 ---
 
 ## 10. Zalecenie: Minimalne wymagania dla narzędzi redakcyjnych i publikacyjnych
 
-### Zakres:
+### Zakres
+
 - Wymagania dostępności CMS, edytorów dokumentów, generatorów PDF
 - Współpraca z wymiarem Cykl życia TIK i Zaopatrzenie
 - Procedura zgłaszania barier w narzędziach redakcyjnych
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak formalnego standardu narzędzi wspierających tworzenie dostępnych treści.
 
 ---

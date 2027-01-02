@@ -52,6 +52,7 @@ Przede wszystkim:
 - doświadczenie w pracy z organizacjami podobnymi do zamawiającego,
 - różnorodność realizowanych projektów.
 - powtarzalność rezultatów (czy wykonawca osiąga podobne efekty w różnych projektach).
+
 #### Co warto wymagać
 
 Wykonawca powinien przedstawić opis doświadczenia obejmujący:

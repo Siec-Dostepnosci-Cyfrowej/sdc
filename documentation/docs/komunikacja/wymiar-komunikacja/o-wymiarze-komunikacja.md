@@ -110,6 +110,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 -->
 
 ### 4.1. Planowanie i organizacja komunikacji
+
 - Określone zasady i standardy komunikacji dostępnej cyfrowo.  
 - Przypisane role i odpowiedzialności za jakość komunikacji.  
 - Ujęcie komunikacji w politykach i dokumentach wewnętrznych.  
@@ -120,6 +121,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 
 
 ### 4.2. Tworzenie treści w sposób dostępny
+
 - Stosowanie zasad prostego języka i komunikacji zorientowanej na użytkownika.  
 - Zapewnianie dostępności dokumentów, grafik, wideo, audio, formularzy i prezentacji.  
 - Tworzenie treści przy użyciu poprawnych stylów, szablonów i struktur semantycznych.  
@@ -129,12 +131,14 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 ![Dostępna treść komunikacyjna](/img/komunikacja-02.svg)
 
 ### 4.3. Publikacja i dystrybucja komunikatów
+
 - Zapewnianie dostępności publikowanych treści we wszystkich kanałach.  
 - Kontrola jakości przed publikacją (checklisty, przeglądy, testy).  
 - Oznaczanie nowych i aktualizowanych treści jako zgodnych z wymaganiami dostępności.  
 - Zapewnianie dostępności w komunikacji masowej (media społecznościowe, newslettery).
 
 ### 4.4. Kanały komunikacji i ich dostępność
+
 - Wielokanałowość: WWW, media społecznościowe, e-usługi, e-mail, infolinia.  
 - Zapewnianie alternatywnych form kontaktu dla różnych potrzeb użytkowników.  
 - Dostępność informacji publicznej poprzez różne formaty i technologie.  
@@ -143,18 +147,21 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 ![Dostępne kanały komunikacji](/img/komunikacja-01.svg)
 
 ### 4.5. Standardy, narzędzia i szablony
+
 - Oficjalne szablony komunikatów, prezentacji i dokumentów.  
 - Dostępne narzędzia publikacyjne i redakcyjne.  
 - Instrukcje i wytyczne dotyczące przygotowania treści.  
 - Mechanizmy wspierające (checklisty, listy dobrych praktyk, mini-poradniki).  
 
 ### 4.6. Komunikacja o dostępności i możliwościach wsparcia
+
 - Jasna informacja o sposobach zgłaszania problemów z dostępnością.  
 - Dostępne kanały kontaktu z organizacją.  
 - Informowanie o dostępnych dostosowaniach i udogodnieniach.  
 - Regularne aktualizowanie informacji o procesach i możliwościach wsparcia.  
 
 ### 4.7. Monitorowanie i doskonalenie komunikacji
+
 - Systematyczne przeglądy treści pod kątem dostępności.  
 - Analiza zgłoszeń od użytkowników dotyczących komunikacji.  
 - Aktualizacja materiałów na podstawie zidentyfikowanych problemów.  
@@ -166,6 +173,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 ## 5. Pełna lista punktów dowodowych
 
 ### 5.1. Fundament dostępnej komunikacji
+
 - Istnieją oficjalne standardy, zasady i wytyczne dotyczące dostępnej komunikacji cyfrowej.  
 - Organizacja posiada szablony dostępnych dokumentów (Word, PowerPoint, PDF/UA, HTML).  
 - Istnieją procedury konwersji materiałów przy zachowaniu dostępności.  
@@ -174,6 +182,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 - Organizacja udostępnia dostępne narzędzia współpracy i komunikacji (spotkania online, webinary, poczta, czaty).
 
 ### 5.2. Dostępność treści tworzonych i publikowanych
+
 - Treści redakcyjne są tworzone według szablonów zgodnych z zasadami dostępności.  
 - Dokumenty i materiały zawierają semantyczne nagłówki, alternatywne opisy grafik, dostępne tabele i wykresy.  
 - Stosowane są zasady prostego języka w komunikacji zewnętrznej.  
@@ -181,6 +190,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 - Organizacja zapewnia dostępność grafik i treści wizualnych.
 
 ### 5.3. Dostępność komunikacji internetowej
+
 - Strony WWW spełniają wymogi WCAG 2.1/2.2 AA.  
 - Strona posiada deklarację dostępności zgodną z ustawą.  
 - Serwis przekazuje informację o zobowiązaniu organizacji do dostępności.  
@@ -188,39 +198,46 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 - Zdefiniowano obowiązkowy punkt kontroli dostępności przed publikacją nowych treści.
 
 ### 5.4. Dostępność multimediów
+
 - Wszystkie nowe multimedia mają: napisy, napisy rozszerzone, transkrypcję i audiodeskrypcję (gdy potrzebna).  
 - Organizacja stosuje procedurę „najpierw dostępne” dla materiałów wideo.  
 - Multimedia w mediach społecznościowych mają formy alternatywne dostępne dla osób z niepełnosprawnościami.
 
 ### 5.5. Dostępność komunikacji zewnętrznej
+
 - Posty i treści w mediach społecznościowych są przygotowane zgodnie z zasadami dostępności (alt-text, kontrast, język).  
 - Newslettery i komunikaty e-mail są dostępne.  
 - Ogłoszenia, komunikaty i treści prasowe spełniają zasady dostępności.  
 - W komunikacji kryzysowej zapewniane są formaty alternatywne (TXT, HTML).
 
 ### 5.6. Dostępność komunikacji wewnętrznej
+
 - Komunikaty i dokumenty kierowane do pracowników są dostępne cyfrowo.  
 - Intranet i systemy wewnętrzne (HR, e-learning, biuletyny) mają zapewnioną dostępność.  
 - Organizacja przekazuje pracownikom zasady dostępnej komunikacji i wymagania jakościowe.
 
 ### 5.7. Komunikacja o dostępności i wsparciu
+
 - Na stronach organizacji widnieje czytelna informacja o sposobie zgłaszania problemów z dostępnością.  
 - Funkcjonuje dostępny formularz informacji zwrotnej.  
 - Informacje o dostępnych formach wsparcia są publikowane i aktualizowane.  
 - Zgłoszenia dotyczące dostępności są analizowane i archiwizowane.
 
 ### 5.8. Dostępne narzędzia komunikacyjne
+
 - Narzędzia do komunikacji są ocenione pod kątem zgodności z normami dostępności (EN 301 549, WCAG).  
 - Niedostępne narzędzia zostały wycofane lub zastąpione dostępnymi.  
 - Przy zakupach stosuje się wymagania dotyczące dostępności narzędzi komunikacyjnych.
 
 ### 5.9. Kompetencje osób tworzących komunikację
+
 - Pracownicy redakcyjni ukończyli szkolenia z dostępnej komunikacji.  
 - Organizacja zapewnia cykliczne szkolenia i aktualizację kompetencji.  
 - Dostępne są szkolenia specjalistyczne z dokumentów, multimediów i treści WWW.  
 - Udostępniono poradniki, checklisty i instrukcje dla redaktorów.
 
 ### 5.10. Monitorowanie komunikacji
+
 - Organizacja przeprowadza regularne przeglądy dostępności treści.  
 - Wykonywane są audyty dostępności kanałów komunikacyjnych.  
 - Proces publikacji treści jest oceniany i aktualizowany.  
@@ -228,6 +245,7 @@ Jest to wymiar opisujący **reakcję organizacji na potrzeby użytkowników** �
 - Wyniki monitoringu uwzględnia się w szkoleniach i politykach komunikacji.
 
 ### 5.11. Ciągłe doskonalenie komunikacji
+
 - Wprowadzane są działania naprawcze wynikające z audytów i zgłoszeń.  
 - Aktualizowane są polityki, zasady i szablony komunikacji.  
 - Monitorowane są wskaźniki jakości komunikacji (np. liczba błędów dostępności).  
@@ -261,10 +279,12 @@ W małych podmiotach chodzi przede wszystkim o **proste, wykonalne rozwiązania*
 ### 3. Odróżnienie od innych wymiarów
 
 #### Komunikacja a Wiedza i umiejętności
+
 - **Komunikacja**: treści muszą być dostępne.  
 - **Wiedza i umiejętności**: pracownik musi wiedzieć *jak* je stworzyć.
 
 #### Komunikacja a Wsparcie
+
 - **Komunikacja**: publikowane informacje (np. ogłoszenia, dokumenty).  
 - **Wsparcie**: reakcja na pytania, zgłoszenia i potrzeby użytkowników.
 
@@ -296,23 +316,28 @@ W małych podmiotach chodzi przede wszystkim o **proste, wykonalne rozwiązania*
 ### 5. Uproszczona lista punktów dowodowych
 
 #### A. Dostępne treści podstawowe
+
 - Informacje na stronie WWW są aktualne i możliwe do odczytania przez czytniki ekranu.  
 - Dokumenty nie są skanami bez tekstu.
 
 #### B. Jasne i proste komunikaty
+
 - Ogłoszenia i komunikaty są pisane prostym językiem.  
 - Zawierają najważniejsze informacje na początku (kto, co, gdzie, kiedy).
 
 #### C. Podstawowe standardy dostępności
+
 - Pliki PDF mają logiczne nagłówki.  
 - Grafiki mają tekst alternatywny (krótki opis).  
 - Filmy mają napisy.
 
 #### D. Proste zarządzanie treściami
+
 - Wyznaczono osobę odpowiedzialną za publikację treści.  
 - Przed publikacją treści są szybko sprawdzane pod kątem czytelności.
 
 #### E. Dostępna komunikacja wewnętrzna
+
 - Wzory najczęściej używanych dokumentów mają poprawną strukturę.  
 - Komunikaty dla pracowników są dostępne w wersji tekstowej.
 
@@ -326,6 +351,7 @@ W małych podmiotach chodzi przede wszystkim o **proste, wykonalne rozwiązania*
 **(Dostępne komunikaty, dokumenty, treści cyfrowe, multimedia, formularze, BIP, WWW)**
 
 # Uproszczony opis wymiaru: **Komunikacja**  
+
 *(dla dużych podmiotów publicznych)*
 
 ## 1. Definicja wymiaru
@@ -350,6 +376,7 @@ Celem wymiaru Komunikacja jest zapewnienie, że:
 ## 3. Odróżnienie wymiaru Komunikacja od innych wymiarów
 
 ### Komunikacja vs Wiedza i umiejętności
+
 - **Komunikacja** dotyczy tego, *jakie treści są publikowane i czy są dostępne*.
 - **Wiedza i umiejętności** dotyczą tego, *czy pracownicy potrafią tworzyć dostępne treści*.
 
@@ -357,6 +384,7 @@ Celem wymiaru Komunikacja jest zapewnienie, że:
 **Wiedza i umiejętności = zdolność organizacji do jego wytwarzania.**
 
 ### Komunikacja vs Wsparcie
+
 - **Komunikacja** obejmuje publikowane materiały i komunikaty.
 - **Wsparcie** obejmuje reakcję organizacji — obsługę zgłoszeń, pomoc użytkownikom, instrukcje, FAQ.
 
@@ -398,26 +426,31 @@ Celem wymiaru Komunikacja jest zapewnienie, że:
 ## 5. Uproszczona lista punktów dowodowych
 
 ### A. Standardy i procedury
+
 - Istnieją procedury publikacji treści cyfrowych.  
 - Funkcjonują checklisty dostępności i prostego języka.  
 - Treści są regularnie przeglądane i aktualizowane.
 
 ### B. Dostępne treści cyfrowe
+
 - Strony internetowe i dokumenty są zgodne z WCAG 2.1/2.2.  
 - Dokumenty cyfrowe mają prawidłową strukturę (nagłówki, opisy alternatywne).  
 - Multimedia posiadają napisy i transkrypcje.
 
 ### C. Zarządzanie kanałami komunikacji
+
 - Każdy kanał ma przypisanego właściciela treści.  
 - Kanały są monitorowane pod kątem jakości i dostępności.  
 - Stosowane są szablony zgodne ze standardami dostępności.
 
 ### D. Jakość treści i prosty język
+
 - Treści są redagowane zgodnie z zasadami prostego języka.  
 - Komunikaty są jasne, zwięzłe i zrozumiałe.  
 - Pracownicy korzystają z instrukcji i wytycznych komunikacyjnych.
 
 ### E. Współpraca i nadzór
+
 - Określono role odpowiedzialne za komunikację w działach.  
 - Treści przechodzą proces redakcji i akceptacji.  
 - Organizacja monitoruje jakość i dostępność komunikacji.

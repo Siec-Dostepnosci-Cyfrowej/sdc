@@ -4,8 +4,7 @@ title: Model dojrzałości dostępności W3C
 sidebar_label: Model dojrzałości dostępności W3C
 sidebar_position: 7
 description: Robocze tłumaczenie Modelu dojrzałości dostępności W3C
-keywords: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena,Model dojrzałości dostępności]
-tags: [zarządzanie, dostępnośc cyfrowa, audyt, samoocena,Model dojrzałości dostępności]
+tags: [zarządzanie, dostępność cyfrowa, audyt, samoocena, Model dojrzałości dostępności]
 opracowanie: Stefan Wajda
 data_zgloszenia: 18 marca 2025 r.
 ostatnia_aktualizacja: 9 sierpnia 2026 r.

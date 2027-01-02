@@ -15,92 +15,106 @@ Zestaw tematów został opracowany na podstawie analizy braków w wymiarze **Pra
 
 ## 1. Zalecenie: Dostępna rekrutacja i postępowanie kwalifikacyjne
 
-### Zakres:
+### Zakres
+
 - Standard ogłoszeń rekrutacyjnych (informacja o dostępności procesu, zachęta dla osób z niepełnosprawnościami)
 - Wymagania dostępności dla portali rekrutacyjnych i formularzy aplikacyjnych
 - Zapewnianie dostosowań podczas rozmów kwalifikacyjnych (czas, forma, AT)
 - Listy kontrolne dla osób prowadzących rekrutację
 - Wzory zapisów do ogłoszeń i regulaminów
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Obecny pakiet nie obejmuje w sposób systemowy cyklu rekrutacyjnego.
 
 ---
 
 ## 2. Zalecenie: Minimalne wymagania kompetencyjne w zakresie dostępności w opisach stanowisk
 
-### Zakres:
+### Zakres
+
 - Katalog minimalnych kompetencji dostępnościowych dla wybranych ról (IT, redaktor, zakupy, HR, wsparcie)
 - Przykładowe zapisy do opisów stanowisk i ogłoszeń
 - Matryca ról dostępnościowych w organizacji
 - Powiązanie z oceną okresową pracownika
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Istnieją zapisy o obowiązkach, ale brakuje jednolitego standardu wymagań kompetencyjnych.
 
 ---
 
 ## 3. Zalecenie: Angażowanie pracowników z niepełnosprawnościami w procesy zapewniania dostępności cyfrowej
 
-### Zakres:
+### Zakres
+
 - Zasady planowego udziału w testach i konsultacjach
 - Ochrona prywatności i dobrowolność udziału
 - Model doceniania wkładu eksperckiego
 - Wzór regulaminu konsultacji wewnętrznych
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak formalnego mechanizmu wykorzystania doświadczenia pracowników z niepełnosprawnościami.
 
 ---
 
 ## 4. Zalecenie: Monitorowanie barier i usprawnień w środowisku pracy
 
-### Zakres:
+### Zakres
+
 - Rejestr usprawnień (z zachowaniem ochrony danych)
 - Wskaźniki: czas realizacji, skuteczność, powtarzalność barier
 - Okresowy przegląd środowiska pracy (np. raz w roku)
 - Raportowanie do kierownictwa
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Procedury usprawnień istnieją, ale brak systemowego monitoringu ich skuteczności.
 
 ---
 
 ## 5. Zalecenie: Dostępność narzędzi i systemów HR oraz środowiska pracy cyfrowej
 
-### Zakres:
+### Zakres
+
 - Ocena dostępności systemów HR, intranetu, e-learningu, obiegu dokumentów
 - Minimalne wymagania dostępności dla narzędzi pracy
 - Współpraca HR–IT przy wdrażaniu systemów
 - Procedura reagowania na niedostępność narzędzi pracy
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Brak standardu dostępności narzędzi kadrowych i systemów wewnętrznych.
 
 ---
 
 ## 6. Zalecenie: Inkluzywna kultura organizacyjna i komunikacja wewnętrzna
 
-### Zakres:
+### Zakres
+
 - Mechanizm zbierania opinii pracowników o barierach (np. anonimowe ankiety)
 - Regularne działania podnoszące świadomość (kampanie, dni tematyczne)
 - Wzorcowa informacja o zasadach równego traktowania i dostępności
 - Model współpracy między działami w sprawach dostępności
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Wymiar Personel obejmuje także kulturę organizacyjną – obecnie brak narzędzi systemowych w tym obszarze.
 
 ---
 
 ## 7. Zalecenie: Standard zapewniania technologii wspomagających (AT) i wsparcia technicznego dla pracowników
 
-### Zakres:
+### Zakres
+
 - Katalog możliwych technologii wspomagających
 - Procedura doboru AT do stanowiska
 - Zasady konfiguracji stanowiska pracy
 - Przygotowanie pierwszej linii IT do obsługi AT
 
-### Uzasadnienie:
+### Uzasadnienie
+
 Procedura usprawnień istnieje, ale brak operacyjnego standardu dotyczącego technologii wspomagających.
 
 ---

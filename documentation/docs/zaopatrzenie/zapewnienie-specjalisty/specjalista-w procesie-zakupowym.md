@@ -15,16 +15,20 @@ wersja_robocza: true
 ---
 
 ## 1. Zalecenie
+
 Organizacja zapewnia udział wykwalifikowanego specjalisty ds. dostępności cyfrowej (wewnętrznego lub zewnętrznego) we wszystkich procesach zakupowych dotyczących technologii i treści cyfrowych albo rozwiązań zawierających elementy cyfrowe.
 
 ## 2. Rekomendacje
+
 We wszystkich zakupach i przetargach dotyczących zakupów technologii i treści cyfrowych lub zawierających elementy technologii i treści cyfrowych należy zapewnić udział specjalisty ds. dostępności.
 Zaleca się, aby specjalista ds. dostępności cyfrowej był zaangażowany na wszystkich kluczowych etapach procesu zakupowego dotyczącego:
 - systemów teleinformatycznych,
 - stron internetowych i aplikacji mobilnych,
 - platform e-usług,
 - treści cyfrowych (np. dokumentów, e-learningu, multimediów).
-### 2.1 Rekomendowany zakres udziału specjalisty ds. dostępności:
+
+### 2.1 Rekomendowany zakres udziału specjalisty ds. dostępności
+
 1. **Etap planowania i analizy potrzeb**
 - określenie wymagań dotyczących dostępności zgodnie ze wskazaniami zawartymi w załączniku do Ustawy o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych i obowiązującymi przepisami,
 - wpisanie wymagań dostępności do opisu zamówienia,
@@ -53,6 +57,7 @@ Zaleca się, aby specjalista ds. dostępności cyfrowej był zaangażowany na ws
 - wskazywanie działań naprawczych i sposobów utrzymania dostępności.
 
 ### 2.2 Kompetencje specjalisty ds. dostępności cyfrowej
+
 Organizacja określa minimalne kompetencje specjalisty ds. dostępności cyfrowej.
 
 **Kompetencje merytoryczne**
@@ -79,6 +84,7 @@ W przypadku trudnych technologicznie zamówień lub dużej skali projektu, organ
 - Warto uwzględnić udział specjalisty w budżecie i harmonogramie prac, tak aby jego praca była naprawdę pomocna, a nie tylko formalnością.
 
 ## 3. Uzasadnienie
+
 Udział specjalisty ds. dostępności cyfrowej w procesie zakupowym:
 - minimalizuje ryzyko nabycia rozwiązań niedostępnych, których poprawa po wdrożeniu jest kosztowna lub niemożliwa,
 - zwiększa zgodność zamówień z obowiązującymi przepisami prawa,
@@ -91,16 +97,19 @@ Wczesne uwzględnienie dostępności w zamówieniach publicznych jest znacznie t
 Udział specjalisty ds. dostępności cyfrowej już na etapie planowania i realizacji zakupów technologii i treści cyfrowych pozwala uniknąć błędów projektowych, które później mogą prowadzić do naruszeń standardów dostępności (np. WCAG) lub ustawowych obowiązków w tym zakresie. Obecność takiej osoby od początku zapewnia, że wymagania dotyczące dostępności będą uwzględnione na każdym etapie, co zmniejsza ryzyko kosztownych poprawek i problemów prawnych w przyszłości.
 
 ## 4. Podstawy prawne
+
 - Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych
 - Ustawa z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami
 - Prawo zamówień publicznych
 
 ## 5. Źródła i opracowania
+
 - [Wytyczne WCAG publikowane przez World Wide Web Consortium (W3C)](https://www.w3.org/Translations/WCAG21-pl/)
 - [Rekomendacje dotyczące zamówień publicznych na systemy informatyczne](https://www.gov.pl/web/uzp/rekomendacje-dotyczace-zamowien-publicznych-na-systemy-informatyczne)
 - [Jak dbać o dostępność cyfrową w umowach i zamówieniach publicznych?](https://www.gov.pl/web/dostepnosc-cyfrowa/jak-dbac-o-dostepnosc-cyfrowa-w-umowach-i-zamowieniach-publicznych)
 - [Kto, za co odpowiada w zakresie dostępności cyfrowej](https://www.gov.pl/web/dostepnosc-cyfrowa/kto-za-co-odpowiada-w-zakresie-dostepnosci-cyfrowej?utm_source=chatgpt.com)
 
 ## Załączniki
+
 _Brak załączników._
 

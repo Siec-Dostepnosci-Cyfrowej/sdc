@@ -202,6 +202,7 @@ Spójny sposób przyjmowania, rozpoznawania i obsługi spraw pozwala połączyć
 Zalecenie „Przetwarzanie i obsługa problemów z dostępnością cyfrową” w wymiarze Cykl życia TIK dotyczy organizowania działań prowadzących do usuwania rozpoznanych problemów w rozwiązaniach cyfrowych. Niniejsze zalecenie koncentruje się na obsłudze spraw użytkowników oraz zapewnieniu im dostępu; rozpoznany podczas tej obsługi problem wymagający zmiany rozwiązania jest przekazywany do dalszego przetwarzania zgodnie z zasadami określonymi w tamtym zaleceniu.
 
 ---
+
 ## 7. Załączniki
 
 - [Karta zgłoszenia problemu dostępności cyfrowej](karta-zgloszenia-problemu-dostepnosci-cyfrowej.md)
