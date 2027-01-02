@@ -126,6 +126,9 @@ Serwis to przede wszystkim treść — 99% zmian to pliki Markdown w `documentat
 - **Szablony:** nowe zalecenie zaczynaj od `documentation/szablon-zalecenia.md`;
   zgłoszenia zaleceń idą przez `.github/ISSUE_TEMPLATE/zalecenie-szablon.md`.
   Nie zmieniaj słów kluczowych metryczki po lewej stronie dwukropka.
+- **Cel zalecenia:** formułuj jako oznajmienie, a nie zdanie ani imiesłowowy
+  równoważnik zdania (oznajmienie to wypowiedzenie niebędące zdaniem, np. tytuł;
+  taką formę przyjęto w dokumencie końcowym).
 - **Front matter** (obowiązkowy w każdym dokumencie):
 
   ```yaml
