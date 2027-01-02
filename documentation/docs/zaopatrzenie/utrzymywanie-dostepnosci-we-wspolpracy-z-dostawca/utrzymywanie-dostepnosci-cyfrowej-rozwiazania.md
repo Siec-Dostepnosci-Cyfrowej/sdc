@@ -4,19 +4,20 @@ title: Utrzymywanie dostępności cyfrowej we współpracy z dostawcą
 description: Zalecenie przedstawia zasady współpracy z dostawcą służące utrzymywaniu dostępności cyfrowej nabytych rozwiązań podczas ich użytkowania, serwisowania, aktualizowania i rozwoju.
 sidebar_label: Zalecenie
 sidebar_position: 0
-tags: [zaopatrzenie, dostępność cyfrowa, utrzymanie, dostawcy]
+keywords: [zaopatrzenie, dostępność cyfrowa, utrzymanie rozwiązania cyfrowego, współpraca z dostawcą]
+tags: [zaopatrzenie, dostępność cyfrowa, utrzymanie rozwiązania cyfrowego, współpraca z dostawcą]
 opracowanie: Stefan Wajda
-ostatnia_aktualizacja: 28 października 2026 r.
+ostatnia_aktualizacja: 2 stycznia 2027 r.
 wersja_robocza: true
 ---
 
 ## 1. Cel zalecenia
 
-Zachowanie dostępności cyfrowej nabytych rozwiązań podczas ich utrzymywania, aktualizowania i rozwoju realizowanego we współpracy z dostawcą oraz skuteczne rozwiązywanie problemów dostępności ujawnianych w okresie użytkowania.
+Zalecenie pomaga zachować dostępność cyfrową nabytych rozwiązań podczas ich utrzymywania, aktualizowania i rozwoju we współpracy z dostawcą. Pomaga też skutecznie rozwiązywać problemy dostępności ujawniane w okresie użytkowania.
 
 ## 2. Zalecenie
 
-Organizacja utrzymuje dostępność cyfrową nabytych rozwiązań we współpracy z dostawcami odpowiedzialnymi za ich serwisowanie, aktualizowanie lub rozwój. Kontroluje wpływ wykonywanych prac na dostępność, egzekwuje uzgodnione zobowiązania oraz wykorzystuje wyniki ocen i zgłoszenia problemów do podejmowania działań służących zachowaniu i przywracaniu wymaganej dostępności.
+Organizacja utrzymuje dostępność cyfrową nabytych rozwiązań we współpracy z dostawcami odpowiedzialnymi za ich serwisowanie, aktualizowanie lub rozwój. Kontroluje wpływ wykonywanych prac na dostępność i egzekwuje uzgodnione zobowiązania. Wykorzystuje wyniki ocen i zgłoszenia problemów, aby zachować i przywracać wymaganą dostępność.
 
 ## 3. Rekomendacje
 
@@ -42,7 +43,7 @@ Organizacja rozróżnia problem dotyczący zobowiązań dostawcy od problemów w
 
 ### 3.4. Ustalanie priorytetów i działań ograniczających skutki problemów
 
-Organizacja ocenia znaczenie zgłoszonych niezgodności z uwzględnieniem wpływu na możliwość wykonywania zadań przez użytkowników, skali problemu, dostępnych sposobów jego obejścia oraz ryzyka związanego z dalszym użytkowaniem rozwiązania.
+Organizacja ocenia znaczenie zgłoszonych problemów. Uwzględnia wpływ na możliwość wykonywania zadań przez użytkowników, skalę problemu, dostępne sposoby jego obejścia oraz ryzyko związane z dalszym użytkowaniem rozwiązania.
 
 Na tej podstawie uzgadnia z dostawcą priorytety i terminy działań wynikające z umowy, a w razie potrzeby także rozwiązania tymczasowe ograniczające skutki problemu. Zastosowanie obejścia lub alternatywnego sposobu dostępu nie oznacza usunięcia niezgodności ani automatycznie nie zwalnia dostawcy z uzgodnionych zobowiązań.
 
@@ -66,7 +67,7 @@ W przypadku niewykonywania zobowiązań podejmuje działania przewidziane w umow
 
 ### 3.8. Zapewnienie ciągłości utrzymania dostępności
 
-Organizacja uwzględnia ryzyko utraty dostępu do wiedzy, dokumentacji, narzędzi lub wsparcia potrzebnych do utrzymywania dostępności rozwiązania, w szczególności przy zmianie dostawcy, zakończeniu umowy albo przekazaniu utrzymania innemu zespołowi.
+Organizacja uwzględnia ryzyko utraty dostępu do wiedzy, dokumentacji, narzędzi lub wsparcia potrzebnych do utrzymywania dostępności rozwiązania. Dotyczy to w szczególności zmiany dostawcy, zakończenia umowy albo przekazania utrzymania innemu zespołowi.
 
 Zapewnia przekazanie dostępnej dokumentacji, informacji o znanych niezgodnościach, historii działań naprawczych, istotnych konfiguracjach i sposobach weryfikowania dostępności, w zakresie wynikającym z uzgodnionych zobowiązań. Wykorzystuje te informacje do zachowania ciągłości obsługi problemów i dalszego rozwoju rozwiązania.
 
@@ -91,16 +92,17 @@ Wskazane przepisy nie ustanawiają jednej uniwersalnej procedury współpracy z 
 
 ## 6. Źródła i opracowania
 
-- PN-ETSI EN 301 549, *Wymagania dostępności produktów i usług ICT* — jako wzorzec określania i oceniania wymagań odpowiednich do rozwiązania.
-- W3C Web Accessibility Initiative, *Planning and Managing Web Accessibility* — jako materiał dotyczący organizowania i utrzymywania dostępności.
+- [PN-ETSI EN 301 549 V3.2.1:2021](https://sklep.pkn.pl/pn-etsi-en-301-549-v3-2-1-2021-09p.html), *Wymagania dostępności produktów i usług ICT* — jako wzorzec określania i oceniania wymagań odpowiednich do rozwiązania.
+- W3C Web Accessibility Initiative, [*Planning and Managing Web Accessibility*](https://www.w3.org/WAI/planning-and-managing/) — jako materiał dotyczący organizowania i utrzymywania dostępności.
 
 ## 7. Powiązania między dokumentami
 
-- **Dostępność cyfrowa w polityce zakupowej** — określanie zasad obejmujących również utrzymanie i rozwój nabytych rozwiązań.
-- **Stosowanie klauzul umownych dotyczących zapewniania i utrzymywania dostępności cyfrowej produktów cyfrowych** — ustanawianie zobowiązań dostawcy oraz mechanizmów ich egzekwowania.
-- **Raportowanie zamawiającemu stopnia zgodności rozwiązania z wymaganiami dostępności cyfrowej** — aktualizowanie informacji o stopniu spełnienia wymagań i podstawach oceny.
-- **Oświadczenie dostawcy o zgodności rozwiązania cyfrowego z wymaganiami dostępności** — aktualizowanie deklarowanej zgodności w związku ze zmianami rozwiązania.
-- **Odbiór rozwiązań cyfrowych pod kątem dostępności cyfrowej** — wykorzystywanie dokumentacji i ustaleń przekazanych podczas odbioru w dalszej współpracy.
+- [**Dostępność cyfrowa w polityce zakupowej**](../polityka-zakupowa/dostepnosc-cyfrowa-w-polityce-zakupowej) — określanie zasad obejmujących również utrzymanie i rozwój nabytych rozwiązań.
+- [**Stosowanie klauzul umownych dotyczących zapewnienia i utrzymania dostępności cyfrowej produktów cyfrowych**](../klauzule-umowne/klauzule-umowne-zalecenie) — ustanawianie zobowiązań dostawcy oraz mechanizmów ich egzekwowania.
+- [**Raportowanie zamawiającemu stopnia zgodności rozwiązania z wymaganiami dostępności cyfrowej**](../raportowanie-stopnia-zgodnosci-rozwiazania/raportowanie-stopnia-zgodnosci-rozwiazania) — aktualizowanie informacji o stopniu spełnienia wymagań i podstawach oceny.
+- [**Oświadczenie dostawcy o zgodności rozwiązania cyfrowego z wymaganiami dostępności**](../oswiadczenie-o-zgodnosci/oswiadczenie-o-zgodnosci-z-wymaganiami-dostepnosci) — aktualizowanie deklarowanej zgodności w związku ze zmianami rozwiązania.
+- [**Odbiór rozwiązań cyfrowych pod kątem dostępności cyfrowej**](../odbior-rozwiazan-cyfrowych/odbior-rozwiazan-cyfrowych) — wykorzystywanie dokumentacji i ustaleń przekazanych podczas odbioru w dalszej współpracy.
+- [**Dokumentacja dostępności rozwiązania cyfrowego**](../odbior-rozwiazan-cyfrowych/dokumentacja-dostepnosci-rozwiazania-cyfrowego) — utrzymywanie dokumentacji dostępności i wykorzystywanie jej w dalszej współpracy, zgodnie z pkt 3.6.
 
 ## 8. Załączniki
 
