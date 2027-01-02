@@ -107,6 +107,17 @@ jobs:
           private-key: ${{ secrets.SDC_BOT_PRIVATE_KEY }}
           permission-contents: write
 
+      # Committerem ma być bot aplikacji (zamiast github-actions[bot]); autorem zostaje
+      # osoba, która uruchomiła workflow (domyślne zachowanie akcji).
+      - name: Resolve app bot identity
+        id: bot
+        env:
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          echo "id=${id}" >> "$GITHUB_OUTPUT"
+
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -126,6 +137,8 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           commit_message: "chore: pre-render Mermaid diagrams [skip ci]"
+          commit_user_email: ${{ steps.bot.outputs.id }}+${{ steps.app-token.outputs.app-slug }}[bot]@users.noreply.github.com
+          commit_user_name: ${{ steps.app-token.outputs.app-slug }}[bot]
           file_pattern: ${{ env.MERMAID_OUTPUT_DIR }}/**
 
       - name: Report skipped diagram commit
