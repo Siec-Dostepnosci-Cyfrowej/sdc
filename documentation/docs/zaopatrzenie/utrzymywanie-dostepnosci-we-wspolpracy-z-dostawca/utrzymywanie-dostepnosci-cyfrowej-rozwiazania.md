@@ -98,9 +98,9 @@ Wskazane przepisy nie ustanawiają jednej uniwersalnej procedury współpracy z 
 
 - [**Dostępność cyfrowa w polityce zakupowej**](../polityka-zakupowa/dostepnosc-cyfrowa-w-polityce-zakupowej) — określanie zasad obejmujących również utrzymanie i rozwój nabytych rozwiązań.
 - [**Stosowanie klauzul umownych dotyczących zapewnienia i utrzymania dostępności cyfrowej produktów cyfrowych**](../klauzule-umowne/klauzule-umowne-zalecenie) — ustanawianie zobowiązań dostawcy oraz mechanizmów ich egzekwowania.
-- [**Raportowanie zamawiającemu stopnia zgodności rozwiązania z wymaganiami dostępności cyfrowej**](../raportowanie-stopnia-zgodnosci-rozwiazania/raportowanie-stopnia-zgodnosci-rozwiazania) — aktualizowanie informacji o stopniu spełnienia wymagań i podstawach oceny.
+- [**Raportowanie zamawiającemu stopnia zgodności rozwiązania z wymaganiami dostępności cyfrowej**](../raportowanie-stopnia-zgodnosci-rozwiazania) — aktualizowanie informacji o stopniu spełnienia wymagań i podstawach oceny.
 - [**Oświadczenie dostawcy o zgodności rozwiązania cyfrowego z wymaganiami dostępności**](../oswiadczenie-o-zgodnosci/oswiadczenie-o-zgodnosci-z-wymaganiami-dostepnosci) — aktualizowanie deklarowanej zgodności w związku ze zmianami rozwiązania.
-- [**Odbiór rozwiązań cyfrowych pod kątem dostępności cyfrowej**](../odbior-rozwiazan-cyfrowych/odbior-rozwiazan-cyfrowych) — wykorzystywanie dokumentacji i ustaleń przekazanych podczas odbioru w dalszej współpracy.
+- [**Odbiór rozwiązań cyfrowych pod kątem dostępności cyfrowej**](../odbior-rozwiazan-cyfrowych) — wykorzystywanie dokumentacji i ustaleń przekazanych podczas odbioru w dalszej współpracy.
 - [**Dokumentacja dostępności rozwiązania cyfrowego**](../odbior-rozwiazan-cyfrowych/dokumentacja-dostepnosci-rozwiazania-cyfrowego) — utrzymywanie dokumentacji dostępności i wykorzystywanie jej w dalszej współpracy, zgodnie z pkt 3.6.
 
 ## 8. Załączniki
