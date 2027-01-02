@@ -1,222 +1,239 @@
 ---
 id: karta-przegladu-i-aktualizacji-deklaracji-dostepnosci
 title: Karta przeglądu i aktualizacji deklaracji dostępności
-description: Narzędzie do dokumentowania podstaw, przebiegu i wyniku przeglądu deklaracji dostępności oraz jej aktualizacji.
-sidebar_label: Karta przeglądu i aktualizacji
-sidebar_position: 3
-keywords: [deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, dokumentowanie przeglądu]
-tags: [deklaracja dostępności, przegląd deklaracji, aktualizacja deklaracji, dokumentowanie przeglądu]
-opracowanie: Stefan Wajda
-wspolpraca: Tomasz Szymczak, Damian Żłobicki
-data_zgloszenia: 9 lipca 2026 r.
-ostatnia_aktualizacja: 1 października 2026 r.
+description: Wzór zapisu podstaw i wyników sporządzenia, przeglądu oraz aktualizacji deklaracji dostępności.
+sidebar_label: Karta przeglądu
+sidebar_position: 4
+tags: [deklaracja dostępności, dokumentowanie, przegląd deklaracji, aktualizacja deklaracji]
+opracowanie: Tomasz Szymczak, Stefan Wajda, Damian Żłobicki 
+data_zgloszenia: 4 listopada 2025 r.
+ostatnia_aktualizacja: 25 grudnia 2026 r.
 wersja_robocza: true
 ---
 
-## Cel dokumentu
+:::info O załączniku
+**Dokumentowanie wyniku przeglądu i aktualizacji**\
+Załącznik Z2 do Opracowania zalecenia 22: Przegląd i aktualizacja deklaracji dostępności cyfrowej.
+:::
 
-Karta służy do udokumentowania podstaw, przebiegu i wyniku przeglądu oraz aktualizacji deklaracji dostępności.
 
-W Karcie nie powiela się informacji i materiałów utrzymywanych w dokumentacji, repozytoriach lub innych narzędziach organizacji. Wystarczające jest ich jednoznaczne wskazanie.
+## Cel i sposób stosowania
 
-# Karta przeglądu i aktualizacji deklaracji dostępności
+Karta służy udokumentowaniu pierwszego sporządzenia deklaracji, przeglądu i aktualizacji oraz rozstrzygnięć podejmowanych w związku ze zdarzeniami. Umożliwia odtworzenie przesłanki, zakresu, podstaw, wyniku i rzeczywiście wykonanych czynności.
 
-## 1. Identyfikacja procesu
+Karta jest wzorem do wykorzystania lub adaptacji, a nie odrębnym obowiązkowym dokumentem. Organizacja może zachować równoważne informacje w istniejących zapisach, np. systemie zadań, rejestrze zmian, platformie dokumentowania ocen lub historii publikacji. Wpisy mogą wskazywać źródła, zamiast powtarzać raporty i wyniki. Wspólny zapis dla kilku deklaracji identyfikuje wynik i rezultat publikacji każdej z nich.
 
-| Informacja | Dane |
+Karta nie jest deklaracją dostępności i nie stanowi nowego wzoru ustawowego. Pola i oznaczenia w niej zawarte są przeznaczone do użytku wewnętrznego.
+
+Zasady przebiegu określa załącznik [Z1. Organizowanie przeglądu i aktualizacji deklaracji dostępności](./organizowanie-przegladu-i-aktualizacji-deklaracji-dostepnosci.md). Kontrolę wspiera załącznik [Z3. Lista kontrolna przeglądu i publikacji deklaracji dostępności](./lista-kontrolna-przegladu-deklaracji-dostepnosci.md), a sposób wskazywania podstaw wyjaśnia załącznik [Z4. Zasady dokumentowania podstaw deklaracji dostępności](./zasady-dokumentowania-podstaw-deklaracji-dostepnosci.md).
+
+---
+
+## Wzór karty
+
+### 1. Identyfikacja
+
+| Informacja | Zapis |
 | --- | --- |
-| Strona internetowa lub aplikacja mobilna | |
-| Adres strony lub identyfikacja aplikacji | |
-| Data rozpoczęcia procesu | |
-| Osoba odpowiedzialna za przeprowadzenie procesu | |
+| Podmiot publiczny | |
+| Identyfikator rozwiązania w ewidencji, jeżeli stosowany | |
+| Nazwa strony internetowej lub aplikacji mobilnej | |
+| Adres strony albo identyfikacja aplikacji i miejsce jej pobierania | |
+| Wersja rozwiązania, jeżeli istotna dla ustaleń | |
+| Wersja językowa deklaracji lub wykaz objętych wersji | |
+| Adres publicznej deklaracji, jeżeli istnieje | |
+| Identyfikator dotychczasowej wersji deklaracji lub odwołanie do archiwum | |
+| Identyfikator sprawy/karty, jeżeli stosowany | |
+| Osoba prowadząca proces | |
+| Data rozpoczęcia prac | |
 
-**Przyczyna rozpoczęcia procesu:**
+### 2. Przesłanka i zakres
 
-- ☐ coroczny przegląd deklaracji;
-- ☐ zmiana mogąca mieć wpływ na dostępność cyfrową.
+**Przesłanka** (można wskazać więcej niż jedną):
 
-**Jeżeli przyczyną jest zmiana, krótki opis lub wskazanie zmiany:**
+- [ ] Pierwsze sporządzenie deklaracji dla nowego rozwiązania.
+- [ ] Pierwsze sporządzenie deklaracji dla istniejącego rozwiązania, dla którego jej brakuje.
+- [ ] Coroczny przegląd i aktualizacja.
+- [ ] Zmiana rozwiązania mogąca mieć wpływ na dostępność cyfrową.
+- [ ] Inne zdarzenie dotyczące informacji w deklaracji lub sposobu jej udostępnienia.
+- [ ] Kwalifikacja zmiany, w której wykluczono możliwość wpływu na dostępność i inne informacje w deklaracji.
 
-...................................
+**Zdarzenie i data jego wystąpienia lub uzyskania informacji (jeżeli dotyczy):**
 
-## 2. Wiedza wykorzystana podczas przeglądu
+......................................................................................
 
-**Wykorzystane informacje i materiały:**
+**Podstawa kwalifikacji (np. opis zmiany, wynik sprawdzenia możliwego wpływu, zgłoszenie lub odwołanie do zapisu w systemie zmian):**
 
-- ☐ wyniki wcześniejszych ocen dostępności i zgodności;
-- ☐ wyniki bieżącego obserwowania stanu dostępności;
-- ☐ dokumentacja dostępności rozwiązania;
-- ☐ informacje otrzymane od wykonawcy, dostawcy lub podmiotu utrzymującego rozwiązanie;
-- ☐ informacje o zmianach rozwiązania;
-- ☐ informacje o rozpoznanych problemach dostępności;
-- ☐ informacje o usuniętych problemach i wynikach weryfikacji wykonanych zmian;
-- ☐ zgłoszenia lub skargi użytkowników;
-- ☐ wyniki kontroli, odbiorów lub innych działań;
-- ☐ inne informacje.
+......................................................................................
 
-**Wskazanie wykorzystanych ocen, dokumentów, wyników lub innych materiałów:**
+**Inne rozwiązania/deklaracje, których może dotyczyć zdarzenie, i sposób przekazania informacji:**
 
-...................................
+......................................................................................
 
-...................................
+**Zakres przeglądu:**
 
-## 3. Ocena wiedzy stanowiącej podstawę przeglądu
+- [ ] Pełny – cała deklaracja (wymagany przy corocznym przeglądzie).
+- [ ] Związany ze zdarzeniem – poniżej wskazano informacje i zależności objęte przeglądem.
+- [ ] Pierwsze sporządzenie – wszystkie wymagane informacje.
+- [ ] Wyłącznie kwalifikacja zdarzenia; nie zachodzi przesłanka dalszego przeglądu z tego powodu.
 
-**Czy posiadana wiedza jest aktualna w zakresie potrzebnym do zweryfikowania deklaracji?**
+Zakres i uzasadnienie (w tym zakres dotyczący statusu zgodności oraz powody ewentualnego rozszerzenia przeglądu):
 
-- ☐ tak;
-- ☐ nie — wymaga aktualizacji lub potwierdzenia.
+......................................................................................
 
-**Czy posiadana wiedza jest wystarczająco wiarygodna do zweryfikowania deklaracji?**
+Termin wynikający z przesłanki; przy zmianie objętej art. 11 – niezwłocznie, z odnotowaniem daty zdarzenia (termin lokalny służy organizacji prac, nie zastępuje wymogu prawnego):
 
-- ☐ tak;
-- ☐ nie — wymaga dodatkowej weryfikacji.
+......................................................................................
 
-**Czy posiadana wiedza jest wystarczająca do zweryfikowania informacji zawartych w deklaracji?**
+### 3. Podstawy informacji
 
-- ☐ tak;
-- ☐ nie — wymaga uzupełnienia.
+Wskazanie źródeł może mieć postać odnośnika lub identyfikatora pozwalającego odtworzyć odpowiednią wersję materiału. Zakres wierszy dostosowuje się do zakresu przeglądu.
 
-**Braki, wątpliwości lub rozbieżności wymagające wyjaśnienia:**
+| Informacja lub grupa informacji | Źródło ustaleń (wersja, data, odwołanie) | Przydatność, zakres i ograniczenia podstaw | Wynik weryfikacji podstaw |
+| --- | --- | --- | --- |
+| Status zgodności | | | |
+| Ograniczenia i bariery | | | |
+| Przyczyny niedostępności, w tym podstawy wyłączeń lub odstępstw, jeżeli dotyczą | | | |
+| Informacja o sposobie oceny i właściwych odnośnikach do publicznych podstaw | | | |
+| Identyfikacja rozwiązania, daty i języki | | | |
+| Dane kontaktowe, pomoc i sposoby dostępu | | | |
+| Pozostałe wymagane dane | | | |
 
-...................................
+Wynik weryfikacji podstaw: wystarczające; wymagają uzupełnienia/weryfikacji; nie dotyczy zakresu tego przeglądu z uzasadnieniem.
 
-...................................
+Przy wnioskowaniu o całościowym statusie organizacja wskazuje, dlaczego posiadana wiedza jest adekwatna do zakresu twierdzenia, w tym rozpoznane ograniczenia i zastosowane aktualne kryteria. Jeżeli korzysta z istniejącej syntezy stanu, podaje odwołanie do niej, nie sporządza drugiej syntezy wyłącznie na potrzeby karty.
 
-## 4. Dodatkowe informacje i oceny potrzebne do przeglądu
+### 4. Uzupełnienia i kwestie otwarte
 
-**Czy uzupełnienie wiedzy było potrzebne?**
+Wypełnia się, jeżeli stwierdzono brak, nieaktualność albo sprzeczność podstaw. Wskazuje się także kwestie, których mimo podjętych działań nie rozstrzygnięto.
 
-- ☐ nie;
-- ☐ tak.
+| Brak lub rozbieżność i jej znaczenie dla deklaracji | Potrzebne działanie i osoba odpowiedzialna | Termin / pilność | Wykonanie, wynik i odwołanie do podstawy | Kwestia rozstrzygnięta? |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
-**Jeżeli tak, czego wymagało uzupełnienie wiedzy?**
+Data przekazania nierozstrzygniętej kwestii do osoby mogącej zapewnić zasoby lub decyzję oraz dalsze ustalenia:
 
-- ☐ potwierdzenia aktualności wcześniejszych ustaleń;
-- ☐ zweryfikowania informacji dotyczących określonego problemu lub wymagania;
-- ☐ sprawdzenia części rozwiązania, której dotyczyła zmiana;
-- ☐ wykonania dodatkowych testów;
-- ☐ przeprowadzenia oceny doraźnej;
-- ☐ uzyskania lub zweryfikowania informacji od wykonawcy, dostawcy lub podmiotu utrzymującego rozwiązanie;
-- ☐ wyjaśnienia rozbieżności między posiadanymi informacjami;
-- ☐ wykonania innych czynności.
+......................................................................................
 
-**Zakres potrzebnego uzupełnienia:**
+Korekta informacji niezależnych od otwartej kwestii wykonana w odpowiednim czasie (jeżeli możliwa i potrzebna):
 
-...................................
+......................................................................................
 
-**Wskazanie wykonanych ocen, testów lub innych czynności oraz uzyskanych wyników:**
+Brak podstaw nie stanowi dodatkowego statusu zgodności. Nie uznaje się przeglądu z nierozstrzygniętymi istotnymi twierdzeniami za skutecznie zakończony. Nie zatrzymuje się z tego powodu możliwych niezależnych korekt ani nie uznaje przekroczenia terminu za dopuszczalne.
 
-...................................
+### 5. Wynik merytoryczny przeglądu lub pierwszego sporządzenia
 
-...................................
+| Informacja objęta przeglądem | Potwierdzona / do zmiany / nierozstrzygnięta | Ustalenie i uzasadnienie lub odwołanie do wyniku | Działanie dotyczące deklaracji |
+| --- | --- | --- | --- |
+| | | | |
 
-**Czy po uzupełnieniu wiedza jest wystarczająca do przeprowadzenia przeglądu?**
+Wynik syntetyczny (przy pierwszym sporządzeniu stosuje się odpowiednio; potrzebne zmiany i kwestie nierozstrzygnięte mogą współwystępować):
 
-- ☐ tak;
-- ☐ nie.
+- [ ] Wszystkie sprawdzane informacje merytoryczne zostały potwierdzone.
+- [ ] Ustalono potrzebne zmiany lub uzupełnienia informacji.
+- [ ] Co najmniej jedna istotna informacja pozostaje nierozstrzygnięta.
+- [ ] Nie przeprowadzano merytorycznego przeglądu – udokumentowano wyłącznie kwalifikację zdarzenia.
 
-**Jeżeli nie, wskazanie ograniczeń wpływających na możliwość zweryfikowania deklaracji:**
+Nieprawidłowości formy, dostępności cyfrowej lub udostępnienia wykryte podczas przeglądu (jeżeli wystąpiły):
 
-...................................
+......................................................................................
 
-## 5. Porównanie wiedzy z deklaracją
+Data faktycznego wykonania przeglądu w określonym zakresie, jeżeli został ukończony (wartość będąca podstawą pola `a11y-data-przeglad` zgodnie z warunkami 2.0; nie oznacza daty publikacji):
 
-**Zakres porównania:**
+......................................................................................
 
-- ☐ cała deklaracja — coroczny przegląd;
-- ☐ informacje, na które mogła mieć wpływ zmiana;
-- ☐ zakres rozszerzony w wyniku ustaleń dokonanych podczas procesu.
+### 6. Rozstrzygnięcie dotyczące aktualizacji
 
-**Wynik porównania:**
+Wynik merytoryczny z pkt 5 nie przesądza samodzielnie o obowiązku aktualizacji. Zaznaczenie wyniku „potwierdzone” nie wyklucza aktualizacji. Można wskazać więcej niż jedną przesłankę wymaganej aktualizacji i jednocześnie wskazać potrzebę działań uzupełniających. Rozstrzygnięcie o braku potrzeby aktualizacji nie może zastępować obowiązku wynikającego z innej zaznaczonej przesłanki.
 
-- ☐ deklaracja odpowiada aktualnej i wiarygodnej wiedzy;
-- ☐ deklaracja wymaga zmiany.
+- [ ] Sporządzenie i publikacja pierwszej deklaracji.
+- [ ] Wymagana aktualizacja po corocznym przeglądzie.
+- [ ] Wymagana niezwłoczna aktualizacja po zmianie mogącej mieć wpływ na dostępność cyfrową.
+- [ ] Aktualizacja informacji lub korekta udostępnienia w związku z innym zdarzeniem.
+- [ ] Brak potrzeby dodatkowej aktualizacji – inne zdarzenie lub zmiana zakwalifikowana jako niemogąca mieć wpływu na dostępność ani inne informacje; nie zachodzi odrębny obowiązek aktualizacji.
+- [ ] Działania uzupełniające w celu rozstrzygnięcia istotnych informacji; proces pozostaje otwarty (nie zastępuje wymaganej aktualizacji).
 
-**Informacje wymagające zmiany:**
+Zakres aktualizacji albo uzasadnienie braku potrzeby aktualizacji, jeśli dopuszczalne:
 
-- ☐ status zgodności;
-- ☐ informacje o treściach lub funkcjach niedostępnych cyfrowo;
-- ☐ informacje o nowych problemach dostępności;
-- ☐ informacje o usuniętych problemach dostępności;
-- ☐ informacje o wyłączeniach;
-- ☐ informacje dotyczące nieproporcjonalnego obciążenia;
-- ☐ inne informacje wymagane w deklaracji;
-- ☐ data przeglądu i aktualizacji.
+......................................................................................
 
-**Najważniejsze ustalenia wynikające z porównania:**
+W obu przypadkach objętych art. 11 aktualizacja obejmuje właściwe uaktualnienie informacji o dacie ostatniego rzeczywiście przeprowadzonego przeglądu (`a11y-data-przeglad` według warunków 2.0) nawet przy potwierdzonych informacjach merytorycznych. Wewnętrzny zapis bez publicznej aktualizacji nie wystarcza.
 
-...................................
+### 7. Przygotowanie, zatwierdzenie, publikacja i sprawdzenie
 
-...................................
+| Informacja | Zapis / odwołanie |
+| --- | --- |
+| Identyfikator przygotowanej i zatwierdzonej wersji deklaracji | |
+| Osoba/osoby weryfikujące, data i wynik kontroli treści, formy i dostępności | |
+| Aktualna wersja warunków technicznych wykorzystana do kontroli, data sprawdzenia | |
+| Wynik Z3 lub równoważnego sprawdzenia | |
+| Osoba zatwierdzająca i data zatwierdzenia | |
+| Data faktycznej publikacji lub korekty udostępnienia | |
+| Adres i wersja faktycznie opublikowana, wyniki dla odpowiednich wersji językowych | |
+| Osoba sprawdzająca po publikacji, data i wynik | |
+| Wykryte nieprawidłowości, korekta, rezultat ponownego sprawdzenia | |
 
-## 6. Wynik procesu i jego podstawa
+Jeżeli wymagane było opublikowanie kilku odpowiednich wersji, stan ich udostępnienia można zapisać osobno:
 
-### 6.1. Coroczny przegląd
+| Rozwiązanie / wersja językowa | Adres i wersja | Data publikacji | Potwierdzenie dostępności, osiągalności i powiązań | Korekta / ponowne sprawdzenie |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
-- ☐ deklaracja wymaga zmiany informacji wynikających z przeprowadzonego przeglądu;
-- ☐ nie stwierdzono potrzeby zmiany innych informacji; aktualizacji wymaga data przeglądu i aktualizacji deklaracji.
+### 8. Zakończenie i dalsze działania
 
-### 6.2. Reakcja na zmianę rozwiązania
+| Sprawdzenie | Wynik / odwołanie |
+| --- | --- |
+| Przegląd wykonany w potrzebnym zakresie, istotne informacje rozstrzygnięte | |
+| Wykonana wymagana publikacja lub uzasadniony brak odrębnej aktualizacji | |
+| Sprawdzony rezultat faktycznego udostępnienia | |
+| Zachowane podstawy i historia wersji | |
+| Ujawnione problemy przekazane do właściwych procesów | |
 
-- ☐ zmiana powoduje potrzebę aktualizacji deklaracji;
-- ☐ deklaracja nadal odpowiada aktualnej wiedzy; aktualizacja nie jest potrzebna.
+Wynik procesu:
 
-**Podstawa ustalonego wyniku:**
+- [ ] Skutecznie zakończony – sporządzono lub zaktualizowano i udostępniono wymaganą deklarację.
+- [ ] Skutecznie zakończony bez odrębnej aktualizacji – na podstawie uzasadnionego rozstrzygnięcia, jeżeli nie zachodzi obowiązek aktualizacji.
+- [ ] Niezakończony skutecznie – wymagane podstawy, rozstrzygnięcia, czynności lub publikacja pozostają otwarte.
 
-...................................
+Terminowość wykonania wymaganych czynności (nie mylić ze statusem zakończenia):
 
-...................................
+- [ ] W wymaganym czasie.
+- [ ] Po wymaganym terminie – odnotowano przyczynę i działania korygujące.
+- [ ] Obowiązek pozostaje niewykonany.
+- [ ] Nie dotyczy odrębnego obowiązku terminowego – kwalifikację uzasadniono w pkt 2 i 6.
 
-**Wskazanie informacji, ocen lub innych materiałów stanowiących podstawę aktualizacji deklaracji albo ustalenia, że aktualizacja nie jest potrzebna:**
+Data zamknięcia procesu, jeżeli skutecznie zakończony:
 
-...................................
+......................................................................................
 
-...................................
+Osoba potwierdzająca wynik:
 
-## 7. Aktualizacja i publikacja deklaracji
+......................................................................................
 
-**Czy przygotowano zaktualizowaną deklarację?**
+Dalsze zadania lub odwołania do właściwych procesów (np. oceny, naprawy, wsparcie, poprawa organizacji procesu, informacja o podjętej reakcji):
 
-- ☐ tak;
-- ☐ nie dotyczy.
+......................................................................................
 
-**Czy przeprowadzono weryfikację przygotowanej treści?**
+---
 
-- ☐ tak;
-- ☐ nie dotyczy.
+## Uproszczone dokumentowanie kwalifikacji zdarzenia
 
-**Data zatwierdzenia deklaracji:**
+Jeżeli istniejące zapisy pozwalają stwierdzić, że zmiana nie może oddziaływać na dostępność cyfrową ani na pozostałe informacje w deklaracji, wystarczające może być odnotowanie: identyfikacji zdarzenia i rozwiązania, podstawy kwalifikacji, wyniku, daty i osoby odpowiedzialnej. Nie jest potrzebne wypełnianie całej karty dla każdej takiej zmiany. W razie użycia karty wystarczają odpowiednie zapisy w pkt 1, 2, 6 i 8; pola dotyczące niewykonanego przeglądu, aktualizacji i kontroli publikacji oznacza się jako niemające zastosowania. Nie przypisuje się daty przeglądu do samej kwalifikacji.
 
-...................................
+W przypadku przeglądu objętego art. 11 uproszczenie formy zapisu nie usuwa obowiązku aktualizacji i sprawdzenia rezultatu publikacji. Zapis kwalifikacji zdarzenia nie jest zapisem wykonanego przeglądu.
 
-**Osoba lub rola zatwierdzająca:**
+---
 
-...................................
+## Przykład kluczowego rozstrzygnięcia po zmianie objętej art. 11
 
-**Data publikacji:**
+Przykład fikcyjny, ilustrujący sposób zapisania wyniku, a nie wzór deklaracji.
 
-...................................
+- Zdarzenie: 12 lutego zmieniono komponent menu. Zmiana mogła mieć wpływ na obsługę klawiaturą.
+- Zakres: menu i powiązane przejścia, ewentualny wpływ na całościowy status deklaracji.
+- Podstawa: wynik sprawdzenia po wdrożeniu oraz aktualna synteza stanu; odpowiednie wyniki potwierdziły dotychczasowe informacje.
+- Wynik merytoryczny: potwierdzenie, nie zmieniono statusu ani opisu ograniczeń.
+- Rozstrzygnięcie: aktualizacja wymagana na podstawie art. 11; właściwa informacja o faktycznym przeglądzie uaktualniona zgodnie z aktualnymi warunkami technicznymi.
+- Publikacja: 12 lutego udostępniono i sprawdzono właściwą wersję.
+- Zakończenie: skuteczne; podstawa i wynik możliwe do odtworzenia. Gdy przegląd nie obejmował całości deklaracji, pełny coroczny przegląd nadal pozostaje do realizacji w terminie.
 
-**Czy sprawdzono poprawność publikacji?**
-
-- ☐ tak;
-- ☐ nie dotyczy.
-
-**Wskazanie opublikowanej wersji deklaracji i dokumentacji procesu:**
-
-...................................
-
-## 8. Zakończenie procesu
-
-**Data zakończenia procesu:**
-
-...................................
-
-**Osoba odpowiedzialna za przeprowadzenie procesu:**
-
-...................................
-
-**Uwagi:**
-
-...................................
+---

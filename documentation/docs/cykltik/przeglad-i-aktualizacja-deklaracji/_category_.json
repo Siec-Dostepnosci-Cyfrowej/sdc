@@ -1,8 +1,8 @@
 {
   "label": "Przegląd i aktualizacja deklaracji",
-  "position": 6,
+  "position": 5,
   "link": {
     "type": "generated-index",
-    "description": "Aktualna i wiarygodna deklaracja dostępności wymaga systematycznego przeglądu oraz reagowania na zmiany strony internetowej lub aplikacji mobilnej mogące wpływać na dostępność cyfrową. Pakiet przedstawia zasady przeglądu i aktualizacji deklaracji na podstawie aktualnej i udokumentowanej wiedzy o stanie dostępności i zgodności oraz określa sposób reagowania na zmiany rozwiązania, dokumentowania podstaw ustaleń i organizacji odpowiedzialności. Pomaga organizacji zapewnić, aby informacje publikowane w deklaracji odpowiadały aktualnej wiedzy o dostępności rozwiązania, a sama deklaracja była prawidłowo aktualizowana i publikowana."
+    "description": "Deklaracja dostępności dostarcza użytkownikom informacji o dostępności cyfrowej, ograniczeniach i sposobach uzyskania pomocy. Zalecenie przedstawia praktyki rzetelnego przeglądu i aktualizacji deklaracji w powiązaniu z cyklem życia strony internetowej lub aplikacji mobilnej. Ich stosowanie pomaga utrzymywać aktualne, wiarygodne i użyteczne informacje oraz sprawnie reagować na zmiany."
   }
 }
