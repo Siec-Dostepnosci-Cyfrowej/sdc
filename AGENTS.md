@@ -106,8 +106,14 @@ Pełny opis (nagłówek pliku, zakres, cykl życia): `documentation/todo/README.
   nie zawiera wersji `mmdc`.
 - **Test deploy** (`.github/workflows/test-deploy.yml`): każdy PR do `main` → `npm ci` + `npm run build`.
 - **Wymóg przeglądów** (`.github/workflows/blokuj-gdy-nie-ma-wymaganego-przegladu.yml`):
-  PR musi mieć **2 akceptacje** od recenzentów z twardej listy
-  (`zwiastunsw`, `redaktorbs`, `MKW2017`). PR-y Dependabota są zwolnione.
+  PR zmieniający pliki w `documentation/docs/` docelowo ma mieć **2 akceptacje**
+  od recenzentów z twardej listy (`zwiastunsw`, `redaktorbs`, `MKW2017`).
+  Check `Check for required reviews` jest tylko informacyjny: pokazuje ostrzeżenie
+  (warning), ale nie kończy się niepowodzeniem — czerwone checki w trakcie pracy
+  nad PR ukrywałyby prawdziwe błędy. Blokadę merge'a do czasu 2 akceptacji
+  zapewnia ruleset dla gałęzi `main` (ustawienie poza repozytorium), nie ten workflow.
+  Check pomija PR typu draft, PR-y techniczne (bez plików w `documentation/docs/`)
+  oraz PR-y Dependabota.
 - **Etykiety** (`.github/labeler.yml`): PR dostaje etykietę wymiaru na podstawie ścieżki
   `documentation/docs/<wymiar>/**`.
 - **Dependabot**: aktualizacje npm dla `/documentation`.
