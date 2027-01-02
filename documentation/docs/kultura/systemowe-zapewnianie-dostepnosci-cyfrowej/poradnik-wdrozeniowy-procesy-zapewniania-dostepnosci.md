@@ -110,7 +110,7 @@ Wspólne sprawy rozpatrywane są z udziałem uczestników odpowiedzialnych za po
 
 Organizacja rozpoznaje zadania, procesy, treści, usługi i rozwiązania cyfrowe mające znaczenie dla odbiorców zewnętrznych oraz pracowników. Ustala związane z nimi potrzeby, mające zastosowanie wymagania, odpowiedzialność oraz zakres własnego wpływu.
 
-Pomocny jest załącznik [Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md). Opisuje dziesięć głównych obszarów procesowych, wskazuje zależności między nimi i zawiera kartę analizy zadania lub procesu. Obszary te służą rozpoznaniu pełnego zakresu działalności, a nie ustanawianiu dziesięciu odrębnych procesów lub komórek.
+Pomocny jest załącznik [Dostępność cyfrowa w procesach organizacji](./dostepnosc-cyfrowa-w-procesach-organizacji.md). Opisuje dziesięć głównych obszarów procesowych, wskazuje zależności między nimi i zawiera kartę analizy zadania lub procesu. Obszary te służą rozpoznaniu pełnego zakresu działalności, a nie ustanawianiu dziesięciu odrębnych procesów lub komórek.
 
 Punktem wyjścia są rzeczywiste zadania organizacji, a nie wyłącznie schemat organizacyjny czy lista opublikowanych witryn. Wykorzystuje się istniejące inwentaryzacje zasobów, opisy usług, zakresy zadań, dokumentację projektów, zamówień i zmian, informacje od użytkowników oraz pracowników.
 
@@ -134,7 +134,7 @@ Przykładowo, aby rozpoznać sposób publikowania dokumentów, organizacja anali
 
 ### 4.3. Rozpoznanie przyczyn luk i zależności
 
-Wyniki badań dostępności, zgłoszenia użytkowników, obserwacje wykonywania zadań, dokumentacja decyzji oraz ustalenia z przeglądów organizacja wykorzystuje do rozpoznania przyczyn niewystarczających rezultatów. Wskazówki dotyczące pozyskiwania i interpretowania tych informacji zawiera załącznik [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md).
+Wyniki badań dostępności, zgłoszenia użytkowników, obserwacje wykonywania zadań, dokumentacja decyzji oraz ustalenia z przeglądów organizacja wykorzystuje do rozpoznania przyczyn niewystarczających rezultatów. Wskazówki dotyczące pozyskiwania i interpretowania tych informacji zawiera załącznik [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md).
 
 Przyczyny nie zawsze występują w miejscu, w którym ujawnia się bariera.
 
@@ -149,7 +149,7 @@ W wyniku rozpoznania organizacja odróżnia problem jednostkowy od powtarzające
 
 ### 4.4. Wykorzystanie oceny dojrzałości, gdy odpowiada potrzebom
 
-Do rozpoznawania stopnia rozwinięcia, rzeczywistego stosowania i utrwalenia praktyk realizacji zalecenia nr 1 służy [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](MD-01-macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md). Obejmuje 14 praktyk w dziesięciu obszarach. Umożliwia także rozpoznawanie luk we współdziałaniu praktyk.
+Do rozpoznawania stopnia rozwinięcia, rzeczywistego stosowania i utrwalenia praktyk realizacji zalecenia nr 1 służy [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](./macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md). Obejmuje 14 praktyk w dziesięciu obszarach. Umożliwia także rozpoznawanie luk we współdziałaniu praktyk.
 
 Organizacja stosuje macierz w odpowiednim do potrzeb zakresie, odnotowuje zakres i ograniczenia diagnozy oraz ustalenia wynikające z rzeczywistych dowodów. Przykładowo w odniesieniu do problemów z publikowaniem dokumentów pomocne jest rozpatrzenie praktyk dotyczących jakości rezultatów, włączenia wymagań w zadania, odpowiedzialności, zapewniania zasobów, kwalifikacji i wsparcia oraz wykorzystania wyników sprawdzeń w decyzjach.
 
@@ -226,7 +226,7 @@ Ustalenia włącza się odpowiednio do istniejących standardów jakości, instr
 
 ### 6.2. Zapewnienie zasobów i warunków działania w potrzebnym czasie
 
-Osoby odpowiedzialne za wprowadzanie zmiany rozpoznają potrzeby związane z ludźmi i organizacją pracy, wiedzą i kwalifikacjami, środkami finansowymi, narzędziami, materiałami, środowiskiem pracy oraz czasem i dostępnością organizacyjną. Korzystają ze wskazówek zawartych w załączniku [Zapewnianie zasobów dla dostępności cyfrowej](zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md).
+Osoby odpowiedzialne za wprowadzanie zmiany rozpoznają potrzeby związane z ludźmi i organizacją pracy, wiedzą i kwalifikacjami, środkami finansowymi, narzędziami, materiałami, środowiskiem pracy oraz czasem i dostępnością organizacyjną. Korzystają ze wskazówek zawartych w załączniku [Zapewnianie zasobów dla dostępności cyfrowej](./zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md).
 
 Rozpoznane luki zasobowe przekładają na decyzje o zapewnieniu zasobów i warunków: wykorzystaniu zasobów własnych, reorganizacji pracy, współdzieleniu zasobów lub pozyskaniu pomocy zewnętrznej. Przykładowo organizacja nie musi nabywać specjalistycznego narzędzia badawczego dla każdej komórki, jeżeli zapewni odpowiedni, terminowy dostęp do wspólnego narzędzia lub wsparcia.
 
@@ -308,7 +308,7 @@ W odpowiednim zakresie ocenia:
 
 Wyniki odnoszą się do zakresu objętego oceną i dostępnych dowodów. Pojedynczy udany przypadek nie potwierdza jeszcze powtarzalności, a powtarzalne stosowanie praktyki nie przesądza o pełnej zgodności wszystkich rezultatów. W razie potrzeby organizacja uzupełnia ocenę skuteczności fakultatywną oceną dojrzałości wybranych praktyk z wykorzystaniem MD-01.
 
-Organizacja przekazuje ustalenia właściwym osobom decyzyjnym, wiąże decyzje z wykonaniem działań i sprawdzeniem ich rezultatów oraz zachowuje informacje o sprawach jeszcze nierozwiązanych. Wykorzystuje zwykłe mechanizmy kontroli, raportowania i przeglądów zarządczych, zgodnie ze wskazówkami załącznika [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md).
+Organizacja przekazuje ustalenia właściwym osobom decyzyjnym, wiąże decyzje z wykonaniem działań i sprawdzeniem ich rezultatów oraz zachowuje informacje o sprawach jeszcze nierozwiązanych. Wykorzystuje zwykłe mechanizmy kontroli, raportowania i przeglądów zarządczych, zgodnie ze wskazówkami załącznika [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md).
 
 ### 8.2. Utrwalanie sprawdzonych praktyk
 
@@ -432,12 +432,12 @@ Lista stanowi pomoc dla osób organizujących, wprowadzających i oceniających 
 
 Realizację zmian opisanych w poradniku wspierają:
 
-- [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md) – zalecenie nr 1 określające cel systemowego zapewniania dostępności oraz dziesięć grup proponowanych praktyk jej realizacji.
-- [Dostępność cyfrowa w procesach organizacji](opis-procesow-dostepnosc-cyfrowa.md) – opis dziesięciu głównych obszarów procesowych, ich zależności i narzędzie rozpoznawania zakresu oraz rzeczywistego przebiegu zadań.
-- [Zapewnianie zasobów dla dostępności cyfrowej](zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – wskazówki do rozpoznawania luk zasobowych, zapewniania i utrzymywania zasobów oraz sprawdzania skuteczności ich wykorzystania.
-- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – wskazówki do pozyskiwania i wykorzystywania informacji o stanie dostępności, zasięgu i skuteczności praktyk oraz fakultatywnego oceniania dojrzałości.
-- [W3C, Model dojrzałości dostępności – tłumaczenie nieoficjalne](model-dojrzalosci-dostepnosci.md) – ramy metodyczne oceniania dojrzałości organizacyjnej według AMM.
-- [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](MD-01-macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md) – dobrowolne narzędzie wspierające diagnozę stopnia rozwoju, stosowania i utrwalania praktyk realizacji zalecenia nr 1.
+- [Systemowe zapewnianie dostępności cyfrowej](./systemowe-zapewnianie-dostepnosci-cyfrowej.md) – zalecenie nr 1 określające cel systemowego zapewniania dostępności oraz dziesięć grup proponowanych praktyk jej realizacji.
+- [Dostępność cyfrowa w procesach organizacji](./dostepnosc-cyfrowa-w-procesach-organizacji.md) – opis dziesięciu głównych obszarów procesowych, ich zależności i narzędzie rozpoznawania zakresu oraz rzeczywistego przebiegu zadań.
+- [Zapewnianie zasobów dla dostępności cyfrowej](./zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – wskazówki do rozpoznawania luk zasobowych, zapewniania i utrzymywania zasobów oraz sprawdzania skuteczności ich wykorzystania.
+- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – wskazówki do pozyskiwania i wykorzystywania informacji o stanie dostępności, zasięgu i skuteczności praktyk oraz fakultatywnego oceniania dojrzałości.
+- [W3C, Model dojrzałości dostępności – tłumaczenie nieoficjalne](./model-dojrzalosci-dostepnosci.md) – ramy metodyczne oceniania dojrzałości organizacyjnej według AMM.
+- [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](./macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md) – dobrowolne narzędzie wspierające diagnozę stopnia rozwoju, stosowania i utrwalania praktyk realizacji zalecenia nr 1.
 
 Zalecenia nr 2–8 w wymiarze „Zarządzanie i kultura organizacyjna” rozwijają praktyki kształtowania kultury organizacyjnej, ustanawiania polityki, koordynacji, określania ról i odpowiedzialności, podejmowania decyzji, planowania zmian oraz wspierania współdziałania jednostek i podmiotów. Organizacja wykorzystuje ich rezultaty podczas przygotowywania, wprowadzania i utrwalania zmian.
 

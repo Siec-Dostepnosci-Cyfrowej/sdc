@@ -26,7 +26,7 @@ Opis służy do:
 - rozpoznawania zależności między uczestnikami działań, w tym przekazywanych wymagań, informacji i rezultatów;
 - ustalania faktycznego zasięgu stosowania właściwych praktyk oraz rozpoznawania pominięć i niespójności.
 
-Dokument ma charakter analityczny. Pomaga organizacji rozpoznać, **gdzie w jej działalności powstają właściwości dostępności cyfrowej i jakie powiązania mają znaczenie dla ich osiągania i utrzymywania**. Sposób przygotowywania, wprowadzania i utrwalania zmian rozwija [poradnik wdrożeniowy](poradnik-wlaczanie-dostepnosci-cyfrowej-w-procesy-organizacji.md).
+Dokument ma charakter analityczny. Pomaga organizacji rozpoznać, **gdzie w jej działalności powstają właściwości dostępności cyfrowej i jakie powiązania mają znaczenie dla ich osiągania i utrzymywania**. Sposób przygotowywania, wprowadzania i utrwalania zmian rozwija [poradnik wdrożeniowy](./poradnik-wdrozeniowy-procesy-zapewniania-dostepnosci.md).
 
 Przedstawione obszary nie stanowią obowiązkowego katalogu odrębnych procesów ani projektu struktury organizacyjnej. Organizacja odnosi je do własnych zadań, procesów, podziału odpowiedzialności i sposobu działania. Nie zakłada się ustanawiania dziesięciu odrębnych procesów ani równoległego systemu zarządzania dostępnością cyfrową.
 
@@ -424,15 +424,15 @@ Analiza służy zarządzaniu rzeczywistym zakresem działania i rozpoznawaniu po
 
 ## 7. Powiązane materiały
 
-Niniejszy opis rozwija [zalecenie nr 1. Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md), zwłaszcza w zakresie rozpoznawania i kontrolowania zasięgu, włączania wymagań dostępności w zarządzanie i wykonywanie zadań oraz zapewniania odpowiedzialności i spójnego współdziałania.
+Niniejszy opis rozwija [zalecenie nr 1. Systemowe zapewnianie dostępności cyfrowej](./systemowe-zapewnianie-dostepnosci-cyfrowej.md), zwłaszcza w zakresie rozpoznawania i kontrolowania zasięgu, włączania wymagań dostępności w zarządzanie i wykonywanie zadań oraz zapewniania odpowiedzialności i spójnego współdziałania.
 
 Uzupełniają go pozostałe materiały wspierające realizację zalecenia:
 
-- [Zapewnianie zasobów dla dostępności cyfrowej](zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – rozpoznawanie potrzeb i zapewnianie zasobów oraz sprawdzanie skuteczności ich wykorzystania.
-- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – pozyskiwanie i wykorzystywanie informacji o dostępności, zasięgu i skuteczności praktyk oraz fakultatywne ocenianie dojrzałości.
-- [Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](poradnik-wlaczanie-dostepnosci-cyfrowej-w-procesy-organizacji.md) – organizowanie i wprowadzanie zmian w zwykłym sposobie funkcjonowania oraz ich utrwalanie.
+- [Zapewnianie zasobów dla dostępności cyfrowej](./zapewnianie-zasobow-dla-dostepnosci-cyfrowej.md) – rozpoznawanie potrzeb i zapewnianie zasobów oraz sprawdzanie skuteczności ich wykorzystania.
+- [Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji](./obserwowanie-dostepnosci-cyfrowej-i-ocena-dojrzalosci-organizacji.md) – pozyskiwanie i wykorzystywanie informacji o dostępności, zasięgu i skuteczności praktyk oraz fakultatywne ocenianie dojrzałości.
+- [Włączanie dostępności cyfrowej w zarządzanie i procesy organizacji – poradnik wdrożeniowy](./poradnik-wdrozeniowy-procesy-zapewniania-dostepnosci.md) – organizowanie i wprowadzanie zmian w zwykłym sposobie funkcjonowania oraz ich utrwalanie.
 
-W diagnozie stopnia rozwoju i utrwalenia rozpoznanych praktyk oraz ich współdziałania pomocna jest także [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](MD-01-macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md).
+W diagnozie stopnia rozwoju i utrwalenia rozpoznanych praktyk oraz ich współdziałania pomocna jest także [Macierz dojrzałości praktyk systemowego zapewniania dostępności cyfrowej (MD-01)](macierz-dojrzalosci-praktyk-systemowego-zapewniania-dostepnosci-cyfrowej.md).
 
 Szczegółowe praktyki dotyczące poszczególnych dziedzin działalności przedstawiają odpowiednie zalecenia Sieci Dostępności Cyfrowej w wymiarach: Zarządzanie i kultura organizacyjna, Komunikacja, Cykl życia TIK, Wiedza i umiejętności, Zaopatrzenie, Personel oraz Wsparcie.
 

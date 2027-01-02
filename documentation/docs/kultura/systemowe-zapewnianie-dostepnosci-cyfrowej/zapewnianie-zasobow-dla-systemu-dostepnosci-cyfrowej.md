@@ -1,6 +1,6 @@
 ---
-id: zapewnianie-zasobow-dla-systemu-dostepnosci-cyfrowej
-title: Zapewnianie zasobów dla systemu dostępności cyfrowej
+id: zapewnianie-zasobow-dla-dostepnosci-cyfrowej
+title: Zapewnianie zasobów dla dostępności cyfrowej
 description: Wsparcie organizacji w identyfikowaniu, planowaniu, pozyskiwaniu i utrzymywaniu zasobów niezbędnych do skutecznego funkcjonowania systemu zapewniania dostępności cyfrowej
 sidebar_label: Zapewnianie zasobów
 sidebar_position: 4

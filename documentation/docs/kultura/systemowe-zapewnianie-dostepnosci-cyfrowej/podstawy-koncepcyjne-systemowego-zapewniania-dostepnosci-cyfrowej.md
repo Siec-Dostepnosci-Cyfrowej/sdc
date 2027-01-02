@@ -13,7 +13,7 @@ wersja_robocza: true
 
 :::info O Podstawach koncepcyjnych
 
-Materiał metodyczny Sieci dostępności cyfrowej do opracowania zalecenia nr 1: [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md).(przeglad-i-aktualizacja-deklaracji-dostepnosci.md)
+Materiał metodyczny Sieci dostępności cyfrowej do opracowania zalecenia nr 1: [Systemowe zapewnianie dostępności cyfrowej](systemowe-zapewnianie-dostepnosci-cyfrowej.md)
 
 Wyjaśnia i uzasadnia koncepcję zalecenia oraz stanowi podstawę jego redakcji, opracowania proponowanych praktyk realizacji zalecenia, macierzy dojrzałości praktyk i materiałów wspierających wdrażanie.
 :::
