@@ -4,7 +4,6 @@ title: Utrzymywanie dostępności cyfrowej we współpracy z dostawcą
 description: Zalecenie przedstawia zasady współpracy z dostawcą służące utrzymywaniu dostępności cyfrowej nabytych rozwiązań podczas ich użytkowania, serwisowania, aktualizowania i rozwoju.
 sidebar_label: Zalecenie
 sidebar_position: 0
-keywords: [zaopatrzenie, dostępność cyfrowa, utrzymanie rozwiązania cyfrowego, współpraca z dostawcą]
 tags: [zaopatrzenie, dostępność cyfrowa, utrzymanie rozwiązania cyfrowego, współpraca z dostawcą]
 opracowanie: Stefan Wajda
 ostatnia_aktualizacja: 2 stycznia 2027 r.
