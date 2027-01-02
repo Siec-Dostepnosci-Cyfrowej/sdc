@@ -52,11 +52,12 @@ Zapewnienie dostępności cyfrowej wymaga nie tylko realizacji pojedynczych dzia
 
 **Zawiera**:
 
-1. Zalecenie: **Organizacja systemu zapewniania dostępności cyfrowej**
-1. Załącznik: Opis głównych procesów zapewniania dostępności cyfrowej
-1. Załącznik: Zapewnianie zasobów dla systemu dostępności cyfrowej
-1. Załącznik: Monitoring i ocena dojrzałości organizacji w zakresie zapewniania dostępności cyfrowej
-1. Załącznik: Poradnik wdrożeniowy — organizacja i wdrażanie procesów zapewniania dostępności cyfrowej
+1. Zalecenie: **Systemowe zapewnianie dostępności cyfrowej**
+1. Załącznik Z1: Dostępność cyfrowa w procesach organizacji
+1. Załącznik Z2: Zapewnianie zasobów dla dostępności cyfrowej
+1. Załącznik Z3: Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji
+1. Załącznik Z4: W3C, Model dojrzałości dostępności – tłumaczenie nieoficjalne
+1. Załącznik Z5: Poradnik wdrożeniowy — organizacja i wdrażanie procesów zapewniania dostępności cyfrowej
 
 **Status**: Do decyzji
 

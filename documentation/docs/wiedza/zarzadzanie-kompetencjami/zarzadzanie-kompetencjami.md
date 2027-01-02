@@ -226,6 +226,6 @@ buduje trwałą zdolność do systemowego zapewniania dostępności cyfrowej.
 
 ## Powiązane dokumenty
 
-- Monitoring i ocena dojrzałości organizacji w zakresie zapewniania dostępności cyfrowej
+- Obserwowanie dostępności cyfrowej i ocena dojrzałości organizacji
 - Zalecenie „Role, odpowiedzialność i zadania…”
 - Publiczny katalog mikropoświadczeń kompetencji
